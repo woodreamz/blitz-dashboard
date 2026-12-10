@@ -73,8 +73,10 @@
   });
 
   /* ---------- Header (always all games) ---------- */
-  $("#team-name").textContent = titleCase(team.name);
-  $("#team-meta").textContent = `${team.category} · Saison ${team.season}`;
+  const teamTitle = `${team.category} - ${titleCase(team.name)}`;
+  $("#team-name").textContent = teamTitle;
+  $("#team-meta").textContent = `Saison ${team.season}`;
+  document.title = `${teamTitle} – Tableau de bord`;
   $("#team-assoc").textContent = team.association;
   if (team.logo) $("#team-logo").src = team.logo;
   const total = record(games.filter((g) => g.played));
