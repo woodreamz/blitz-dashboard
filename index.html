@@ -26,14 +26,18 @@
     </div>
   </header>
 
-  <main class="wrap">
-    <div class="tabs">
-      <div class="tablist" focusgroup="tablist nomemory" aria-label="Sections du tableau de bord">
+  <div class="tabs">
+    <div class="tablist-bar">
+      <div class="wrap tablist" focusgroup="tablist nomemory" aria-label="Sections du tableau de bord">
         <button type="button" id="tab-overview" aria-selected="true" focusgroupstart>Aperçu</button>
         <button type="button" id="tab-players" aria-selected="false">Joueurs</button>
         <button type="button" id="tab-games" aria-selected="false">Matchs</button>
         <button type="button" id="tab-standings" aria-selected="false">Classement</button>
       </div>
+    </div>
+
+    <div class="tab-scroller" id="tab-scroller">
+    <main class="wrap panels">
 
       <section role="tabpanel" aria-labelledby="tab-overview" id="panel-overview">
         <div class="panel-body">
@@ -190,14 +194,15 @@
           </article>
         </div>
       </section>
-    </div>
-  </main>
+    </main>
 
-  <footer class="wrap site-footer">
+    <footer class="wrap site-footer">
     <p class="muted small">
       Données : <a id="source-link" href="https://www.ahmv.net/fr/teams/212042">Spordle / Hockey Québec</a>.
       Instantané du <time id="generated-at"></time>. Statistiques individuelles compilées à partir des feuilles de match.
     </p>
-  </footer>
+    </footer>
+    </div>
+  </div>
 </body>
 </html>

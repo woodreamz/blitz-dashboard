@@ -535,7 +535,13 @@
       tabs.forEach((t) => t.setAttribute("role", "tab"));
     }
 
+    // All panels share one scroll container, so remember each tab's position.
+    const scroller = $("#tab-scroller");
+    const scrollPositions = new Map();
+
     function select(tab, { focus = false } = {}) {
+      const previous = tabs.find((t) => t.getAttribute("aria-selected") === "true");
+      if (previous && previous !== tab) scrollPositions.set(previous, scroller.scrollTop);
       tabs.forEach((t, i) => {
         const on = t === tab;
         t.setAttribute("aria-selected", String(on));
@@ -549,6 +555,7 @@
           panels[i].removeAttribute("tabindex");
         }
       });
+      if (previous !== tab) scroller.scrollTop = scrollPositions.get(tab) ?? 0;
       if (focus) tab.focus();
       tab.scrollIntoView({ block: "nearest", inline: "nearest", container: "nearest" });
       history.replaceState(null, "", `#${tab.id.replace("tab-", "")}`);

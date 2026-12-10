@@ -68,7 +68,15 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; }
+/* App shell: header and tabs stay put, only the tab content scrolls. */
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  block-size: 100vh;
+  block-size: 100dvh;
+  overflow: hidden;
+}
 h1, h2, p { margin: 0; text-wrap: balance; }
 h2 { font-size: 1rem; font-weight: 650; margin-block-end: 0.75rem; }
 abbr[title] { text-decoration: none; cursor: help; }
@@ -89,6 +97,7 @@ a { color: var(--accent); }
 
 /* Header */
 .site-header {
+  flex: none;
   background: linear-gradient(135deg, oklch(42% 0.18 27), oklch(28% 0.12 27));
   color: white;
   padding-block: 1.5rem;
@@ -111,14 +120,22 @@ a { color: var(--accent); }
 .record-label { font-size: 0.8rem; opacity: 0.9; }
 
 /* Tabs */
-.tabs { display: grid; margin-block: 1.5rem; }
+.tabs { flex: 1; min-block-size: 0; display: flex; flex-direction: column; }
+.tablist-bar { flex: none; padding-block-start: 0.75rem; background: var(--bg); }
 .tablist {
   display: flex;
   overflow-x: auto;
   border-block-end: 1px solid var(--line);
-  margin-block-end: 1.25rem;
   scrollbar-width: none;
 }
+.tab-scroller {
+  flex: 1;
+  min-block-size: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+.panels { display: grid; padding-block-start: 1.25rem; }
 .tablist button {
   flex: none;
   position: relative;
@@ -141,7 +158,7 @@ a { color: var(--accent); }
     border-block-end: 3px solid var(--accent);
   }
 }
-[role="tabpanel"] { grid-area: 2 / 1; align-self: start; }
+[role="tabpanel"] { grid-area: 1 / 1; align-self: start; }
 [role="tabpanel"][hidden] { pointer-events: none; }
 [role="tabpanel"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .panel-body { display: grid; gap: 1.25rem; }
@@ -352,3 +369,23 @@ tr.us th { color: var(--accent); }
 .games, .game { container-type: inline-size; }
 
 .site-footer { padding-block: 1rem 2.5rem; }
+
+/* Narrow screens: a compact header leaves more room for the content. */
+@media (width < 640px) {
+  .site-header { padding-block: 0.75rem; }
+  .header-inner { flex-wrap: nowrap; gap: 0.75rem; }
+  .team-logo { inline-size: 44px; block-size: 44px; border-width: 2px; }
+  .team-id { min-inline-size: 0; }
+  .team-id h1 { font-size: 1.25rem; }
+  .team-id .muted { display: none; }
+  .record-value { font-size: 1.4rem; }
+  .record-label { display: none; }
+}
+
+/* Very short screens (e.g. phone in landscape): fixed areas would leave almost no room,
+   so fall back to normal page scrolling with only the tabs pinned. */
+@media (height < 520px) {
+  body { display: block; block-size: auto; overflow: visible; }
+  .tab-scroller { overflow: visible; }
+  .tablist-bar { position: sticky; inset-block-start: 0; z-index: 5; }
+}
