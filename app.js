@@ -79,8 +79,6 @@
   document.title = `${teamTitle} – Tableau de bord`;
   $("#team-assoc").textContent = team.association;
   if (team.logo) $("#team-logo").src = team.logo;
-  const total = record(games.filter((g) => g.played));
-  $("#team-record").textContent = `${total.w}-${total.l}-${total.t}`;
   $("#generated-at").textContent = fmtLong.format(new Date(data.generatedAt));
   $("#generated-at").dateTime = data.generatedAt;
   $("#source-link").href = data.source;
@@ -724,12 +722,20 @@
   }
   $("#filter-status").addEventListener("change", renderGames);
 
-  /* ---------- Shared "Type" filter (Aperçu, Joueurs, Matchs) ---------- */
+  /* ---------- Global "Type" filter (tab bar), reflected in ?type= ---------- */
+  const RECORD_SCOPE = { "": "tous les matchs", Saison: "saison", Tournoi: "tournois", Séries: "séries" };
+  const typeSlug = (t) => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const typeFilter = $("#type-filter");
+  const typeSwitch = typeFilter.closest("label");
+
   function renderFiltered() {
     const filtered = ofType(games);
     const played = filtered.filter((g) => g.played);
     const upcoming = filtered.filter((g) => !g.played && g.date >= today);
     const stats = computeStats(played);
+    const { w, l, t } = record(played);
+    $("#team-record").textContent = `${w}-${l}-${t}`;
+    $("#record-label").textContent = `V-D-N · ${RECORD_SCOPE[currentType] ?? currentType.toLowerCase()}`;
     renderKpis(played);
     renderFormAndUpcoming(played, upcoming);
     renderLeaders(stats);
@@ -740,15 +746,18 @@
     renderGames();
   }
 
-  const typeSelects = [...document.querySelectorAll(".type-filter")];
-  for (const select of typeSelects) {
-    select.append(...TYPES.map((t) => h("option", { value: t }, t)));
-    select.addEventListener("change", () => {
-      currentType = select.value;
-      for (const other of typeSelects) other.value = currentType;
-      renderFiltered();
-    });
-  }
+  typeFilter.append(...TYPES.map((t) => h("option", { value: t }, t)));
+  const requestedType = new URLSearchParams(location.search).get("type");
+  currentType = TYPES.find((t) => typeSlug(t) === requestedType) ?? "";
+  typeFilter.value = currentType;
+  typeFilter.addEventListener("change", () => {
+    currentType = typeFilter.value;
+    const url = new URL(location.href);
+    if (currentType) url.searchParams.set("type", typeSlug(currentType));
+    else url.searchParams.delete("type");
+    history.replaceState(null, "", url);
+    renderFiltered();
+  });
   renderFiltered();
 
   /* ---------- Standings tab ---------- */
@@ -828,6 +837,10 @@
         }
       });
       if (previous !== tab) scroller.scrollTop = scrollPositions.get(tab) ?? 0;
+      // Standings only cover the league season, so the type filter does not apply there.
+      const filterApplies = tab.id !== "tab-standings";
+      typeFilter.disabled = !filterApplies;
+      typeSwitch.title = typeFilter.title = filterApplies ? "" : "Le classement porte uniquement sur la saison";
       if (focus) tab.focus();
       tab.scrollIntoView({ block: "nearest", inline: "nearest", container: "nearest" });
       history.replaceState(null, "", `#${tab.id.replace("tab-", "")}`);

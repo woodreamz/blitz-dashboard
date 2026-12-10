@@ -19,21 +19,29 @@
         <h1 id="team-name">M13 A - Blitz 2 Varennes</h1>
         <p class="muted" id="team-assoc"></p>
       </div>
-      <div class="record" aria-label="Fiche de la saison">
+      <div class="record" aria-label="Fiche">
         <span class="record-value" id="team-record">–</span>
-        <span class="record-label">V-D-N (tous les matchs)</span>
+        <span class="record-label" id="record-label">V-D-N · tous les matchs</span>
       </div>
     </div>
   </header>
 
   <div class="tabs">
     <div class="tablist-bar">
-      <div class="wrap tablist" focusgroup="tablist nomemory" aria-label="Sections du tableau de bord">
+      <div class="wrap tablist-row">
+      <div class="tablist" focusgroup="tablist nomemory" aria-label="Sections du tableau de bord">
         <button type="button" id="tab-overview" aria-selected="true" focusgroupstart>Aperçu</button>
         <button type="button" id="tab-players" aria-selected="false">Joueurs</button>
         <button type="button" id="tab-advanced" aria-selected="false">Stats avancées</button>
         <button type="button" id="tab-games" aria-selected="false">Matchs</button>
         <button type="button" id="tab-standings" aria-selected="false">Classement</button>
+      </div>
+      <label class="type-switch">
+        <span class="type-switch-label">Type</span>
+        <select id="type-filter">
+          <option value="">Tous</option>
+        </select>
+      </label>
       </div>
     </div>
 
@@ -42,13 +50,6 @@
 
       <section role="tabpanel" aria-labelledby="tab-overview" id="panel-overview">
         <div class="panel-body">
-          <div class="filters">
-            <label>Type
-              <select id="overview-type" class="type-filter">
-                <option value="">Tous</option>
-              </select>
-            </label>
-          </div>
           <div class="kpis" id="kpis"></div>
 
           <div class="grid-2">
@@ -79,13 +80,6 @@
 
       <section role="tabpanel" aria-labelledby="tab-players" id="panel-players" hidden>
         <div class="panel-body">
-          <div class="filters">
-            <label>Type
-              <select id="players-type" class="type-filter">
-                <option value="">Tous</option>
-              </select>
-            </label>
-          </div>
           <article class="card">
             <div tabindex="0" role="region" aria-labelledby="skaters-caption" class="table-wrapper">
               <table id="skaters-table" class="data sortable">
@@ -142,14 +136,6 @@
 
       <section role="tabpanel" aria-labelledby="tab-advanced" id="panel-advanced" hidden>
         <div class="panel-body">
-          <div class="filters">
-            <label>Type
-              <select id="advanced-type" class="type-filter">
-                <option value="">Tous</option>
-              </select>
-            </label>
-          </div>
-
           <div class="grid-2">
             <article class="card">
               <h2>Buts selon la situation</h2>
@@ -184,11 +170,6 @@
       <section role="tabpanel" aria-labelledby="tab-games" id="panel-games" hidden>
         <div class="panel-body">
           <div class="filters">
-            <label>Type
-              <select id="filter-type" class="type-filter">
-                <option value="">Tous</option>
-              </select>
-            </label>
             <label>Statut
               <select id="filter-status">
                 <option value="">Tous</option>

@@ -122,12 +122,25 @@ a { color: var(--accent); }
 /* Tabs */
 .tabs { flex: 1; min-block-size: 0; display: flex; flex-direction: column; }
 .tablist-bar { flex: none; padding-block-start: 0.75rem; background: var(--bg); }
+.tablist-row { display: flex; align-items: center; gap: 1rem; border-block-end: 1px solid var(--line); }
 .tablist {
+  flex: 1;
+  min-inline-size: 0;
   display: flex;
   overflow-x: auto;
-  border-block-end: 1px solid var(--line);
   scrollbar-width: none;
 }
+.type-switch { flex: none; display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+.type-switch select {
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.3rem 0.5rem;
+}
+.type-switch select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.type-switch select:disabled { opacity: 0.5; cursor: not-allowed; }
 .tab-scroller {
   /* Contains absolutely positioned (visually hidden) text, which would otherwise make the page itself scrollable. */
   position: relative;
@@ -395,6 +408,14 @@ table.stat tr.total th, table.stat tr.total td { font-weight: 700; border-block-
   .team-id .muted { display: none; }
   .record-value { font-size: 1.4rem; }
   .record-label { display: none; }
+  .type-switch-label {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
 
 /* Very short screens (e.g. phone in landscape): fixed areas would leave almost no room,
