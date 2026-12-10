@@ -1,9 +1,12 @@
-"""Extrait les statistiques du Blitz 2 (M13 A, AHM Varennes) depuis l'API publique Spordle
-et génère data/team-data.js pour le tableau de bord.
+"""Extrait les statistiques des équipes de l'AHM Varennes depuis l'API publique Spordle
+et génère les fichiers de données du tableau de bord :
 
-Usage : SPORDLE_API_KEY=... python3 scripts/build_data.py [chemin_sortie]
+- data/teams.js : liste des équipes (la première est l'équipe affichée par défaut) ;
+- data/teams/<slug>.js : données anonymisées d'une équipe.
+
+Usage : SPORDLE_API_KEY=... python3 scripts/build_data.py
 """
-import json, os, urllib.parse, subprocess, datetime, zoneinfo, sys, pathlib
+import json, os, re, unicodedata, urllib.parse, subprocess, datetime, zoneinfo, pathlib
 
 API = "https://pub-api.play.spordle.com/api/sp"
 HEADERS = {
@@ -14,8 +17,13 @@ HEADERS = {
     "accept-language": "fr",
     "user-agent": "Mozilla/5.0",
 }
-TEAM_ID = 212042
+# Spordle team ids (number in https://www.ahmv.net/fr/teams/<id>). The first one is the default team.
+TEAMS = [
+    212042,  # M13 A – Blitz 2 Varennes
+    182223,  # M11 B – Blitz 1 Varennes
+]
 TZ = zoneinfo.ZoneInfo("America/Toronto")
+DATA_DIR = pathlib.Path(__file__).resolve().parent.parent / "data"
 
 
 def get(path, flt=None):
@@ -31,14 +39,6 @@ def get(path, flt=None):
 def fr(obj, key="name"):
     return ((obj or {}).get("i18n") or {}).get("fr", {}).get(key) or (obj or {}).get(key)
 
-
-team = get(f"teams/{TEAM_ID}", {"include": ["category"]})
-schedules = get(f"teams/{TEAM_ID}/schedules", {"include": ["office"]})
-games = get("games", {
-    "order": ["startTime ASC"],
-    "where": {"or": [{"awayTeamId": TEAM_ID}, {"homeTeamId": TEAM_ID}]},
-    "include": ["teamStats", "surface", "awayTeam", "homeTeam"],
-})
 
 PERIOD_ORDER = {"1": 1, "2": 2, "3": 3, "OT": 4, "SO": 5}
 
@@ -67,100 +67,6 @@ DURATION_FR = {"Minor": "Mineure", "Major": "Majeure", "Double Minor": "Double m
                "Game Misconduct": "Inconduite de partie"}
 
 TYPE_FR = {"League": "Saison", "Tournament": "Tournoi", "Exhibition": "Hors-concours", "Playoffs": "Séries"}
-
-out_games = []
-roster = {}
-coaches = {}
-
-EXCLUDED_TYPES = {"Exhibition"}
-schedules = [s for s in schedules if s.get("type") not in EXCLUDED_TYPES]
-sched_by_id = {s["id"]: s for s in schedules}
-games = [g for g in games if g["scheduleId"] in sched_by_id]
-
-for g in games:
-    start = datetime.datetime.fromisoformat(g["startTime"].replace("Z", "+00:00")).astimezone(TZ)
-    home = g["homeTeamId"] == TEAM_ID
-    opp = g["awayTeam"] if home else g["homeTeam"]
-    sched = sched_by_id.get(g["scheduleId"], {})
-    surface = g.get("surface") or {}
-    venue = surface.get("venue") or {}
-    ts = {t["teamId"]: t for t in (g.get("teamStats") or [])}
-    us, them = ts.get(TEAM_ID), ts.get(opp["id"])
-    played = bool(us and us.get("goalFor") is not None and them)
-    entry = {
-        "id": g["id"],
-        "number": g.get("number"),
-        "date": start.strftime("%Y-%m-%d"),
-        "time": start.strftime("%H:%M"),
-        "home": home,
-        "opponent": opp["name"],
-        "opponentLogo": opp.get("logoUrl"),
-        "scheduleId": g["scheduleId"],
-        "scheduleName": sched.get("name"),
-        "scheduleType": TYPE_FR.get(sched.get("type"), sched.get("type")),
-        "venue": f"{venue.get('name', '')} ({surface.get('name', '')}) – {venue.get('city', '')}".strip(" –()"),
-        "status": g.get("status"),
-        "played": played,
-    }
-    if played:
-        entry.update({
-            "goalsFor": us["goalFor"],
-            "goalsAgainst": them["goalFor"],
-            "result": {"win": "V", "loss": "D", "tie": "N"}.get(us.get("gameResult"), us.get("gameResult")),
-            "winLossType": us.get("winLossType"),
-            "pim": us.get("pim"),
-            "ppg": us.get("ppg"), "ppo": us.get("ppo"),
-            "oppPpg": them.get("ppg"), "oppPpo": them.get("ppo"),
-        })
-        box = get(f"games/{g['id']}/boxScore")
-        lineup = get(f"games/{g['id']}/lineups").get(str(TEAM_ID), [])
-        goals = []
-        for ev in sorted(box.get("goals", []), key=event_order):
-            gt = ev["gameTime"]
-            goals.append({
-                "period": str(gt.get("period")),
-                "time": f"{gt.get('minutes') or 0:02d}:{gt.get('seconds') or 0:02d}",
-                "ours": ev["teamId"] == TEAM_ID,
-                "scorer": (ev.get("participant") or {}).get("fullName"),
-                "scorerId": (ev.get("participant") or {}).get("participantId"),
-                "number": (ev.get("participant") or {}).get("number"),
-                "assists": [{"name": a["fullName"], "id": a["participantId"], "number": a.get("number")} for a in ev.get("assists", [])],
-                "pp": ev.get("isPowerplay"), "sh": ev.get("isShorthanded"), "en": ev.get("isEmptyNet"),
-            })
-        pens = []
-        for ev in sorted(box.get("penalties", []), key=event_order):
-            gt = ev["gameTime"]
-            pens.append({
-                "period": str(gt.get("period")),
-                "time": f"{gt.get('minutes') or 0:02d}:{gt.get('seconds') or 0:02d}",
-                "ours": ev["teamId"] == TEAM_ID,
-                "player": (ev.get("participant") or {}).get("fullName"),
-                "playerId": (ev.get("participant") or {}).get("participantId"),
-                "infraction": ((ev.get("i18n") or {}).get("fr") or {}).get("infraction")
-                or INFRACTION_FR.get(ev.get("infraction"), ev.get("infraction")),
-                "duration": DURATION_FR.get(fr(ev.get("duration")), fr(ev.get("duration"))),
-            })
-        entry["goals"] = goals
-        entry["penalties"] = pens
-        goalies_in_game = []
-        dressed = []
-        for m in lineup:
-            pos = m.get("positions") or []
-            p = m.get("participant") or {}
-            if m.get("number") is None and not any(x in ("C", "D", "F", "G") for x in pos):
-                coaches[p.get("id")] = {"name": p.get("fullName"), "firstName": p.get("firstName"), "lastName": p.get("lastName"), "role": pos[0] if pos else ""}
-                continue
-            pid = p.get("id")
-            r = roster.setdefault(pid, {"id": pid, "name": p.get("fullName"), "firstName": p.get("firstName"), "lastName": p.get("lastName"), "number": m.get("number"), "positions": pos, "affiliate": m.get("isAffiliate"), "captain": False, "alternate": False})
-            r["captain"] |= bool(m.get("isCaptain"))
-            r["alternate"] |= bool(m.get("isAlternate"))
-            dressed.append(pid)
-            if "G" in pos:
-                goalies_in_game.append((m.get("isStarter"), pid))
-        goalies_in_game.sort(reverse=True)
-        entry["lineup"] = dressed
-        entry["goalieId"] = goalies_in_game[0][1] if goalies_in_game else None
-    out_games.append(entry)
 
 def short_name(full, first=None, last=None, letters=1):
     """'JEAN TREMBLAY' -> 'JEAN T.' (first name + last-name initial)."""
@@ -219,55 +125,181 @@ def anonymize(d):
             x["playerId"] = alias(x["playerId"])
 
 
-# Player and goalie stats are computed client-side (app.js) so they can be filtered by game type.
-roster_out = sorted(roster.values(), key=lambda r: (r["number"] is None, r["number"] or 0))
+def build_team(team_id):
+    team = get(f"teams/{team_id}", {"include": ["category"]})
+    schedules = get(f"teams/{team_id}/schedules", {"include": ["office"]})
+    games = get("games", {
+        "order": ["startTime ASC"],
+        "where": {"or": [{"awayTeamId": team_id}, {"homeTeamId": team_id}]},
+        "include": ["teamStats", "surface", "awayTeam", "homeTeam"],
+    })
 
-# Standings for league schedules
-standings = []
-for s in schedules:
-    if s.get("type") != "League":
-        continue
-    rows = get(f"schedules/{s['id']}/teamStats", {"where": {"team": {"name": {"neq": "TBA"}}}, "include": ["team", "group"]})
-    names = {}
-    for gm in games:
-        names[gm["homeTeam"]["id"]] = gm["homeTeam"]["name"]
-        names[gm["awayTeam"]["id"]] = gm["awayTeam"]["name"]
-    table = []
-    for t in sorted(rows, key=lambda t: t.get("ranking") or 99):
-        table.append({
-            "rank": t.get("ranking"), "teamId": t["teamId"],
-            "team": (t.get("team") or {}).get("name") or names.get(t["teamId"], f"Équipe {t['teamId']}"),
-            "logo": (t.get("team") or {}).get("logoUrl"),
-            "gp": t.get("gamesPlayed"), "w": t.get("wins"), "l": t.get("losses"), "t": t.get("ties"),
-            "pts": t.get("points"), "gf": t.get("goalFor"), "ga": t.get("goalAgainst"), "diff": t.get("diff"),
-            "pim": t.get("pim"), "ppPct": t.get("powerplayPct"), "pkPct": t.get("penaltyKillPct"),
-            "ppFraction": t.get("powerplayFraction"), "pkFraction": t.get("penaltyKillFraction"),
-            "sportsmanship": t.get("sportsmanship"), "pointsPct": t.get("pointsPct"),
-        })
-    standings.append({"scheduleId": s["id"], "name": s["name"], "league": fr(s.get("office")), "rows": table})
+    out_games = []
+    roster = {}
+    coaches = {}
 
-data = {
-    "generatedAt": datetime.datetime.now(TZ).isoformat(timespec="minutes"),
-    "source": f"https://www.ahmv.net/fr/teams/{TEAM_ID}",
-    "team": {
-        "id": TEAM_ID, "name": team["name"], "shortName": team["shortName"],
-        "category": fr(team["category"]), "season": team["seasonId"], "logo": team.get("logoUrl"),
-        "homeColor": team.get("homeColor"), "awayColor": team.get("awayColor"),
-        "association": "Association de hockey mineur de Varennes",
-    },
-    "coaches": sorted(coaches.values(), key=lambda c: (c["role"] != "Head Coach", c["name"])),
-    "schedules": [{"id": s["id"], "name": s["name"], "type": TYPE_FR.get(s["type"], s["type"]), "league": fr(s.get("office"))} for s in schedules],
-    "games": out_games,
-    "roster": roster_out,
-    "standings": standings,
-}
+    EXCLUDED_TYPES = {"Exhibition"}
+    schedules = [s for s in schedules if s.get("type") not in EXCLUDED_TYPES]
+    sched_by_id = {s["id"]: s for s in schedules}
+    games = [g for g in games if g["scheduleId"] in sched_by_id]
 
-out_path = sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent / "data" / "team-data.js"
-anonymize(data)
+    for g in games:
+        start = datetime.datetime.fromisoformat(g["startTime"].replace("Z", "+00:00")).astimezone(TZ)
+        home = g["homeTeamId"] == team_id
+        opp = g["awayTeam"] if home else g["homeTeam"]
+        sched = sched_by_id.get(g["scheduleId"], {})
+        surface = g.get("surface") or {}
+        venue = surface.get("venue") or {}
+        ts = {t["teamId"]: t for t in (g.get("teamStats") or [])}
+        us, them = ts.get(team_id), ts.get(opp["id"])
+        played = bool(us and us.get("goalFor") is not None and them)
+        entry = {
+            "id": g["id"],
+            "number": g.get("number"),
+            "date": start.strftime("%Y-%m-%d"),
+            "time": start.strftime("%H:%M"),
+            "home": home,
+            "opponent": opp["name"],
+            "opponentLogo": opp.get("logoUrl"),
+            "scheduleId": g["scheduleId"],
+            "scheduleName": sched.get("name"),
+            "scheduleType": TYPE_FR.get(sched.get("type"), sched.get("type")),
+            "venue": f"{venue.get('name', '')} ({surface.get('name', '')}) – {venue.get('city', '')}".strip(" –()"),
+            "status": g.get("status"),
+            "played": played,
+        }
+        if played:
+            entry.update({
+                "goalsFor": us["goalFor"],
+                "goalsAgainst": them["goalFor"],
+                "result": {"win": "V", "loss": "D", "tie": "N"}.get(us.get("gameResult"), us.get("gameResult")),
+                "winLossType": us.get("winLossType"),
+                "pim": us.get("pim"),
+                "ppg": us.get("ppg"), "ppo": us.get("ppo"),
+                "oppPpg": them.get("ppg"), "oppPpo": them.get("ppo"),
+            })
+            box = get(f"games/{g['id']}/boxScore")
+            lineup = get(f"games/{g['id']}/lineups").get(str(team_id), [])
+            goals = []
+            for ev in sorted(box.get("goals", []), key=event_order):
+                gt = ev["gameTime"]
+                goals.append({
+                    "period": str(gt.get("period")),
+                    "time": f"{gt.get('minutes') or 0:02d}:{gt.get('seconds') or 0:02d}",
+                    "ours": ev["teamId"] == team_id,
+                    "scorer": (ev.get("participant") or {}).get("fullName"),
+                    "scorerId": (ev.get("participant") or {}).get("participantId"),
+                    "number": (ev.get("participant") or {}).get("number"),
+                    "assists": [{"name": a["fullName"], "id": a["participantId"], "number": a.get("number")} for a in ev.get("assists", [])],
+                    "pp": ev.get("isPowerplay"), "sh": ev.get("isShorthanded"), "en": ev.get("isEmptyNet"),
+                })
+            pens = []
+            for ev in sorted(box.get("penalties", []), key=event_order):
+                gt = ev["gameTime"]
+                pens.append({
+                    "period": str(gt.get("period")),
+                    "time": f"{gt.get('minutes') or 0:02d}:{gt.get('seconds') or 0:02d}",
+                    "ours": ev["teamId"] == team_id,
+                    "player": (ev.get("participant") or {}).get("fullName"),
+                    "playerId": (ev.get("participant") or {}).get("participantId"),
+                    "infraction": ((ev.get("i18n") or {}).get("fr") or {}).get("infraction")
+                    or INFRACTION_FR.get(ev.get("infraction"), ev.get("infraction")),
+                    "duration": DURATION_FR.get(fr(ev.get("duration")), fr(ev.get("duration"))),
+                })
+            entry["goals"] = goals
+            entry["penalties"] = pens
+            goalies_in_game = []
+            dressed = []
+            for m in lineup:
+                pos = m.get("positions") or []
+                p = m.get("participant") or {}
+                if m.get("number") is None and not any(x in ("C", "D", "F", "G") for x in pos):
+                    coaches[p.get("id")] = {"name": p.get("fullName"), "firstName": p.get("firstName"), "lastName": p.get("lastName"), "role": pos[0] if pos else ""}
+                    continue
+                pid = p.get("id")
+                r = roster.setdefault(pid, {"id": pid, "name": p.get("fullName"), "firstName": p.get("firstName"), "lastName": p.get("lastName"), "number": m.get("number"), "positions": pos, "affiliate": m.get("isAffiliate"), "captain": False, "alternate": False})
+                r["captain"] |= bool(m.get("isCaptain"))
+                r["alternate"] |= bool(m.get("isAlternate"))
+                dressed.append(pid)
+                if "G" in pos:
+                    goalies_in_game.append((m.get("isStarter"), pid))
+            goalies_in_game.sort(reverse=True)
+            entry["lineup"] = dressed
+            entry["goalieId"] = goalies_in_game[0][1] if goalies_in_game else None
+        out_games.append(entry)
 
-with open(out_path, "w", encoding="utf-8") as f:
-    f.write("// Données statiques extraites de Spordle (Hockey Québec). Générées le " + data["generatedAt"] + "\n")
-    f.write("window.TEAM_DATA = ")
-    json.dump(data, f, ensure_ascii=False, indent=1)
-    f.write(";\n")
-print("games", len(out_games), "played", sum(g["played"] for g in out_games), "roster", len(roster_out), "standings", [len(s["rows"]) for s in standings])
+    # Player and goalie stats are computed client-side (app.js) so they can be filtered by game type.
+    roster_out = sorted(roster.values(), key=lambda r: (r["number"] is None, r["number"] or 0))
+
+    # Standings for league schedules
+    standings = []
+    for s in schedules:
+        if s.get("type") != "League":
+            continue
+        rows = get(f"schedules/{s['id']}/teamStats", {"where": {"team": {"name": {"neq": "TBA"}}}, "include": ["team", "group"]})
+        names = {}
+        for gm in games:
+            names[gm["homeTeam"]["id"]] = gm["homeTeam"]["name"]
+            names[gm["awayTeam"]["id"]] = gm["awayTeam"]["name"]
+        table = []
+        for t in sorted(rows, key=lambda t: t.get("ranking") or 99):
+            table.append({
+                "rank": t.get("ranking"), "teamId": t["teamId"],
+                "team": (t.get("team") or {}).get("name") or names.get(t["teamId"], f"Équipe {t['teamId']}"),
+                "logo": (t.get("team") or {}).get("logoUrl"),
+                "gp": t.get("gamesPlayed"), "w": t.get("wins"), "l": t.get("losses"), "t": t.get("ties"),
+                "pts": t.get("points"), "gf": t.get("goalFor"), "ga": t.get("goalAgainst"), "diff": t.get("diff"),
+                "pim": t.get("pim"), "ppPct": t.get("powerplayPct"), "pkPct": t.get("penaltyKillPct"),
+                "ppFraction": t.get("powerplayFraction"), "pkFraction": t.get("penaltyKillFraction"),
+                "sportsmanship": t.get("sportsmanship"), "pointsPct": t.get("pointsPct"),
+            })
+        standings.append({"scheduleId": s["id"], "name": s["name"], "league": fr(s.get("office")), "rows": table})
+
+    data = {
+        "generatedAt": datetime.datetime.now(TZ).isoformat(timespec="minutes"),
+        "source": f"https://www.ahmv.net/fr/teams/{team_id}",
+        "team": {
+            "id": team_id, "name": team["name"], "shortName": team["shortName"],
+            "category": fr(team["category"]), "season": team["seasonId"], "logo": team.get("logoUrl"),
+            "homeColor": team.get("homeColor"), "awayColor": team.get("awayColor"),
+            "association": "Association de hockey mineur de Varennes",
+        },
+        "coaches": sorted(coaches.values(), key=lambda c: (c["role"] != "Head Coach", c["name"])),
+        "schedules": [{"id": s["id"], "name": s["name"], "type": TYPE_FR.get(s["type"], s["type"]), "league": fr(s.get("office"))} for s in schedules],
+        "games": out_games,
+        "roster": roster_out,
+        "standings": standings,
+    }
+    anonymize(data)
+    return data
+
+
+def slugify(text):
+    text = unicodedata.normalize("NFD", text).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def write_js(path, var, value, comment=None):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        if comment:
+            f.write(f"// {comment}\n")
+        f.write(f"window.{var} = ")
+        json.dump(value, f, ensure_ascii=False, indent=1)
+        f.write(";\n")
+
+
+index = []
+for team_id in TEAMS:
+    data = build_team(team_id)
+    team = data["team"]
+    # Short names are inconsistent ("BLITZ 2" vs "BLITZ 1 VARENNES"): drop the city for a stable slug.
+    slug = re.sub(r"-varennes$", "", slugify(f"{team['category']} {team['shortName']}"))
+    write_js(DATA_DIR / "teams" / f"{slug}.js", "TEAM_DATA", data,
+             f"Données statiques extraites de Spordle (Hockey Québec). Générées le {data['generatedAt']}")
+    index.append({"slug": slug, "id": team_id, "category": team["category"], "name": team["name"]})
+    games = data["games"]
+    print(slug, "games", len(games), "played", sum(g["played"] for g in games), "roster", len(data["roster"]),
+          "standings", [len(s["rows"]) for s in data["standings"]])
+
+write_js(DATA_DIR / "teams.js", "TEAMS", index, "Équipes disponibles ; la première est affichée par défaut.")

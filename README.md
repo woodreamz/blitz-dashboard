@@ -1,6 +1,9 @@
-# Tableau de bord – Blitz 2 Varennes (M13 A)
+# Tableau de bord – Blitz Varennes
 
-Tableau de bord statique des statistiques de l'équipe BLITZ 2 (AHM Varennes, saison 2026-27).
+Tableau de bord statique des statistiques d'équipes de l'AHM Varennes (saison 2026-27).
+L'équipe affichée par défaut est M13 A – Blitz 2 ; le titre de la page est une liste déroulante
+pour changer d'équipe, et `?equipe=<slug>` dans l'adresse présélectionne une équipe
+(ex. `?equipe=m11-b-blitz-1`). `?type=saison` ou `?type=tournoi` présélectionne le filtre Type.
 
 ## Utilisation
 
@@ -9,8 +12,9 @@ Ouvrir `index.html` dans un navigateur. Aucun serveur ni dépendance n'est requi
 ## Structure
 
 - `index.html` / `styles.css` / `app.js` : la page (Aperçu, Joueurs, Stats avancées, Matchs, Classement).
-- `data/team-data.js` : instantané des données (`window.TEAM_DATA`).
-- `scripts/build_data.py` : régénère `data/team-data.js` depuis l'API publique Spordle
+- `data/teams.js` : liste des équipes (`window.TEAMS`) ; la première est l'équipe par défaut.
+- `data/teams/<slug>.js` : instantané des données d'une équipe (`window.TEAM_DATA`).
+- `scripts/build_data.py` : régénère ces fichiers depuis l'API publique Spordle
   (`pub-api.play.spordle.com`), celle qu'utilise le site de l'AHMV.
 - `.github/workflows/pages.yml` : mise à jour quotidienne des données et publication sur GitHub Pages.
 
@@ -20,6 +24,12 @@ Les joueurs sont mineurs et le site est public. Le script publie donc seulement 
 l'initiale du nom (ex. « Alec L. »), pour les joueurs des deux équipes et le personnel, et remplace
 les identifiants Spordle (qui mènent à des profils publics nominatifs) par des identifiants opaques.
 La page demande aussi aux moteurs de recherche de ne pas l'indexer (`noindex`).
+
+## Ajouter une équipe
+
+Ajouter son numéro Spordle (celui de l'adresse `https://www.ahmv.net/fr/teams/<numéro>`) à la liste
+`TEAMS` de `scripts/build_data.py`, puis relancer le script. L'ordre de la liste est celui de la
+liste déroulante ; la première équipe est affichée par défaut.
 
 ## Mettre à jour les données
 

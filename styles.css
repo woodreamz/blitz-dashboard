@@ -114,6 +114,24 @@ a { color: var(--accent); }
 .team-id { flex: 1 1 16rem; }
 .team-id h1 { font-size: clamp(1.5rem, 1rem + 2vw, 2.25rem); letter-spacing: 0.01em; }
 .team-id .muted { color: oklch(90% 0.03 27); }
+.team-select {
+  /* Looks like the title; dark scheme keeps the native option list readable. */
+  appearance: none;
+  color-scheme: dark;
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  max-inline-size: 100%;
+  margin-inline-start: -0.2em;
+  padding: 0 1.1em 0 0.2em;
+  border: 0;
+  border-radius: 8px;
+  background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 0.25em center / 0.5em auto;
+  cursor: pointer;
+}
+.team-select:hover { background-color: rgb(255 255 255 / 0.12); }
+.team-select:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+.team-select option { font-size: 1rem; font-weight: 400; }
 .eyebrow { text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.08em; opacity: 0.9; }
 .record { display: grid; justify-items: end; }
 .record-value { font-size: 2rem; font-weight: 750; font-variant-numeric: tabular-nums; }
