@@ -1,0 +1,577 @@
+(() => {
+  "use strict";
+
+  const data = window.TEAM_DATA;
+  if (!data) {
+    document.querySelector("main").textContent = "Données introuvables (data/team-data.js).";
+    return;
+  }
+
+  const $ = (sel) => document.querySelector(sel);
+
+  /** Builds a DOM element; children may be strings, nodes, or arrays. Never uses innerHTML. */
+  function h(tag, attrs = {}, ...children) {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (v == null || v === false) continue;
+      if (k === "class") el.className = v;
+      else if (k === "dataset") Object.assign(el.dataset, v);
+      else el.setAttribute(k, v === true ? "" : v);
+    }
+    el.append(...children.flat().filter((c) => c != null && c !== false).map((c) => (c instanceof Node ? c : String(c))));
+    return el;
+  }
+
+  function svg(tag, attrs = {}, ...children) {
+    const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+    el.append(...children.flat().map((c) => (c instanceof Node ? c : String(c))));
+    return el;
+  }
+
+  // Title-cases names while keeping acronyms (LMHF, CSB, D.D.O.) and codes (U13A1) as-is.
+  const titleCase = (s) =>
+    (s || "")
+      .split(/(\s+)/)
+      .map((w, i) =>
+        i > 0 && /^(DE|DU|DES|LA|LE|LES|ET|EN)$/.test(w)
+          ? w.toLowerCase()
+          : /^[^AEIOUYÀÂÉÈÊËÎÏÔÛÙÜa-z]{2,}$/u.test(w.replace(/[.\-]/g, "")) && /\p{L}/u.test(w) || /\p{L}\d|\d\p{L}/u.test(w)
+          ? w
+          : w.toLocaleLowerCase("fr-CA").replace(/(^|[\-'’.])(\p{L})/gu, (_, sep, ch) => sep + ch.toLocaleUpperCase("fr-CA"))
+      )
+      .join("");
+  const plural = (n, word) => `${n} ${word}${Math.abs(n) > 1 ? "s" : ""}`;
+
+  const parseDay = (iso) => new Date(`${iso}T12:00:00`);
+  const fmtDay = new Intl.DateTimeFormat("fr-CA", { weekday: "short", day: "numeric", month: "short" });
+  const fmtMonth = new Intl.DateTimeFormat("fr-CA", { month: "short" });
+  const fmtLong = new Intl.DateTimeFormat("fr-CA", { dateStyle: "long", timeStyle: "short" });
+  const fmtPct = new Intl.NumberFormat("fr-CA", { style: "percent", maximumFractionDigits: 1 });
+  const fmtDec = new Intl.NumberFormat("fr-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const fmtTime = (t) => t.replace(":", " h ");
+
+  const ROLE_FR = { "Head Coach": "Entraîneur-chef", "Assistant Coach": "Entraîneur adjoint", Manager: "Gérant", Trainer: "Soigneur" };
+  const POS_FR = { C: "C", F: "AV", D: "D", G: "G" };
+  const RESULT_FR = { V: "Victoire", D: "Défaite", N: "Nulle" };
+
+  const team = data.team;
+  const EXCLUDED_TYPES = new Set(["Hors-concours"]);
+  const games = data.games.filter((g) => !EXCLUDED_TYPES.has(g.scheduleType));
+  const TYPE_ORDER = ["Saison", "Tournoi", "Séries"];
+  const TYPES = [...new Set(games.map((g) => g.scheduleType))].sort((a, b) => TYPE_ORDER.indexOf(a) - TYPE_ORDER.indexOf(b));
+  const TYPE_SCOPE = { "": "tous les matchs joués", Saison: "matchs de saison", Tournoi: "matchs de tournoi", Séries: "matchs des séries" };
+  const today = new Date().toLocaleDateString("en-CA");
+  let currentType = "";
+  const ofType = (list) => (currentType ? list.filter((g) => g.scheduleType === currentType) : list);
+
+  const sum = (arr, f) => arr.reduce((a, x) => a + (f(x) || 0), 0);
+  const record = (list) => ({
+    w: list.filter((g) => g.result === "V").length,
+    l: list.filter((g) => g.result === "D").length,
+    t: list.filter((g) => g.result === "N").length,
+  });
+
+  /* ---------- Header (always all games) ---------- */
+  $("#team-name").textContent = titleCase(team.name);
+  $("#team-meta").textContent = `${team.category} · Saison ${team.season}`;
+  $("#team-assoc").textContent = team.association;
+  if (team.logo) $("#team-logo").src = team.logo;
+  const total = record(games.filter((g) => g.played));
+  $("#team-record").textContent = `${total.w}-${total.l}-${total.t}`;
+  $("#generated-at").textContent = fmtLong.format(new Date(data.generatedAt));
+  $("#generated-at").dateTime = data.generatedAt;
+  $("#source-link").href = data.source;
+
+  /* ---------- Player & goalie stats, computed from the game sheets ---------- */
+  const PIM_BY_DURATION = { Mineure: 2, Majeure: 5, Inconduite: 10, "Double mineure": 4 };
+  function computeStats(playedGames) {
+    const stats = new Map(data.roster.map((r) => [r.id, { ...r, gp: 0, g: 0, a: 0, ppg: 0, shg: 0, gwg: 0, pim: 0 }]));
+    const goalies = new Map();
+    for (const game of playedGames) {
+      for (const id of game.lineup || []) if (stats.has(id)) stats.get(id).gp++;
+      game.goals
+        .filter((x) => x.ours)
+        .forEach((x, i) => {
+          const s = stats.get(x.scorerId);
+          if (s) {
+            s.g++;
+            if (x.pp) s.ppg++;
+            if (x.sh) s.shg++;
+            // The game-winning goal is the one that exceeds the opponent's final total.
+            if (game.result === "V" && i === game.goalsAgainst) s.gwg++;
+          }
+          for (const a of x.assists) if (stats.has(a.id)) stats.get(a.id).a++;
+        });
+      for (const pen of game.penalties) {
+        if (pen.ours && stats.has(pen.playerId)) stats.get(pen.playerId).pim += PIM_BY_DURATION[pen.duration] ?? 2;
+      }
+      if (game.goalieId != null && stats.has(game.goalieId)) {
+        if (!goalies.has(game.goalieId)) goalies.set(game.goalieId, { ...stats.get(game.goalieId), gp: 0, w: 0, l: 0, t: 0, ga: 0, so: 0 });
+        const gl = goalies.get(game.goalieId);
+        gl.gp++;
+        gl.w += game.result === "V";
+        gl.l += game.result === "D";
+        gl.t += game.result === "N";
+        gl.ga += game.goalsAgainst;
+        gl.so += game.goalsAgainst === 0;
+      }
+    }
+    const skaters = [...stats.values()]
+      .filter((p) => !p.positions.includes("G") && p.gp > 0)
+      .map((p) => ({ ...p, pts: p.g + p.a }))
+      .sort((a, b) => b.pts - a.pts || b.g - a.g || a.name.localeCompare(b.name, "fr-CA"));
+    const goalieList = [...goalies.values()].map((g) => ({ ...g, gaa: g.ga / g.gp })).sort((a, b) => b.gp - a.gp);
+    return { skaters, goalies: goalieList };
+  }
+
+  /* ---------- Overview ---------- */
+  const dateBadge = (iso) => {
+    const d = parseDay(iso);
+    return h("span", { class: "date-badge", "aria-hidden": "true" }, fmtMonth.format(d).replace(".", ""), h("b", {}, d.getDate()));
+  };
+
+  function renderKpis(played) {
+    const { w, l, t } = record(played);
+    const n = played.length || 1;
+    const gf = sum(played, (g) => g.goalsFor);
+    const ga = sum(played, (g) => g.goalsAgainst);
+    const withPp = played.filter((g) => g.ppo != null);
+    const ppg = sum(withPp, (g) => g.ppg);
+    const ppo = sum(withPp, (g) => g.ppo);
+    const withPk = played.filter((g) => g.oppPpo != null);
+    const oppPpg = sum(withPk, (g) => g.oppPpg);
+    const oppPpo = sum(withPk, (g) => g.oppPpo);
+    const pim = sum(played, (g) => g.pim);
+    const shutouts = played.filter((g) => g.goalsAgainst === 0).length;
+    const dash = (cond, v) => (played.length && cond ? v : "–");
+    const kpis = [
+      ["Fiche", `${w}-${l}-${t}`, played.length > 1 ? `${played.length} matchs joués` : `${played.length} match joué`],
+      ["% victoires", dash(true, fmtPct.format(w / n)), `${dash(true, fmtPct.format((w + t / 2) / n))} des points`],
+      ["Buts pour", gf, `${dash(true, fmtDec.format(gf / n))} par match`],
+      ["Buts contre", ga, `${dash(true, fmtDec.format(ga / n))} par match`],
+      ["Différentiel", (gf - ga > 0 ? "+" : "") + (gf - ga), plural(shutouts, "blanchissage")],
+      ["Avantage numérique", dash(ppo, fmtPct.format(ppg / ppo)), ppo ? `${ppg} en ${ppo}` : "Non disponible"],
+      ["Désavantage numérique", dash(oppPpo, fmtPct.format(1 - oppPpg / oppPpo)), oppPpo ? `${oppPpo - oppPpg} sur ${oppPpo}` : "Non disponible"],
+      ["Pénalités", pim, `${dash(true, fmtDec.format(pim / n))} min par match`],
+    ];
+    $("#kpis").replaceChildren(
+      ...kpis.map(([label, value, sub]) =>
+        h("div", { class: "kpi" }, h("span", { class: "kpi-label" }, label), h("span", { class: "kpi-value" }, value), h("span", { class: "kpi-sub" }, sub))
+      )
+    );
+  }
+
+  function renderFormAndUpcoming(played, upcoming) {
+    $("#recent-form").replaceChildren(
+      ...(played.length
+        ? played.slice(-5).map((g) =>
+            h(
+              "li",
+              { title: `${RESULT_FR[g.result]} ${g.goalsFor}-${g.goalsAgainst} ${g.home ? "contre" : "à"} ${titleCase(g.opponent)}` },
+              h("span", { class: `chip ${g.result}` }, `${g.goalsFor}-${g.goalsAgainst}`),
+              fmtDay.format(parseDay(g.date))
+            )
+          )
+        : [h("li", { class: "muted" }, "Aucun match joué.")])
+    );
+    $("#upcoming").replaceChildren(
+      ...(upcoming.length
+        ? upcoming.slice(0, 4).map((g) =>
+            h(
+              "li",
+              {},
+              dateBadge(g.date),
+              h("strong", {}, `${g.home ? "vs" : "@"} ${titleCase(g.opponent)}`),
+              h("span", { class: "muted small" }, `${fmtDay.format(parseDay(g.date))}, ${fmtTime(g.time)} · ${g.scheduleType} · ${g.venue}`)
+            )
+          )
+        : [h("li", { class: "muted" }, "Aucun match à venir.")])
+    );
+  }
+
+  function renderLeaders({ skaters, goalies }) {
+    if (!skaters.length) {
+      $("#leaders").replaceChildren(h("p", { class: "muted" }, "Aucune statistique."));
+      return;
+    }
+    const top = (key) => [...skaters].sort((a, b) => b[key] - a[key] || b.pts - a.pts)[0];
+    const leaders = [
+      ["Points", top("pts"), "pts"],
+      ["Buts", top("g"), "g"],
+      ["Passes", top("a"), "a"],
+      ["Buts gagnants", top("gwg"), "gwg"],
+    ];
+    const goalie = goalies[0];
+    $("#leaders").replaceChildren(
+      ...leaders.map(([cat, p, key]) =>
+        h("div", { class: "leader" }, h("span", { class: "leader-cat" }, cat), h("span", { class: "leader-val" }, p[key]), h("span", { class: "leader-name" }, `#${p.number} ${titleCase(p.name)}`))
+      ),
+      goalie &&
+        h(
+          "div",
+          { class: "leader" },
+          h("span", { class: "leader-cat" }, "Moyenne (gardien)"),
+          h("span", { class: "leader-val" }, fmtDec.format(goalie.gaa)),
+          h("span", { class: "leader-name" }, `#${goalie.number} ${titleCase(goalie.name)} · ${goalie.w}-${goalie.l}-${goalie.t}`)
+        )
+    );
+  }
+
+  function renderGoalsChart(played) {
+    const chart = $("#goals-chart");
+    if (!played.length) {
+      chart.removeAttribute("aria-label");
+      chart.replaceChildren(h("p", { class: "muted" }, "Aucun match joué."));
+      return;
+    }
+    const W = 720, H = 220, pad = { t: 10, r: 8, b: 34, l: 24 };
+    const max = Math.max(4, ...played.map((g) => Math.max(g.goalsFor, g.goalsAgainst)));
+    const cw = (W - pad.l - pad.r) / played.length;
+    const bw = Math.min(14, cw / 2 - 3);
+    const y = (v) => pad.t + (H - pad.t - pad.b) * (1 - v / max);
+    const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, "aria-hidden": "true" });
+    for (let v = 0; v <= max; v += max > 8 ? 2 : 1) {
+      root.append(svg("line", { class: "grid", x1: pad.l, x2: W - pad.r, y1: y(v), y2: y(v) }), svg("text", { x: pad.l - 6, y: y(v) + 3, "text-anchor": "end" }, v));
+    }
+    played.forEach((g, i) => {
+      const cx = pad.l + cw * i + cw / 2;
+      const tip = `${g.date} ${g.home ? "vs" : "@"} ${titleCase(g.opponent)} : ${g.goalsFor}-${g.goalsAgainst}`;
+      root.append(
+        svg("rect", { class: "bar-gf", x: cx - bw - 1, y: y(g.goalsFor), width: bw, height: y(0) - y(g.goalsFor), rx: 2 }, svg("title", {}, tip)),
+        svg("rect", { class: "bar-ga", x: cx + 1, y: y(g.goalsAgainst), width: bw, height: y(0) - y(g.goalsAgainst), rx: 2 }, svg("title", {}, tip)),
+        svg("text", { x: cx, y: H - pad.b + 14, "text-anchor": "middle" }, g.date.slice(5).replace("-", "/")),
+        svg("text", { x: cx, y: H - pad.b + 26, "text-anchor": "middle" }, g.result)
+      );
+    });
+    const desc = played.map((g) => `${g.date}: ${g.goalsFor}-${g.goalsAgainst}`).join("; ");
+    chart.setAttribute("aria-label", `Buts pour et contre par match. ${desc}`);
+    chart.replaceChildren(root);
+  }
+
+  function renderScorers(skaters) {
+    const ranked = skaters.filter((p) => p.pts > 0);
+    if (!ranked.length) {
+      $("#scorers-chart").replaceChildren(h("p", { class: "muted" }, "Aucun point inscrit."));
+      return;
+    }
+    const max = Math.max(...ranked.map((p) => p.pts));
+    $("#scorers-chart").replaceChildren(
+      ...ranked.map((p) =>
+        h(
+          "div",
+          { class: "hbar" },
+          h("span", { class: "hbar-name" }, `#${p.number} ${titleCase(p.name)}`),
+          h(
+            "div",
+            { style: "display:flex;align-items:center" },
+            h(
+              "div",
+              { class: "hbar-track", style: `inline-size:${(p.pts / max) * 100}%`, role: "img", "aria-label": `${plural(p.g, "but")}, ${plural(p.a, "passe")}` },
+              h("span", { class: "hbar-g", style: `flex:${p.g}` }),
+              h("span", { class: "hbar-a", style: `flex:${p.a}` })
+            ),
+            h("span", { class: "hbar-val" }, p.pts)
+          )
+        )
+      ),
+      h("p", { class: "legend" }, h("span", { class: "swatch gf" }), "Buts", h("span", { class: "swatch ga hbar-a" }), "Passes")
+    );
+  }
+
+  /* ---------- Players tab ---------- */
+  const skatersTable = $("#skaters-table");
+  const skatersBody = skatersTable.tBodies[0];
+  const collator = new Intl.Collator("fr-CA", { numeric: true, sensitivity: "base" });
+  const posLabel = (positions) => positions.map((p) => POS_FR[p] || p).join("/");
+  const num = (v, value = v) => h("td", { "data-value": value }, v);
+
+  function sortedRows(th, direction) {
+    const idx = th.cellIndex;
+    const factor = direction === "ascending" ? 1 : -1;
+    const value = (row) => row.cells[idx].dataset.value ?? row.cells[idx].textContent.trim();
+    // Ties fall back to the default ranking (points, goals, name) so the order is always predictable.
+    return [...skatersBody.rows].sort(
+      (a, b) =>
+        factor * (th.dataset.type === "number" ? Number(value(a)) - Number(value(b)) : collator.compare(value(a), value(b))) ||
+        Number(a.dataset.rank) - Number(b.dataset.rank)
+    );
+  }
+
+  function renderPlayers({ skaters, goalies }) {
+    const scope = TYPE_SCOPE[currentType] ?? currentType;
+    $("#skaters-caption").textContent = `Statistiques des patineurs – ${scope}`;
+    $("#goalies-caption").textContent = `Gardiens – ${scope}`;
+    skatersBody.replaceChildren(
+      ...(skaters.length
+        ? skaters.map((p, rank) =>
+            h(
+              "tr",
+              { "data-rank": rank },
+              num(p.number || "–", p.number || 0),
+              h("th", { scope: "row", "data-value": p.name }, titleCase(p.name), p.affiliate && h("span", { class: "tag", title: "Joueur affilié" }, "AF")),
+              h("td", { class: "pos" }, posLabel(p.positions)),
+              num(p.gp),
+              num(p.g),
+              num(p.a),
+              h("td", { class: "col-pts", "data-value": p.pts }, p.pts),
+              num(fmtDec.format(p.pts / p.gp), p.pts / p.gp),
+              num(p.ppg),
+              num(p.gwg),
+              num(p.pim)
+            )
+          )
+        : [h("tr", {}, h("td", { colspan: 11, class: "empty" }, "Aucun match joué."))])
+    );
+    // Keep the user's current sort when the data changes.
+    const sortedTh = skatersTable.tHead.querySelector("th[aria-sort]");
+    if (sortedTh && skaters.length) skatersBody.append(...sortedRows(sortedTh, sortedTh.getAttribute("aria-sort")));
+
+    $("#goalies-table tbody").replaceChildren(
+      ...(goalies.length
+        ? goalies.map((g) =>
+            h(
+              "tr",
+              {},
+              h("td", {}, g.number || "–"),
+              h("th", { scope: "row" }, titleCase(g.name)),
+              h("td", {}, g.gp),
+              h("td", {}, g.w),
+              h("td", {}, g.l),
+              h("td", {}, g.t),
+              h("td", {}, g.ga),
+              h("td", {}, fmtDec.format(g.gaa)),
+              h("td", {}, g.so)
+            )
+          )
+        : [h("tr", {}, h("td", { colspan: 9, class: "empty" }, "Aucun match joué."))])
+    );
+  }
+
+  $("#staff").replaceChildren(
+    ...data.coaches.map((c) => h("li", {}, h("strong", {}, titleCase(c.name)), h("span", { class: "role" }, ROLE_FR[c.role] || c.role)))
+  );
+
+  /* ---------- Sortable table ---------- */
+  (function setupSort() {
+    const status = $("#sort-status");
+
+    function sortBy(button) {
+      const th = button.closest("th");
+      const current = th.getAttribute("aria-sort");
+      const direction = current
+        ? current === "descending" ? "ascending" : "descending"
+        : th.dataset.type === "number" ? "descending" : "ascending";
+      for (const header of skatersTable.tHead.rows[0].cells) header.removeAttribute("aria-sort");
+      th.setAttribute("aria-sort", direction);
+      const rows = sortedRows(th, direction);
+      const move = () => {
+        for (const row of rows) (skatersBody.moveBefore ? skatersBody.moveBefore(row, null) : skatersBody.append(row));
+      };
+      const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduce && document.startViewTransition) document.startViewTransition(move);
+      else move();
+      status.textContent = `Trié par ${button.textContent.trim()}, ${direction === "ascending" ? "croissant" : "décroissant"}`;
+    }
+
+    skatersTable.addEventListener("command", (e) => {
+      if (e.command === "--sort") sortBy(e.source);
+    });
+    if (!("commandForElement" in HTMLButtonElement.prototype)) {
+      for (const b of skatersTable.tHead.querySelectorAll('button[command="--sort"]')) b.addEventListener("click", () => sortBy(b));
+    }
+  })();
+
+  /* ---------- Games tab ---------- */
+
+  function eventList(title, items, render) {
+    return h("div", {}, h("h3", {}, title), items.length ? h("ol", {}, items.map(render)) : h("p", { class: "muted small" }, "Aucun"));
+  }
+
+  function gameItem(g) {
+    const score = g.played
+      ? h("span", { class: "game-score" }, h("span", { class: `chip ${g.result}`, title: RESULT_FR[g.result] }, g.result), `${g.goalsFor} – ${g.goalsAgainst}`)
+      : h("span", { class: "muted small" }, g.date < today ? "Résultat non publié" : "À venir");
+    const row = h(
+      "div",
+      { class: "game-row" },
+      h("div", { class: "game-date" }, fmtDay.format(parseDay(g.date)), h("small", {}, fmtTime(g.time))),
+      h(
+        "div",
+        { class: "game-opp" },
+        g.opponentLogo && h("img", { class: "mini-logo", src: g.opponentLogo, alt: "", loading: "lazy", referrerpolicy: "no-referrer", width: 22, height: 22 }),
+        h("span", { class: "ha" }, g.home ? "vs" : "@"),
+        titleCase(g.opponent)
+      ),
+      score,
+      h("div", { class: "game-info" }, `${g.scheduleType} · ${g.scheduleName} · ${g.venue}${g.number && g.number !== String(g.id) ? ` · Match #${g.number}` : ""}`)
+    );
+    let details = null;
+    if (g.played && (g.goals.length || g.penalties.length)) {
+      const periodLabel = (p) => (/^\d$/.test(p) ? `${p}e` : p);
+      details = h(
+        "details",
+        {},
+        h("summary", {}, "Sommaire du match"),
+        h(
+          "div",
+          { class: "events" },
+          eventList("Buts", g.goals, (x) =>
+            h(
+              "li",
+              { class: x.ours ? "us" : "them" },
+              h("span", { class: "t" }, `${periodLabel(x.period)} · ${x.time}`),
+              h(
+                "span",
+                {},
+                h("strong", {}, `${x.ours ? "" : "(adv.) "}${titleCase(x.scorer)}`),
+                x.assists.length ? ` (${x.assists.map((a) => titleCase(a.name)).join(", ")})` : " (sans aide)",
+                x.pp && h("span", { class: "flag" }, "AN"),
+                x.sh && h("span", { class: "flag" }, "DN"),
+                x.en && h("span", { class: "flag" }, "FD")
+              )
+            )
+          ),
+          eventList("Pénalités", g.penalties, (x) =>
+            h(
+              "li",
+              { class: x.ours ? "us" : "them" },
+              h("span", { class: "t" }, `${periodLabel(x.period)} · ${x.time}`),
+              h("span", {}, h("strong", {}, `${x.ours ? "" : "(adv.) "}${titleCase(x.player || "Banc")}`), ` – ${x.infraction} (${(x.duration || "").toLowerCase()})`)
+            )
+          )
+        )
+      );
+    }
+    return h("li", { class: `game ${g.result || ""}` }, row, details);
+  }
+
+  function renderGames() {
+    const status = $("#filter-status").value;
+    const list = ofType(games).filter((g) => !status || (status === "played" ? g.played : !g.played && g.date >= today));
+    $("#games-list").replaceChildren(...(list.length ? list.map(gameItem) : [h("li", { class: "empty" }, "Aucun match pour ces filtres.")]));
+  }
+  $("#filter-status").addEventListener("change", renderGames);
+
+  /* ---------- Shared "Type" filter (Aperçu, Joueurs, Matchs) ---------- */
+  function renderFiltered() {
+    const filtered = ofType(games);
+    const played = filtered.filter((g) => g.played);
+    const upcoming = filtered.filter((g) => !g.played && g.date >= today);
+    const stats = computeStats(played);
+    renderKpis(played);
+    renderFormAndUpcoming(played, upcoming);
+    renderLeaders(stats);
+    renderGoalsChart(played);
+    renderScorers(stats.skaters);
+    renderPlayers(stats);
+    renderGames();
+  }
+
+  const typeSelects = [...document.querySelectorAll(".type-filter")];
+  for (const select of typeSelects) {
+    select.append(...TYPES.map((t) => h("option", { value: t }, t)));
+    select.addEventListener("change", () => {
+      currentType = select.value;
+      for (const other of typeSelects) other.value = currentType;
+      renderFiltered();
+    });
+  }
+  renderFiltered();
+
+  /* ---------- Standings tab ---------- */
+  const standingsSelect = $("#standings-select");
+  data.standings.forEach((s, i) => standingsSelect.append(h("option", { value: i }, s.name)));
+  standingsSelect.value = String(Math.max(0, data.standings.findIndex((s) => s.rows.some((r) => r.gp > 0))));
+
+  function renderStandings() {
+    const s = data.standings[Number(standingsSelect.value)];
+    if (!s) return;
+    $("#standings-caption").textContent = `${s.name} – ${titleCase(s.league)}`;
+    const pct = (v) => (v == null ? "–" : `${new Intl.NumberFormat("fr-CA", { maximumFractionDigits: 1 }).format(v)} %`);
+    $("#standings-table tbody").replaceChildren(
+      ...s.rows.map((r) =>
+        h(
+          "tr",
+          { class: r.teamId === team.id ? "us" : null },
+          h("td", {}, r.rank),
+          h(
+            "th",
+            { scope: "row" },
+            h(
+              "span",
+              { class: "team-cell" },
+              r.logo && h("img", { class: "mini-logo", src: r.logo, alt: "", loading: "lazy", referrerpolicy: "no-referrer", width: 22, height: 22 }),
+              titleCase(r.team)
+            )
+          ),
+          h("td", {}, r.gp),
+          h("td", {}, r.w),
+          h("td", {}, r.l),
+          h("td", {}, r.t),
+          h("td", { class: "col-pts" }, r.pts),
+          h("td", {}, r.gf),
+          h("td", {}, r.ga),
+          h("td", {}, (r.diff > 0 ? "+" : "") + r.diff),
+          h("td", {}, pct(r.ppPct)),
+          h("td", {}, pct(r.pkPct)),
+          h("td", {}, r.pim)
+        )
+      )
+    );
+  }
+  standingsSelect.addEventListener("change", renderStandings);
+  renderStandings();
+
+  /* ---------- Tabs ---------- */
+  (function setupTabs() {
+    const tablist = $(".tablist");
+    const tabs = [...tablist.querySelectorAll("button")];
+    const panels = tabs.map((t) => document.querySelector(`[role="tabpanel"][aria-labelledby="${t.id}"]`));
+    const nativeFocusgroup = Object.hasOwn(HTMLElement.prototype, "focusGroup");
+
+    if (!nativeFocusgroup) {
+      tablist.setAttribute("role", "tablist");
+      tabs.forEach((t) => t.setAttribute("role", "tab"));
+    }
+
+    function select(tab, { focus = false } = {}) {
+      tabs.forEach((t, i) => {
+        const on = t === tab;
+        t.setAttribute("aria-selected", String(on));
+        t.toggleAttribute("focusgroupstart", on);
+        if (!nativeFocusgroup) t.tabIndex = on ? 0 : -1;
+        if (on) {
+          panels[i].removeAttribute("hidden");
+          panels[i].tabIndex = 0;
+        } else {
+          panels[i].hidden = "until-found";
+          panels[i].removeAttribute("tabindex");
+        }
+      });
+      if (focus) tab.focus();
+      tab.scrollIntoView({ block: "nearest", inline: "nearest", container: "nearest" });
+      history.replaceState(null, "", `#${tab.id.replace("tab-", "")}`);
+    }
+
+    tabs.forEach((t) => t.addEventListener("click", () => select(t)));
+    // With native focusgroup, arrow keys move focus; selection follows focus.
+    tablist.addEventListener("focusin", (e) => {
+      if (tabs.includes(e.target) && e.target.getAttribute("aria-selected") !== "true") select(e.target);
+    });
+    if (!nativeFocusgroup) {
+      tablist.addEventListener("keydown", (e) => {
+        const i = tabs.indexOf(document.activeElement);
+        if (i < 0) return;
+        const next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (next === undefined) return;
+        e.preventDefault();
+        select(tabs[(next + tabs.length) % tabs.length], { focus: true });
+      });
+    }
+    panels.forEach((p, i) => p.addEventListener("beforematch", () => select(tabs[i])));
+
+    const initial = tabs.find((t) => t.id === `tab-${location.hash.slice(1)}`) || tabs[0];
+    select(initial);
+  })();
+})();

@@ -1,0 +1,67 @@
+name: Mise à jour et publication
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 10 * * *" # chaque jour vers 5 h (heure de l'Est)
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Mettre à jour les données Spordle
+        if: github.event_name != 'push'
+        env:
+          SPORDLE_API_KEY: ${{ secrets.SPORDLE_API_KEY }}
+        run: python3 scripts/build_data.py
+
+      # Ignore the generation timestamp so a commit only happens when the stats actually change.
+      - name: Enregistrer les données si elles ont changé
+        if: github.event_name != 'push'
+        run: |
+          if git diff --quiet -I 'generatedAt' -I 'Générées le' -- data/; then
+            git checkout -- data/
+            echo "Aucun changement dans les données."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/
+            git commit -m "Mise à jour des données"
+            git push
+          fi
+
+      - name: Préparer le site
+        run: |
+          mkdir -p _site
+          cp -r index.html styles.css app.js data _site/
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
