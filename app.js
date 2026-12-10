@@ -84,7 +84,9 @@
   $("#source-link").href = data.source;
 
   /* ---------- Player & goalie stats, computed from the game sheets ---------- */
-  const PIM_BY_DURATION = { Mineure: 2, Majeure: 5, Inconduite: 10, "Double mineure": 4 };
+  // Matches Spordle's team totals (a match penalty counts as 5 minutes).
+  const PIM_BY_DURATION = { Mineure: 2, "Double mineure": 4, Majeure: 5, Match: 5, Inconduite: 10, "Inconduite de partie": 10 };
+  const pimOf = (pen) => PIM_BY_DURATION[pen.duration] ?? 2;
   function computeStats(playedGames) {
     const stats = new Map(data.roster.map((r) => [r.id, { ...r, gp: 0, g: 0, a: 0, ppg: 0, shg: 0, gwg: 0, pim: 0 }]));
     const goalies = new Map();
@@ -104,7 +106,7 @@
           for (const a of x.assists) if (stats.has(a.id)) stats.get(a.id).a++;
         });
       for (const pen of game.penalties) {
-        if (pen.ours && stats.has(pen.playerId)) stats.get(pen.playerId).pim += PIM_BY_DURATION[pen.duration] ?? 2;
+        if (pen.ours && stats.has(pen.playerId)) stats.get(pen.playerId).pim += pimOf(pen);
       }
       if (game.goalieId != null && stats.has(game.goalieId)) {
         if (!goalies.has(game.goalieId)) goalies.set(game.goalieId, { ...stats.get(game.goalieId), gp: 0, w: 0, l: 0, t: 0, ga: 0, so: 0 });
@@ -382,6 +384,273 @@
     }
   })();
 
+  /* ---------- Advanced stats tab ---------- */
+  const PERIOD_ORDER = ["1", "2", "3", "OT", "SO"];
+  const PERIOD_SHORT = { 1: "1re", 2: "2e", 3: "3e", OT: "Prol.", SO: "TB" };
+  const PERIOD_NAMES = { 1: "1re période", 2: "2e période", 3: "3e période", OT: "Prolongation", SO: "Tirs de barrage" };
+  const periodKey = (p) => (/^\d+$/.test(p) && Number(p) > 3 ? "OT" : p);
+  const signed = (n) => (n > 0 ? `+${n}` : String(n));
+  const abbr = (text, title) => h("abbr", { title }, text);
+  const rosterById = new Map(data.roster.map((r) => [r.id, r]));
+  const isDefense = (id) => {
+    const pos = rosterById.get(id)?.positions || [];
+    return pos.includes("D") && !pos.some((p) => p === "C" || p === "F");
+  };
+  const empty = () => h("p", { class: "muted" }, "Aucun match joué.");
+
+  function statTable(id, caption, headers, rows) {
+    const capId = `${id}-caption`;
+    return h(
+      "div",
+      { tabindex: 0, role: "region", "aria-labelledby": capId, class: "table-wrapper" },
+      h(
+        "table",
+        { class: "data stat", id },
+        h("caption", { id: capId, class: "visually-hidden" }, caption),
+        h("thead", {}, h("tr", {}, headers.map((t) => h("th", { scope: "col" }, t)))),
+        h(
+          "tbody",
+          {},
+          rows.map(([label, ...cells]) =>
+            h("tr", { class: label === "Total" ? "total" : null }, h("th", { scope: "row" }, label), cells.map((c) => h("td", {}, c)))
+          )
+        )
+      )
+    );
+  }
+
+  function pairBarChart(el, items, label) {
+    const W = 480, H = 200, pad = { t: 18, r: 8, b: 24, l: 24 };
+    const max = Math.max(4, ...items.flatMap((i) => [i.a, i.b]));
+    const step = max > 20 ? 5 : max > 8 ? 2 : 1;
+    const top = Math.ceil(max / step) * step;
+    const cw = (W - pad.l - pad.r) / items.length;
+    const bw = Math.min(40, cw / 2 - 6);
+    const y = (v) => pad.t + (H - pad.t - pad.b) * (1 - v / top);
+    const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, "aria-hidden": "true" });
+    for (let v = 0; v <= top; v += step) {
+      root.append(svg("line", { class: "grid", x1: pad.l, x2: W - pad.r, y1: y(v), y2: y(v) }), svg("text", { x: pad.l - 6, y: y(v) + 3, "text-anchor": "end" }, v));
+    }
+    items.forEach((it, i) => {
+      const cx = pad.l + cw * i + cw / 2;
+      root.append(
+        svg("rect", { class: "bar-gf", x: cx - bw - 2, y: y(it.a), width: bw, height: y(0) - y(it.a), rx: 2 }),
+        svg("rect", { class: "bar-ga", x: cx + 2, y: y(it.b), width: bw, height: y(0) - y(it.b), rx: 2 }),
+        svg("text", { x: cx - bw / 2 - 2, y: y(it.a) - 4, "text-anchor": "middle" }, it.a),
+        svg("text", { x: cx + bw / 2 + 2, y: y(it.b) - 4, "text-anchor": "middle" }, it.b),
+        svg("text", { x: cx, y: H - 6, "text-anchor": "middle" }, it.label)
+      );
+    });
+    el.setAttribute("aria-label", `${label}. ${items.map((i) => `${i.label} : ${i.a} pour, ${i.b} contre`).join("; ")}`);
+    el.replaceChildren(root);
+  }
+
+  function renderStrength(played) {
+    const el = $("#adv-strength");
+    if (!played.length) return el.replaceChildren(empty());
+    const cats = { ev: "Égalité numérique", pp: "Avantage numérique", sh: "Désavantage numérique", so: "Tirs de barrage" };
+    const counts = Object.fromEntries(Object.keys(cats).map((k) => [k, { gf: 0, ga: 0 }]));
+    let enFor = 0, enAgainst = 0;
+    for (const g of played) {
+      for (const x of g.goals) {
+        // Flags describe the scoring team's situation: an opponent power-play goal was scored while we were short-handed.
+        const sit = x.period === "SO" ? "so" : x.pp ? (x.ours ? "pp" : "sh") : x.sh ? (x.ours ? "sh" : "pp") : "ev";
+        counts[sit][x.ours ? "gf" : "ga"]++;
+        if (x.en) x.ours ? enFor++ : enAgainst++;
+      }
+    }
+    const rows = Object.entries(cats)
+      .filter(([k]) => k !== "so" || counts.so.gf + counts.so.ga)
+      .map(([k, label]) => [label, counts[k].gf, counts[k].ga, signed(counts[k].gf - counts[k].ga)]);
+    const gf = sum(played, (g) => g.goalsFor), ga = sum(played, (g) => g.goalsAgainst);
+    rows.push(["Total", gf, ga, signed(gf - ga)]);
+
+    const withPp = played.filter((g) => g.ppo != null);
+    const ppg = sum(withPp, (g) => g.ppg), ppo = sum(withPp, (g) => g.ppo);
+    const withPk = played.filter((g) => g.oppPpo != null);
+    const oppPpg = sum(withPk, (g) => g.oppPpg), oppPpo = sum(withPk, (g) => g.oppPpo);
+    const partial = withPp.length > 0 && withPp.length < played.length;
+    const note = (label, value) => h("li", {}, `${label} : `, h("strong", {}, value));
+    el.replaceChildren(
+      statTable("strength-table", "Buts pour et contre selon la situation", ["Situation", abbr("BP", "Buts pour"), abbr("BC", "Buts contre"), abbr("+/-", "Différentiel")], rows),
+      h(
+        "ul",
+        { class: "notes" },
+        note("Efficacité en avantage numérique", ppo ? `${fmtPct.format(ppg / ppo)} (${ppg} en ${ppo})` : "non disponible pour les tournois"),
+        note("Efficacité en désavantage numérique", oppPpo ? `${fmtPct.format(1 - oppPpg / oppPpo)} (${oppPpo - oppPpg} sur ${oppPpo})` : "non disponible pour les tournois"),
+        note("Buts dans un filet désert", `${enFor} pour, ${enAgainst} contre`),
+        partial && h("li", {}, "Les efficacités excluent les tournois, dont les feuilles de match n'indiquent pas le nombre d'avantages numériques.")
+      )
+    );
+  }
+
+  function periodStats(played) {
+    const stats = new Map(["1", "2", "3"].map((k) => [k, { gf: 0, ga: 0, pens: 0, oppPens: 0, pim: 0, oppPim: 0 }]));
+    const get = (p) => {
+      const k = periodKey(p);
+      if (!stats.has(k)) stats.set(k, { gf: 0, ga: 0, pens: 0, oppPens: 0, pim: 0, oppPim: 0 });
+      return stats.get(k);
+    };
+    for (const g of played) {
+      for (const x of g.goals) get(x.period)[x.ours ? "gf" : "ga"]++;
+      for (const x of g.penalties) {
+        const s = get(x.period);
+        if (x.ours) { s.pens++; s.pim += pimOf(x); } else { s.oppPens++; s.oppPim += pimOf(x); }
+      }
+    }
+    return [...stats.entries()].sort(([a], [b]) => PERIOD_ORDER.indexOf(a) - PERIOD_ORDER.indexOf(b));
+  }
+
+  function renderPeriods(played) {
+    const el = $("#adv-periods");
+    const chart = $("#adv-periods-chart");
+    if (!played.length) {
+      chart.removeAttribute("aria-label");
+      chart.replaceChildren();
+      return el.replaceChildren(empty());
+    }
+    const periods = periodStats(played).filter(([k, s]) => k !== "SO" && (["1", "2", "3"].includes(k) || s.gf + s.ga));
+    pairBarChart(chart, periods.map(([k, s]) => ({ label: PERIOD_NAMES[k], a: s.gf, b: s.ga })), "Buts pour et contre par période");
+    const best = (f) => periods.reduce((a, b) => (f(b[1]) > f(a[1]) ? b : a));
+    const [bestK, bestS] = best((s) => s.gf);
+    const [diffK, diffS] = best((s) => s.gf - s.ga);
+    const [weakK, weakS] = best((s) => s.ga);
+    el.replaceChildren(
+      statTable(
+        "periods-table",
+        "Buts pour et contre par période",
+        ["Période", abbr("BP", "Buts pour"), abbr("BC", "Buts contre"), abbr("+/-", "Différentiel")],
+        periods.map(([k, s]) => [PERIOD_NAMES[k], s.gf, s.ga, signed(s.gf - s.ga)])
+      ),
+      h(
+        "ul",
+        { class: "notes" },
+        h("li", {}, "Période la plus productive : ", h("strong", {}, `${PERIOD_NAMES[bestK]} (${plural(bestS.gf, "but")})`)),
+        h("li", {}, "Meilleur différentiel : ", h("strong", {}, `${PERIOD_NAMES[diffK]} (${signed(diffS.gf - diffS.ga)})`)),
+        h("li", {}, "Période la plus difficile : ", h("strong", {}, `${PERIOD_NAMES[weakK]} (${plural(weakS.ga, "but")} contre)`))
+      )
+    );
+  }
+
+  function renderSplits(played) {
+    const el = $("#adv-splits");
+    if (!played.length) return el.replaceChildren(empty());
+    const info = played.map((g) => {
+      const reg = g.goals.filter((x) => x.period !== "SO");
+      let diff = 0, after2 = 0;
+      for (const x of reg) {
+        diff += x.ours ? 1 : -1;
+        if (x.period === "1" || x.period === "2") after2 = diff;
+      }
+      return { g, first: reg[0]?.ours, after2, margin: Math.abs(g.goalsFor - g.goalsAgainst) };
+    });
+    const splits = [
+      ["Domicile", (i) => i.g.home],
+      ["Visiteur", (i) => !i.g.home],
+      ["Marque le premier but", (i) => i.first === true],
+      ["Accorde le premier but", (i) => i.first === false],
+      ["Mène après 2 périodes", (i) => i.after2 > 0],
+      ["Égalité après 2 périodes", (i) => i.after2 === 0],
+      ["Tire de l'arrière après 2 périodes", (i) => i.after2 < 0],
+      ["Écart d'un but", (i) => i.margin === 1],
+      ["Écart de 3 buts ou plus", (i) => i.margin >= 3],
+    ];
+    el.replaceChildren(
+      statTable(
+        "splits-table",
+        "Fiche selon le déroulement du match",
+        ["Situation", abbr("PJ", "Parties jouées"), abbr("V-D-N", "Victoires-Défaites-Nulles"), abbr("% V", "Pourcentage de victoires"), abbr("BP", "Buts pour"), abbr("BC", "Buts contre")],
+        splits.map(([label, pred]) => {
+          const games = info.filter(pred).map((i) => i.g);
+          const { w, l, t } = record(games);
+          return [label, games.length, `${w}-${l}-${t}`, games.length ? fmtPct.format(w / games.length) : "–", sum(games, (g) => g.goalsFor), sum(games, (g) => g.goalsAgainst)];
+        })
+      )
+    );
+  }
+
+  function rankList(items) {
+    return items.length
+      ? h("ol", { class: "rank-list" }, items.map(([label, value]) => h("li", {}, h("span", {}, label), h("span", {}, value))))
+      : h("p", { class: "muted small" }, "Aucune donnée.");
+  }
+
+  function renderDiscipline(played) {
+    const el = $("#adv-discipline");
+    if (!played.length) return el.replaceChildren(empty());
+    const periods = periodStats(played).filter(([k, s]) => k !== "SO" && (["1", "2", "3"].includes(k) || s.pens + s.oppPens));
+    const total = periods.reduce((a, [, s]) => ({ pens: a.pens + s.pens, pim: a.pim + s.pim, oppPens: a.oppPens + s.oppPens, oppPim: a.oppPim + s.oppPim }), { pens: 0, pim: 0, oppPens: 0, oppPim: 0 });
+    const infractions = new Map();
+    for (const g of played) for (const x of g.penalties) if (x.ours) infractions.set(x.infraction, (infractions.get(x.infraction) || 0) + 1);
+    el.replaceChildren(
+      statTable(
+        "discipline-table",
+        "Pénalités par période, Blitz et adversaires",
+        ["Période", abbr("Pén.", "Pénalités du Blitz"), abbr("MP", "Minutes de pénalité du Blitz"), abbr("Pén. adv.", "Pénalités des adversaires"), abbr("MP adv.", "Minutes de pénalité des adversaires")],
+        [
+          ...periods.map(([k, s]) => [PERIOD_NAMES[k], s.pens, s.pim, s.oppPens, s.oppPim]),
+          ["Total", total.pens, total.pim, total.oppPens, total.oppPim],
+        ]
+      ),
+      h("h3", {}, "Infractions les plus fréquentes (Blitz)"),
+      rankList([...infractions].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "fr-CA")).slice(0, 5).map(([name, n]) => [name, n]))
+    );
+  }
+
+  function renderOffense(played) {
+    const el = $("#adv-offense");
+    if (!played.length) return el.replaceChildren(empty());
+    const pairs = new Map();
+    const scorers = new Set();
+    let goals = 0, unassisted = 0, dGoals = 0, dPoints = 0;
+    for (const g of played) {
+      for (const x of g.goals) {
+        if (!x.ours || x.period === "SO") continue;
+        goals++;
+        scorers.add(x.scorerId);
+        if (!x.assists.length) unassisted++;
+        if (isDefense(x.scorerId)) dGoals++;
+        const ids = [x.scorerId, ...x.assists.map((a) => a.id)].filter((id) => id != null);
+        dPoints += ids.filter(isDefense).length;
+        for (let i = 0; i < ids.length; i++) {
+          for (let j = i + 1; j < ids.length; j++) {
+            const key = [ids[i], ids[j]].sort((a, b) => a - b).join("-");
+            pairs.set(key, (pairs.get(key) || 0) + 1);
+          }
+        }
+      }
+    }
+    const name = (id) => titleCase(rosterById.get(Number(id))?.name || "?");
+    const topPairs = [...pairs]
+      .filter(([, n]) => n >= 2)
+      .map(([key, n]) => [key.split("-").map(name).sort((a, b) => a.localeCompare(b, "fr-CA")).join(" + "), n])
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "fr-CA"))
+      .slice(0, 6)
+      .map(([label, n]) => [label, plural(n, "but")]);
+    const fact = (label, value, sub) => h("div", { class: "leader" }, h("span", { class: "leader-cat" }, label), h("span", { class: "leader-val" }, value), sub && h("span", { class: "leader-name" }, sub));
+    el.replaceChildren(
+      h(
+        "div",
+        { class: "facts" },
+        fact("Marqueurs différents", scorers.size),
+        fact("Buts sans aide", unassisted, goals ? `${fmtPct.format(unassisted / goals)} des buts` : null),
+        fact("Buts des défenseurs", dGoals),
+        fact("Points des défenseurs", dPoints)
+      ),
+      h("h3", {}, "Combinaisons les plus productives"),
+      h("p", { class: "muted small" }, "Buts où les deux joueurs ont obtenu un point (but ou passe)."),
+      rankList(topPairs)
+    );
+  }
+
+  function renderAdvanced(played) {
+    renderStrength(played);
+    renderPeriods(played);
+    renderSplits(played);
+    renderDiscipline(played);
+    renderOffense(played);
+  }
+
   /* ---------- Games tab ---------- */
 
   function eventList(title, items, render) {
@@ -408,7 +677,7 @@
     );
     let details = null;
     if (g.played && (g.goals.length || g.penalties.length)) {
-      const periodLabel = (p) => (/^\d$/.test(p) ? `${p}e` : p);
+      const periodLabel = (p) => PERIOD_SHORT[periodKey(p)] ?? p;
       details = h(
         "details",
         {},
@@ -465,6 +734,7 @@
     renderGoalsChart(played);
     renderScorers(stats.skaters);
     renderPlayers(stats);
+    renderAdvanced(played);
     renderGames();
   }
 

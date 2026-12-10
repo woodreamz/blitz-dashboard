@@ -129,6 +129,8 @@ a { color: var(--accent); }
   scrollbar-width: none;
 }
 .tab-scroller {
+  /* Contains absolutely positioned (visually hidden) text, which would otherwise make the page itself scrollable. */
+  position: relative;
   flex: 1;
   min-block-size: 0;
   overflow-y: auto;
@@ -308,6 +310,19 @@ tr.us th { color: var(--accent); }
   .standings thead th:nth-child(n + 10),
   .standings tbody td:nth-child(n + 10) { display: none; }
 }
+
+/* Advanced stats */
+table.stat th:nth-child(2), table.stat td:nth-child(2) { text-align: end; }
+table.stat thead th:first-child { text-align: start; }
+table.stat tr.total th, table.stat tr.total td { font-weight: 700; border-block-end: 0; }
+.card h3 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 1.25rem 0 0.5rem; }
+.notes { list-style: none; padding: 0; margin: 0.75rem 0 0; display: grid; gap: 0.3rem; font-size: 0.85rem; color: var(--muted); }
+.notes strong { color: var(--text); }
+.rank-list { list-style: none; padding: 0; margin: 0; display: grid; }
+.rank-list li { display: flex; justify-content: space-between; gap: 1rem; padding-block: 0.4rem; border-block-end: 1px solid var(--line); font-size: 0.9rem; }
+.rank-list li span:last-child { font-variant-numeric: tabular-nums; font-weight: 650; color: var(--accent); white-space: nowrap; }
+#adv-periods-chart svg { max-inline-size: 34rem; margin-inline: auto; }
+.facts { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); }
 
 /* Staff */
 .staff { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); }

@@ -8,7 +8,7 @@ Ouvrir `index.html` dans un navigateur. Aucun serveur ni dépendance n'est requi
 
 ## Structure
 
-- `index.html` / `styles.css` / `app.js` : la page (Aperçu, Joueurs, Matchs, Classement).
+- `index.html` / `styles.css` / `app.js` : la page (Aperçu, Joueurs, Stats avancées, Matchs, Classement).
 - `data/team-data.js` : instantané des données (`window.TEAM_DATA`).
 - `scripts/build_data.py` : régénère `data/team-data.js` depuis l'API publique Spordle
   (`pub-api.play.spordle.com`), celle qu'utilise le site de l'AHMV.

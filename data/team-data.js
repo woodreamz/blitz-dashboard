@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-10T09:51-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-10T10:42-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-10T09:51-05:00",
+ "generatedAt": "2026-12-10T10:42-05:00",
  "source": "https://www.ahmv.net/fr/teams/212042",
  "team": {
   "id": 212042,
@@ -2167,8 +2167,8 @@ window.TEAM_DATA = {
      "ours": false,
      "player": "LUCAS D.",
      "playerId": 65,
-     "infraction": "Tripping",
-     "duration": "Minor"
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
     },
     {
      "period": "2",
@@ -2176,8 +2176,8 @@ window.TEAM_DATA = {
      "ours": false,
      "player": "SEBASTIAN S.",
      "playerId": 66,
-     "infraction": "Tripping",
-     "duration": "Minor"
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
     },
     {
      "period": "2",
@@ -2185,8 +2185,8 @@ window.TEAM_DATA = {
      "ours": false,
      "player": "RANZU Z.",
      "playerId": 67,
-     "infraction": "Tripping",
-     "duration": "Minor"
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
     },
     {
      "period": "3",
@@ -2194,8 +2194,8 @@ window.TEAM_DATA = {
      "ours": false,
      "player": "LUCAS D.",
      "playerId": 65,
-     "infraction": "Tripping",
-     "duration": "Minor"
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
     },
     {
      "period": "3",
@@ -2203,8 +2203,8 @@ window.TEAM_DATA = {
      "ours": true,
      "player": "GABRIEL N.",
      "playerId": 15,
-     "infraction": "Tripping",
-     "duration": "Minor"
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
     },
     {
      "period": "3",
@@ -2212,8 +2212,8 @@ window.TEAM_DATA = {
      "ours": false,
      "player": "MILAN T.",
      "playerId": 64,
-     "infraction": "Tripping",
-     "duration": "Minor"
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
     }
    ],
    "lineup": [
@@ -2290,8 +2290,8 @@ window.TEAM_DATA = {
      "ours": false,
      "player": "LUCA G.",
      "playerId": 68,
-     "infraction": "Interference",
-     "duration": "Minor"
+     "infraction": "Obstruction",
+     "duration": "Mineure"
     },
     {
      "period": "3",
@@ -2299,8 +2299,8 @@ window.TEAM_DATA = {
      "ours": true,
      "player": "MAXIM D.",
      "playerId": 5,
-     "infraction": "Interference",
-     "duration": "Minor"
+     "infraction": "Obstruction",
+     "duration": "Mineure"
     }
    ],
    "lineup": [
@@ -2453,8 +2453,8 @@ window.TEAM_DATA = {
      "ours": false,
      "player": "COLIN D.",
      "playerId": 71,
-     "infraction": "Tripping",
-     "duration": "Minor"
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
     },
     {
      "period": "1",
@@ -2462,8 +2462,8 @@ window.TEAM_DATA = {
      "ours": true,
      "player": "ETIENNE H.",
      "playerId": 14,
-     "infraction": "Tripping",
-     "duration": "Minor"
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
     },
     {
      "period": "1",
@@ -2471,8 +2471,8 @@ window.TEAM_DATA = {
      "ours": true,
      "player": "ALEC L.",
      "playerId": 16,
-     "infraction": "Body-Checking",
-     "duration": "Minor"
+     "infraction": "Mise en échec corporelle",
+     "duration": "Mineure"
     },
     {
      "period": "2",
@@ -2480,8 +2480,8 @@ window.TEAM_DATA = {
      "ours": false,
      "player": "CHARLIE U.",
      "playerId": 72,
-     "infraction": "Body-Checking",
-     "duration": "Minor"
+     "infraction": "Mise en échec corporelle",
+     "duration": "Mineure"
     },
     {
      "period": "2",
@@ -2489,8 +2489,8 @@ window.TEAM_DATA = {
      "ours": true,
      "player": "DYLAN T.",
      "playerId": 12,
-     "infraction": "Tripping",
-     "duration": "Minor"
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
     },
     {
      "period": "3",
@@ -2498,8 +2498,8 @@ window.TEAM_DATA = {
      "ours": false,
      "player": "HAMISH C.",
      "playerId": 70,
-     "infraction": "Body-Checking",
-     "duration": "Minor"
+     "infraction": "Mise en échec corporelle",
+     "duration": "Mineure"
     }
    ],
    "lineup": [
@@ -2598,7 +2598,7 @@ window.TEAM_DATA = {
      "ours": false,
      "player": "JAMES C.",
      "playerId": 76,
-     "infraction": "Slashing",
+     "infraction": "Coup de bâton",
      "duration": "Match"
     },
     {
@@ -2607,7 +2607,7 @@ window.TEAM_DATA = {
      "ours": true,
      "player": "JAKE D.",
      "playerId": 17,
-     "infraction": "Head Contact",
+     "infraction": "Contact à la tête",
      "duration": "Match"
     },
     {
@@ -2616,8 +2616,8 @@ window.TEAM_DATA = {
      "ours": true,
      "player": "JUSTIN L.",
      "playerId": 10,
-     "infraction": "Interference",
-     "duration": "Minor"
+     "infraction": "Obstruction",
+     "duration": "Mineure"
     }
    ],
    "lineup": [

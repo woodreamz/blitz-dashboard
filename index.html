@@ -31,6 +31,7 @@
       <div class="wrap tablist" focusgroup="tablist nomemory" aria-label="Sections du tableau de bord">
         <button type="button" id="tab-overview" aria-selected="true" focusgroupstart>Aperçu</button>
         <button type="button" id="tab-players" aria-selected="false">Joueurs</button>
+        <button type="button" id="tab-advanced" aria-selected="false">Stats avancées</button>
         <button type="button" id="tab-games" aria-selected="false">Matchs</button>
         <button type="button" id="tab-standings" aria-selected="false">Classement</button>
       </div>
@@ -136,6 +137,47 @@
             <h2>Personnel d'équipe</h2>
             <ul class="staff" id="staff"></ul>
           </article>
+        </div>
+      </section>
+
+      <section role="tabpanel" aria-labelledby="tab-advanced" id="panel-advanced" hidden>
+        <div class="panel-body">
+          <div class="filters">
+            <label>Type
+              <select id="advanced-type" class="type-filter">
+                <option value="">Tous</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="grid-2">
+            <article class="card">
+              <h2>Buts selon la situation</h2>
+              <div id="adv-strength"></div>
+            </article>
+            <article class="card">
+              <h2 id="adv-periods-title">Buts par période</h2>
+              <div class="chart" id="adv-periods-chart" role="img" aria-labelledby="adv-periods-title"></div>
+              <p class="legend"><span class="swatch gf"></span>Buts pour <span class="swatch ga"></span>Buts contre</p>
+              <div id="adv-periods"></div>
+            </article>
+          </div>
+
+          <article class="card">
+            <h2>Fiche selon le déroulement du match</h2>
+            <div id="adv-splits"></div>
+          </article>
+
+          <div class="grid-2">
+            <article class="card">
+              <h2>Discipline</h2>
+              <div id="adv-discipline"></div>
+            </article>
+            <article class="card">
+              <h2>Production offensive</h2>
+              <div id="adv-offense"></div>
+            </article>
+          </div>
         </div>
       </section>
 

@@ -52,6 +52,20 @@ def event_order(e):
     return (PERIOD_ORDER.get(str(gt.get("period")), 9), t)
 
 
+# Out-of-province game sheets (e.g. tournaments in Ontario) come without French labels.
+INFRACTION_FR = {
+    "Tripping": "Faire trébucher", "Interference": "Obstruction", "Body-Checking": "Mise en échec corporelle",
+    "Body Checking": "Mise en échec corporelle", "Slashing": "Coup de bâton", "Head Contact": "Contact à la tête",
+    "Hooking": "Accrocher", "Holding": "Retenir", "Roughing": "Rudesse", "Cross-Checking": "Donner un double échec",
+    "Cross Checking": "Donner un double échec", "Checking from Behind": "Mise en échec par derrière",
+    "High-Sticking": "Bâton élevé", "High Sticking": "Bâton élevé", "Too Many Players": "Trop de joueurs sur la glace",
+    "Unsportsmanlike Conduct": "Conduite antisportive", "Delay of Game": "Retarder le match", "Elbowing": "Coup de coude",
+    "Kneeing": "Coup de genou", "Boarding": "Mise en échec contre la bande", "Charging": "Charger", "Spearing": "Darder",
+    "Butt-Ending": "Six pouces", "Holding the Stick": "Retenir le bâton", "Fighting": "Bagarre",
+}
+DURATION_FR = {"Minor": "Mineure", "Major": "Majeure", "Double Minor": "Double mineure", "Misconduct": "Inconduite",
+               "Game Misconduct": "Inconduite de partie"}
+
 TYPE_FR = {"League": "Saison", "Tournament": "Tournoi", "Exhibition": "Hors-concours", "Playoffs": "Séries"}
 
 out_games = []
@@ -122,8 +136,9 @@ for g in games:
                 "ours": ev["teamId"] == TEAM_ID,
                 "player": (ev.get("participant") or {}).get("fullName"),
                 "playerId": (ev.get("participant") or {}).get("participantId"),
-                "infraction": ((ev.get("i18n") or {}).get("fr") or {}).get("infraction") or ev.get("infraction"),
-                "duration": fr(ev.get("duration")),
+                "infraction": ((ev.get("i18n") or {}).get("fr") or {}).get("infraction")
+                or INFRACTION_FR.get(ev.get("infraction"), ev.get("infraction")),
+                "duration": DURATION_FR.get(fr(ev.get("duration")), fr(ev.get("duration"))),
             })
         entry["goals"] = goals
         entry["penalties"] = pens
