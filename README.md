@@ -33,7 +33,7 @@ liste déroulante ; la première équipe est affichée par défaut.
 
 ## Mettre à jour les données
 
-Automatiquement : le workflow GitHub Actions lance le script chaque jour vers 5 h (heure de l'Est)
+Automatiquement : le workflow GitHub Actions lance le script deux fois par jour, vers 5 h 30 et 12 h 30 (heure de Montréal),
 et publie le site. Il peut aussi être lancé à la main (onglet Actions → « Run workflow »).
 La clé doit être enregistrée dans le secret de dépôt `SPORDLE_API_KEY`.
 
