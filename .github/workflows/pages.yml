@@ -24,24 +24,23 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Mettre à jour les données Spordle
-        if: github.event_name != 'push'
         env:
           SPORDLE_API_KEY: ${{ secrets.SPORDLE_API_KEY }}
         run: python3 scripts/build_data.py
 
-      # Ignore the generation timestamp so a commit only happens when the stats actually change.
-      - name: Enregistrer les données si elles ont changé
-        if: github.event_name != 'push'
+      # Always commit, even when only the generation time changed: it records when Spordle was last checked.
+      - name: Enregistrer les données
         run: |
-          if git diff --quiet -I 'generatedAt' -I 'Générées le' -- data/; then
-            git checkout -- data/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
             echo "Aucun changement dans les données."
           else
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/
             git commit -m "Mise à jour des données"
-            git push
+            # main may have moved since checkout (e.g. a push during a scheduled run).
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
 
       - name: Préparer le site
