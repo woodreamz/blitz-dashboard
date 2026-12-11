@@ -4,9 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    # 5 h 30 et 12 h 30 à Montréal. Éviter le début de l'heure : GitHub y retarde ou abandonne les tâches planifiées.
-    - cron: "30 5,12 * * *"
-      timezone: "America/Toronto"
+    # Toutes les 2 heures, à la 17e minute (UTC). Éviter le début de l'heure : GitHub y retarde ou abandonne les tâches planifiées.
+    - cron: "17 */2 * * *"
   workflow_dispatch:
 
 concurrency:

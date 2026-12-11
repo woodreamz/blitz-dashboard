@@ -33,8 +33,8 @@ liste déroulante ; la première équipe est affichée par défaut.
 
 ## Mettre à jour les données
 
-Automatiquement : le workflow GitHub Actions lance le script à chaque push sur `main` et deux fois
-par jour, vers 5 h 30 et 12 h 30 (heure de Montréal), puis publie le site. Les données sont enregistrées
+Automatiquement : le workflow GitHub Actions lance le script à chaque push sur `main` et toutes
+les 2 heures (à la 17e minute), puis publie le site. Les données sont enregistrées
 à chaque exécution, même sans nouveau match : l'heure affichée au bas de la page indique donc la
 dernière vérification. Le workflow peut aussi être lancé à la main (onglet Actions → « Run workflow »).
 La clé doit être enregistrée dans le secret de dépôt `SPORDLE_API_KEY`.
