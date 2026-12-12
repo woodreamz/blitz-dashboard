@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-12T09:45-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-12T12:17-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-12T09:45-05:00",
+ "generatedAt": "2026-12-12T12:17-05:00",
  "source": "https://www.ahmv.net/fr/teams/182223",
  "team": {
   "id": 182223,
@@ -2257,7 +2257,204 @@ window.TEAM_DATA = {
    "scheduleType": "Saison",
    "venue": "Isatis Sport Chambly (Action Mitsubishi) – Chambly",
    "status": "Active",
-   "played": false
+   "played": true,
+   "goalsFor": 4,
+   "goalsAgainst": 3,
+   "result": "V",
+   "winLossType": "regulation",
+   "pim": 2,
+   "ppg": 1,
+   "ppo": 4,
+   "oppPpg": 0,
+   "oppPpo": 1,
+   "goals": [
+    {
+     "period": "1",
+     "time": "00:29",
+     "ours": true,
+     "scorer": "LÉO D.",
+     "scorerId": 11,
+     "number": 61,
+     "assists": [
+      {
+       "name": "LOUIS P.",
+       "id": 6,
+       "number": 48
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "06:40",
+     "ours": false,
+     "scorer": "JUSTIN P.",
+     "scorerId": 64,
+     "number": 90,
+     "assists": [
+      {
+       "name": "CHARLES B.",
+       "id": 65,
+       "number": 64
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "04:08",
+     "ours": true,
+     "scorer": "AXEL P.",
+     "scorerId": 13,
+     "number": 64,
+     "assists": [
+      {
+       "name": "LÉO D.",
+       "id": 11,
+       "number": 61
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "01:14",
+     "ours": false,
+     "scorer": "JACOB M.",
+     "scorerId": 66,
+     "number": 61,
+     "assists": [
+      {
+       "name": "JUSTIN P.",
+       "id": 64,
+       "number": 90
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "00:30",
+     "ours": true,
+     "scorer": "MAYSON R.",
+     "scorerId": 9,
+     "number": 68,
+     "assists": [],
+     "pp": true,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "3",
+     "time": "09:12",
+     "ours": true,
+     "scorer": "LÉO D.",
+     "scorerId": 11,
+     "number": 61,
+     "assists": [
+      {
+       "name": "ARNAUD D.",
+       "id": 8,
+       "number": 55
+      },
+      {
+       "name": "LOUIS P.",
+       "id": 6,
+       "number": 48
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "3",
+     "time": "06:22",
+     "ours": false,
+     "scorer": "EVAN T.",
+     "scorerId": 67,
+     "number": 13,
+     "assists": [
+      {
+       "name": "MARC-EDOUARD T.",
+       "id": 68,
+       "number": 19
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    }
+   ],
+   "penalties": [
+    {
+     "period": "1",
+     "time": "03:20",
+     "ours": true,
+     "player": "LOUIS P.",
+     "playerId": 6,
+     "infraction": "Obstruction",
+     "duration": "Mineure"
+    },
+    {
+     "period": "2",
+     "time": "05:20",
+     "ours": false,
+     "player": "JOSH P.",
+     "playerId": 69,
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
+    },
+    {
+     "period": "2",
+     "time": "00:46",
+     "ours": false,
+     "player": "JOSH P.",
+     "playerId": 69,
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "05:35",
+     "ours": false,
+     "player": "JAMES-JULIUS C.",
+     "playerId": 70,
+     "infraction": "Mise en échec corporelle",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "04:05",
+     "ours": false,
+     "player": "ZACK C.",
+     "playerId": 71,
+     "infraction": "Retenir",
+     "duration": "Mineure"
+    }
+   ],
+   "lineup": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    9,
+    3
+   ],
+   "goalieId": 3
   },
   {
    "id": 942980,
@@ -2733,24 +2930,45 @@ window.TEAM_DATA = {
      "teamId": 182230,
      "team": "RAPIDES 1 CHAMBLY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
+     "gp": 12,
+     "w": 6,
+     "l": 4,
+     "t": 2,
+     "pts": 26,
+     "gf": 44,
+     "ga": 27,
+     "diff": 17,
+     "pim": 20,
+     "ppPct": 11.11,
+     "pkPct": 77.78,
+     "ppFraction": "1/9",
+     "pkFraction": "7/9",
+     "sportsmanship": 12,
+     "pointsPct": 0.722
+    },
+    {
+     "rank": 7,
+     "teamId": 182223,
+     "team": "BLITZ 1 VARENNES",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
      "gp": 11,
      "w": 6,
      "l": 3,
      "t": 2,
      "pts": 25,
-     "gf": 41,
+     "gf": 44,
      "ga": 23,
-     "diff": 18,
-     "pim": 12,
-     "ppPct": 12.5,
-     "pkPct": 80,
-     "ppFraction": "1/8",
-     "pkFraction": "4/5",
+     "diff": 21,
+     "pim": 18,
+     "ppPct": 33.33,
+     "pkPct": 87.5,
+     "ppFraction": "3/9",
+     "pkFraction": "7/8",
      "sportsmanship": 11,
      "pointsPct": 0.758
     },
     {
-     "rank": 7,
+     "rank": 8,
      "teamId": 182210,
      "team": "SEIGNEURS 2 BOUCHERVILLE",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-8946-6f18-a81f-06ba8f7ba4e0/logos/1ebc017d-45ea-649a-a263-06213da53fb2.png",
@@ -2771,7 +2989,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.758
     },
     {
-     "rank": 8,
+     "rank": 9,
      "teamId": 182211,
      "team": "SEIGNEURS 1 BOUCHERVILLE",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-8946-6f18-a81f-06ba8f7ba4e0/logos/1ebc017d-45ea-649a-a263-06213da53fb2.png",
@@ -2792,7 +3010,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.727
     },
     {
-     "rank": 9,
+     "rank": 10,
      "teamId": 215759,
      "team": "PRÉDATEURS 4 VALLÉE RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f1a23fd-dfd7-6e94-b2bf-06262b6b783d/logos/small/1f1a2401-c0a3-60b0-9da5-06359e8128b5.png",
@@ -2813,7 +3031,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.727
     },
     {
-     "rank": 10,
+     "rank": 11,
      "teamId": 182217,
      "team": "BLITZ 2 VARENNES",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
@@ -2834,7 +3052,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.767
     },
     {
-     "rank": 11,
+     "rank": 12,
      "teamId": 182235,
      "team": "CASTORS ROUVILLE",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacf-d5d4-67fc-998f-06ba8f7ba4e0/logos/1ebc017d-3978-6b12-9db3-0255dd204abc.jpg",
@@ -2853,27 +3071,6 @@ window.TEAM_DATA = {
      "pkFraction": "6/9",
      "sportsmanship": 12,
      "pointsPct": 0.639
-    },
-    {
-     "rank": 12,
-     "teamId": 182223,
-     "team": "BLITZ 1 VARENNES",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
-     "gp": 10,
-     "w": 5,
-     "l": 3,
-     "t": 2,
-     "pts": 22,
-     "gf": 40,
-     "ga": 20,
-     "diff": 20,
-     "pim": 16,
-     "ppPct": 40,
-     "pkPct": 85.71,
-     "ppFraction": "2/5",
-     "pkFraction": "6/7",
-     "sportsmanship": 10,
-     "pointsPct": 0.733
     },
     {
      "rank": 13,
