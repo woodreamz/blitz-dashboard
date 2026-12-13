@@ -11,5 +11,11 @@ window.TEAMS = [
   "id": 182223,
   "category": "M11 B",
   "name": "BLITZ 1 VARENNES"
+ },
+ {
+  "slug": "m13-aa-grand-ducs-1-richelieu",
+  "id": 181419,
+  "category": "M13 AA",
+  "name": "GRAND DUCS 1 RICHELIEU"
  }
 ];

@@ -21,7 +21,21 @@ HEADERS = {
 TEAMS = [
     212042,  # M13 A – Blitz 2 Varennes
     182223,  # M11 B – Blitz 1 Varennes
+    181419,  # M13 AA – Grand Ducs 1 Richelieu (Regroupement Grands-Ducs Richelieu)
 ]
+# Spordle office names are short or in capitals; use a readable name for the known ones.
+ASSOCIATION_NAMES = {6177: "Association de hockey mineur de Varennes"}
+SMALL_WORDS = {"de", "du", "des", "la", "le", "les", "et", "en", "d", "l"}
+
+
+def association_name(office):
+    if office.get("id") in ASSOCIATION_NAMES:
+        return ASSOCIATION_NAMES[office["id"]]
+    name = fr(office) or ""
+    if name.isupper():
+        words = re.split(r"(\s+|-)", name.lower())
+        name = "".join(w if (i and w in SMALL_WORDS) else w[:1].upper() + w[1:] for i, w in enumerate(words))
+    return name
 TZ = zoneinfo.ZoneInfo("America/Toronto")
 DATA_DIR = pathlib.Path(__file__).resolve().parent.parent / "data"
 
@@ -126,7 +140,7 @@ def anonymize(d):
 
 
 def build_team(team_id):
-    team = get(f"teams/{team_id}", {"include": ["category"]})
+    team = get(f"teams/{team_id}", {"include": ["category", "office"]})
     schedules = get(f"teams/{team_id}/schedules", {"include": ["office"]})
     games = get("games", {
         "order": ["startTime ASC"],
@@ -262,7 +276,7 @@ def build_team(team_id):
             "id": team_id, "name": team["name"], "shortName": team["shortName"],
             "category": fr(team["category"]), "season": team["seasonId"], "logo": team.get("logoUrl"),
             "homeColor": team.get("homeColor"), "awayColor": team.get("awayColor"),
-            "association": "Association de hockey mineur de Varennes",
+            "association": association_name(team.get("office") or {}),
         },
         "coaches": sorted(coaches.values(), key=lambda c: (c["role"] != "Head Coach", c["name"])),
         "schedules": [{"id": s["id"], "name": s["name"], "type": TYPE_FR.get(s["type"], s["type"]), "league": fr(s.get("office"))} for s in schedules],
