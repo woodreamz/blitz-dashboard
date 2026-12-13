@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-13T13:58-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-13T18:46-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-13T13:58-05:00",
+ "generatedAt": "2026-12-13T18:46-05:00",
  "source": "https://www.ahmv.net/fr/teams/181419",
  "team": {
   "id": 181419,
@@ -6045,21 +6045,21 @@ window.TEAM_DATA = {
      "teamId": 181426,
      "team": "FORTS 1 CHAMBLY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1edf10c1-cd9b-67d8-af29-02526a10bd56/logos/1edf10c1-cd85-658c-abf3-02526a10bd56.jpg",
-     "gp": 16,
+     "gp": 17,
      "w": 0,
-     "l": 15,
+     "l": 16,
      "t": 1,
-     "pts": 18,
-     "gf": 32,
-     "ga": 121,
-     "diff": -89,
-     "pim": 126,
+     "pts": 19,
+     "gf": 33,
+     "ga": 125,
+     "diff": -92,
+     "pim": 134,
      "ppPct": 9.43,
-     "pkPct": 75.44,
+     "pkPct": 74.58,
      "ppFraction": "5/53",
-     "pkFraction": "43/57",
-     "sportsmanship": 16,
-     "pointsPct": 0.375
+     "pkFraction": "44/59",
+     "sportsmanship": 17,
+     "pointsPct": 0.373
     },
     {
      "rank": 16,
@@ -6087,21 +6087,21 @@ window.TEAM_DATA = {
      "teamId": 181434,
      "team": "GLADIATEURS ROUSSILLON",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f15dee9-baa5-6f2a-90c8-0602a60cf5a7/logos/small/1f19641d-933a-6014-8979-0208ea6a2381.png",
-     "gp": 13,
-     "w": 1,
+     "gp": 14,
+     "w": 2,
      "l": 12,
      "t": 0,
-     "pts": 12,
-     "gf": 15,
-     "ga": 66,
-     "diff": -51,
-     "pim": 128,
-     "ppPct": 13.04,
+     "pts": 15,
+     "gf": 19,
+     "ga": 67,
+     "diff": -48,
+     "pim": 132,
+     "ppPct": 14.58,
      "pkPct": 73.91,
-     "ppFraction": "6/46",
+     "ppFraction": "7/48",
      "pkFraction": "34/46",
-     "sportsmanship": 10,
-     "pointsPct": 0.308
+     "sportsmanship": 11,
+     "pointsPct": 0.357
     }
    ]
   }
