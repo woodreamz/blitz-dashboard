@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-13T01:26-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-13T13:58-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-13T01:26-05:00",
+ "generatedAt": "2026-12-13T13:58-05:00",
  "source": "https://www.ahmv.net/fr/teams/181419",
  "team": {
   "id": 181419,
@@ -5874,6 +5874,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 7,
+     "teamId": 181427,
+     "team": "GRIFFON 1 RICHELIEU",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1ed22d0b-7e9e-63de-ae9e-0203e3f8a0f8/logos/1ed22d0b-7ecc-6b8a-bc7d-0203e3f8a0f8.png",
+     "gp": 14,
+     "w": 10,
+     "l": 4,
+     "t": 0,
+     "pts": 34,
+     "gf": 76,
+     "ga": 44,
+     "diff": 32,
+     "pim": 109,
+     "ppPct": 23.81,
+     "pkPct": 90.48,
+     "ppFraction": "10/42",
+     "pkFraction": "38/42",
+     "sportsmanship": 13,
+     "pointsPct": 0.81
+    },
+    {
+     "rank": 8,
      "teamId": 181437,
      "team": "SELECTS 1 COLLEGE FRANCAIS",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0422d4-6170-6c44-bbe5-0627b38ad1df/logos/1f0422d4-615a-61d8-a405-0627b38ad1df.jpg",
@@ -5894,7 +5915,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.756
     },
     {
-     "rank": 8,
+     "rank": 9,
      "teamId": 211257,
      "team": "GRIFFON 2 RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ededd63-b899-6196-835e-06bba40fa00c/logos/1ededd63-b8b6-6728-95ff-06bba40fa00c.jpg",
@@ -5915,7 +5936,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.733
     },
     {
-     "rank": 9,
+     "rank": 10,
      "teamId": 214225,
      "team": "MARINIERS SOREL-TRACY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
@@ -5934,27 +5955,6 @@ window.TEAM_DATA = {
      "pkFraction": "40/48",
      "sportsmanship": 15,
      "pointsPct": 0.667
-    },
-    {
-     "rank": 10,
-     "teamId": 181427,
-     "team": "GRIFFON 1 RICHELIEU",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1ed22d0b-7e9e-63de-ae9e-0203e3f8a0f8/logos/1ed22d0b-7ecc-6b8a-bc7d-0203e3f8a0f8.png",
-     "gp": 13,
-     "w": 9,
-     "l": 4,
-     "t": 0,
-     "pts": 31,
-     "gf": 70,
-     "ga": 43,
-     "diff": 27,
-     "pim": 105,
-     "ppPct": 24.32,
-     "pkPct": 90,
-     "ppFraction": "9/37",
-     "pkFraction": "36/40",
-     "sportsmanship": 12,
-     "pointsPct": 0.795
     },
     {
      "rank": 11,
@@ -6003,21 +6003,21 @@ window.TEAM_DATA = {
      "teamId": 212801,
      "team": "ÉLITES ST-LAURENT",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f194cf9-9e79-6cee-8116-06749dcb47fd/logos/small/1f194d18-3f35-634a-ad5d-0208ea6a2381.png",
-     "gp": 13,
+     "gp": 14,
      "w": 5,
-     "l": 8,
+     "l": 9,
      "t": 0,
-     "pts": 22,
-     "gf": 45,
-     "ga": 57,
-     "diff": -12,
-     "pim": 108,
-     "ppPct": 14.29,
-     "pkPct": 78.57,
-     "ppFraction": "7/49",
-     "pkFraction": "33/42",
-     "sportsmanship": 12,
-     "pointsPct": 0.564
+     "pts": 23,
+     "gf": 46,
+     "ga": 63,
+     "diff": -17,
+     "pim": 118,
+     "ppPct": 13.73,
+     "pkPct": 78.72,
+     "ppFraction": "7/51",
+     "pkFraction": "37/47",
+     "sportsmanship": 13,
+     "pointsPct": 0.548
     },
     {
      "rank": 14,

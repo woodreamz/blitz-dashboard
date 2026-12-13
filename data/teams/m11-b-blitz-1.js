@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-13T01:25-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-13T13:58-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-13T01:25-05:00",
+ "generatedAt": "2026-12-13T13:58-05:00",
  "source": "https://www.ahmv.net/fr/teams/182223",
  "team": {
   "id": 182223,
@@ -2469,7 +2469,143 @@ window.TEAM_DATA = {
    "scheduleType": "Saison",
    "venue": "Sportplex de l'Énergie (Glace 1) – Varennes",
    "status": "Active",
-   "played": false
+   "played": true,
+   "goalsFor": 3,
+   "goalsAgainst": 1,
+   "result": "V",
+   "winLossType": "regulation",
+   "pim": 2,
+   "ppg": 0,
+   "ppo": 2,
+   "oppPpg": 1,
+   "oppPpo": 1,
+   "goals": [
+    {
+     "period": "1",
+     "time": "04:21",
+     "ours": true,
+     "scorer": "AXEL P.",
+     "scorerId": 13,
+     "number": 64,
+     "assists": [
+      {
+       "name": "LÉO D.",
+       "id": 11,
+       "number": 61
+      },
+      {
+       "name": "LOUIS P.",
+       "id": 6,
+       "number": 48
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "09:39",
+     "ours": true,
+     "scorer": "LOUIS P.",
+     "scorerId": 6,
+     "number": 48,
+     "assists": [
+      {
+       "name": "AXEL P.",
+       "id": 13,
+       "number": 64
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "00:55",
+     "ours": false,
+     "scorer": "VICTOR B.",
+     "scorerId": 72,
+     "number": 49,
+     "assists": [
+      {
+       "name": "RAPHAEL G.",
+       "id": 73,
+       "number": 59
+      }
+     ],
+     "pp": true,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "3",
+     "time": "06:06",
+     "ours": true,
+     "scorer": "LÉO D.",
+     "scorerId": 11,
+     "number": 61,
+     "assists": [
+      {
+       "name": "AXEL P.",
+       "id": 13,
+       "number": 64
+      },
+      {
+       "name": "CHARLIE B.",
+       "id": 4,
+       "number": 45
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    }
+   ],
+   "penalties": [
+    {
+     "period": "2",
+     "time": "04:54",
+     "ours": false,
+     "player": "TAYLOR L.",
+     "playerId": 74,
+     "infraction": "Mise en échec corporelle",
+     "duration": "Mineure"
+    },
+    {
+     "period": "2",
+     "time": "02:31",
+     "ours": true,
+     "player": "LOUKA EDWARD H.",
+     "playerId": 5,
+     "infraction": "Coup de bâton",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "01:26",
+     "ours": false,
+     "player": "TAYLOR L.",
+     "playerId": 74,
+     "infraction": "Accrocher",
+     "duration": "Mineure"
+    }
+   ],
+   "lineup": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    9,
+    3
+   ],
+   "goalieId": 3
   },
   {
    "id": 1050094,
@@ -2822,6 +2958,27 @@ window.TEAM_DATA = {
    "rows": [
     {
      "rank": 1,
+     "teamId": 182229,
+     "team": "RAPIDES 2 CHAMBLY",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
+     "gp": 12,
+     "w": 8,
+     "l": 2,
+     "t": 2,
+     "pts": 30,
+     "gf": 57,
+     "ga": 16,
+     "diff": 41,
+     "pim": 24,
+     "ppPct": 14.29,
+     "pkPct": 100,
+     "ppFraction": "2/14",
+     "pkFraction": "8/8",
+     "sportsmanship": 12,
+     "pointsPct": 0.833
+    },
+    {
+     "rank": 2,
      "teamId": 189806,
      "team": "RAPIDES 3 CHAMBLY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
@@ -2842,7 +2999,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.909
     },
     {
-     "rank": 2,
+     "rank": 3,
      "teamId": 182225,
      "team": "ÉPERVIERS ST-BRUNO",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0420cf-2773-614c-be0d-06ec3eeea2d1/logos/1f0420cf-2760-6588-a13f-06ec3eeea2d1.png",
@@ -2863,7 +3020,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.879
     },
     {
-     "rank": 3,
+     "rank": 4,
      "teamId": 182255,
      "team": "MARINIERS 1 SOREL-TRACY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
@@ -2884,28 +3041,28 @@ window.TEAM_DATA = {
      "pointsPct": 0.806
     },
     {
-     "rank": 4,
-     "teamId": 182229,
-     "team": "RAPIDES 2 CHAMBLY",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
-     "gp": 11,
+     "rank": 5,
+     "teamId": 182223,
+     "team": "BLITZ 1 VARENNES",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
+     "gp": 12,
      "w": 7,
-     "l": 2,
+     "l": 3,
      "t": 2,
-     "pts": 27,
-     "gf": 52,
-     "ga": 15,
-     "diff": 37,
-     "pim": 16,
-     "ppPct": 18.18,
-     "pkPct": 100,
-     "ppFraction": "2/11",
-     "pkFraction": "4/4",
-     "sportsmanship": 11,
-     "pointsPct": 0.818
+     "pts": 28,
+     "gf": 47,
+     "ga": 24,
+     "diff": 23,
+     "pim": 20,
+     "ppPct": 27.27,
+     "pkPct": 77.78,
+     "ppFraction": "3/11",
+     "pkFraction": "7/9",
+     "sportsmanship": 12,
+     "pointsPct": 0.778
     },
     {
-     "rank": 5,
+     "rank": 6,
      "teamId": 182211,
      "team": "SEIGNEURS 1 BOUCHERVILLE",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-8946-6f18-a81f-06ba8f7ba4e0/logos/1ebc017d-45ea-649a-a263-06213da53fb2.png",
@@ -2926,7 +3083,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.75
     },
     {
-     "rank": 6,
+     "rank": 7,
      "teamId": 215759,
      "team": "PRÉDATEURS 4 VALLÉE RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f1a23fd-dfd7-6e94-b2bf-06262b6b783d/logos/small/1f1a2401-c0a3-60b0-9da5-06359e8128b5.png",
@@ -2947,7 +3104,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.75
     },
     {
-     "rank": 7,
+     "rank": 8,
      "teamId": 182219,
      "team": "MOUSQUETAIRES 1 ST-HYACINTHE",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
@@ -2968,7 +3125,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.788
     },
     {
-     "rank": 8,
+     "rank": 9,
      "teamId": 182230,
      "team": "RAPIDES 1 CHAMBLY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
@@ -2987,27 +3144,6 @@ window.TEAM_DATA = {
      "pkFraction": "7/9",
      "sportsmanship": 12,
      "pointsPct": 0.722
-    },
-    {
-     "rank": 9,
-     "teamId": 182223,
-     "team": "BLITZ 1 VARENNES",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
-     "gp": 11,
-     "w": 6,
-     "l": 3,
-     "t": 2,
-     "pts": 25,
-     "gf": 44,
-     "ga": 23,
-     "diff": 21,
-     "pim": 18,
-     "ppPct": 33.33,
-     "pkPct": 87.5,
-     "ppFraction": "3/9",
-     "pkFraction": "7/8",
-     "sportsmanship": 11,
-     "pointsPct": 0.758
     },
     {
      "rank": 10,
@@ -3035,21 +3171,21 @@ window.TEAM_DATA = {
      "teamId": 182217,
      "team": "BLITZ 2 VARENNES",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
-     "gp": 11,
+     "gp": 12,
      "w": 6,
-     "l": 4,
+     "l": 5,
      "t": 1,
-     "pts": 23,
-     "gf": 24,
-     "ga": 22,
-     "diff": 2,
-     "pim": 61,
-     "ppPct": 27.27,
+     "pts": 24,
+     "gf": 25,
+     "ga": 27,
+     "diff": -2,
+     "pim": 67,
+     "ppPct": 20,
      "pkPct": 100,
-     "ppFraction": "3/11",
-     "pkFraction": "14/14",
-     "sportsmanship": 10,
-     "pointsPct": 0.697
+     "ppFraction": "3/15",
+     "pkFraction": "17/17",
+     "sportsmanship": 11,
+     "pointsPct": 0.667
     },
     {
      "rank": 12,
@@ -3158,6 +3294,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 17,
+     "teamId": 182221,
+     "team": "MOUSQUETAIRES 2 ST-HYACINTHE",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
+     "gp": 12,
+     "w": 3,
+     "l": 6,
+     "t": 3,
+     "pts": 21,
+     "gf": 23,
+     "ga": 29,
+     "diff": -6,
+     "pim": 28,
+     "ppPct": 28.57,
+     "pkPct": 76.92,
+     "ppFraction": "2/7",
+     "pkFraction": "10/13",
+     "sportsmanship": 12,
+     "pointsPct": 0.583
+    },
+    {
+     "rank": 18,
      "teamId": 182224,
      "team": "HARFANGS ST-BRUNO",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0420cf-2760-63bc-ace6-06ec3eeea2d1/logos/1f0420cf-274e-61ee-b7e6-06ec3eeea2d1.png",
@@ -3174,27 +3331,6 @@ window.TEAM_DATA = {
      "pkPct": 80,
      "ppFraction": "0/4",
      "pkFraction": "4/5",
-     "sportsmanship": 11,
-     "pointsPct": 0.606
-    },
-    {
-     "rank": 18,
-     "teamId": 182221,
-     "team": "MOUSQUETAIRES 2 ST-HYACINTHE",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
-     "gp": 11,
-     "w": 3,
-     "l": 5,
-     "t": 3,
-     "pts": 20,
-     "gf": 22,
-     "ga": 26,
-     "diff": -4,
-     "pim": 24,
-     "ppPct": 16.67,
-     "pkPct": 72.73,
-     "ppFraction": "1/6",
-     "pkFraction": "8/11",
      "sportsmanship": 11,
      "pointsPct": 0.606
     },
