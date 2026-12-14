@@ -22,6 +22,15 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      # Finished games' sheets are cached between runs so only new games hit the Spordle API.
+      # Each run saves under a new key; restore picks the most recent one.
+      - name: Restaurer le cache des feuilles de match
+        uses: actions/cache/restore@v6
+        with:
+          path: .cache/spordle
+          key: spordle-${{ github.run_id }}
+          restore-keys: spordle-
+
       - name: Mettre à jour les données Spordle
         env:
           SPORDLE_API_KEY: ${{ secrets.SPORDLE_API_KEY }}
@@ -41,6 +50,12 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+
+      - name: Sauvegarder le cache des feuilles de match
+        uses: actions/cache/save@v6
+        with:
+          path: .cache/spordle
+          key: spordle-${{ github.run_id }}
 
       - name: Préparer le site
         run: |

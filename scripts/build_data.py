@@ -4,6 +4,11 @@ et génère les fichiers de données du tableau de bord :
 - data/teams.js : liste des équipes (la première est l'équipe affichée par défaut) ;
 - data/teams/<slug>.js : données anonymisées d'une équipe.
 
+Les feuilles de match et alignements des matchs terminés sont gardés dans .cache/spordle/
+(non versionné ; conservé entre les exécutions par le cache GitHub Actions) : seuls les nouveaux
+matchs sont demandés à l'API. La fiche de chaque équipe (nom, catégorie, logo, organisation) y est
+aussi gardée ; supprimer .cache/spordle/team-<id>.json pour la rafraîchir.
+
 Usage : SPORDLE_API_KEY=... python3 scripts/build_data.py
 """
 import json, os, re, unicodedata, urllib.parse, subprocess, datetime, zoneinfo, pathlib
@@ -37,10 +42,16 @@ def association_name(office):
         name = "".join(w if (i and w in SMALL_WORDS) else w[:1].upper() + w[1:] for i, w in enumerate(words))
     return name
 TZ = zoneinfo.ZoneInfo("America/Toronto")
-DATA_DIR = pathlib.Path(__file__).resolve().parent.parent / "data"
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT / "data"
+# Raw Spordle responses (full names): never commit or publish this directory.
+CACHE_DIR = ROOT / ".cache" / "spordle"
+api_calls = 0
 
 
 def get(path, flt=None):
+    global api_calls
+    api_calls += 1
     url = f"{API}/{path}"
     if flt is not None:
         url += ("&" if "?" in url else "?") + "filter=" + urllib.parse.quote(json.dumps(flt))
@@ -48,6 +59,38 @@ def get(path, flt=None):
     for k, v in HEADERS.items():
         cmd += ["-H", f"{k}: {v}"]
     return json.loads(subprocess.run(cmd + [url], check=True, capture_output=True).stdout)
+
+
+def game_details(game_id, team_id, goals_for, goals_against):
+    """Box score and lineups of a finished game, from the cache when available.
+
+    Only complete sheets are cached (goal events match the final score and a lineup exists), so a
+    sheet still being entered right after the game is fetched again on the next run.
+    """
+    path = CACHE_DIR / f"{game_id}.json"
+    if path.exists():
+        cached = json.loads(path.read_text(encoding="utf-8"))
+        return cached["boxScore"], cached["lineups"]
+    box = get(f"games/{game_id}/boxScore")
+    lineups = get(f"games/{game_id}/lineups")
+    goals = box.get("goals", [])
+    ours = sum(1 for e in goals if e["teamId"] == team_id)
+    complete = ours == goals_for and len(goals) - ours == goals_against and lineups.get(str(team_id))
+    if complete:
+        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"boxScore": box, "lineups": lineups}, ensure_ascii=False), encoding="utf-8")
+    return box, lineups
+
+
+def team_info(team_id):
+    """Team identity (name, category, season, logo, organisation): fetched once, then read from the cache."""
+    path = CACHE_DIR / f"team-{team_id}.json"
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    team = get(f"teams/{team_id}", {"include": ["category", "office"]})
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(team, ensure_ascii=False), encoding="utf-8")
+    return team
 
 
 def fr(obj, key="name"):
@@ -140,7 +183,7 @@ def anonymize(d):
 
 
 def build_team(team_id):
-    team = get(f"teams/{team_id}", {"include": ["category", "office"]})
+    team = team_info(team_id)
     schedules = get(f"teams/{team_id}/schedules", {"include": ["office"]})
     games = get("games", {
         "order": ["startTime ASC"],
@@ -192,8 +235,8 @@ def build_team(team_id):
                 "ppg": us.get("ppg"), "ppo": us.get("ppo"),
                 "oppPpg": them.get("ppg"), "oppPpo": them.get("ppo"),
             })
-            box = get(f"games/{g['id']}/boxScore")
-            lineup = get(f"games/{g['id']}/lineups").get(str(team_id), [])
+            box, lineups = game_details(g["id"], team_id, us["goalFor"], them["goalFor"])
+            lineup = lineups.get(str(team_id), [])
             goals = []
             for ev in sorted(box.get("goals", []), key=event_order):
                 gt = ev["gameTime"]
@@ -317,3 +360,4 @@ for team_id in TEAMS:
           "standings", [len(s["rows"]) for s in data["standings"]])
 
 write_js(DATA_DIR / "teams.js", "TEAMS", index, "Équipes disponibles ; la première est affichée par défaut.")
+print("appels à l'API Spordle :", api_calls)

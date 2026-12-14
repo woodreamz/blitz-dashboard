@@ -48,6 +48,14 @@ SPORDLE_API_KEY=<clé> python3 scripts/build_data.py
 La clé est la clé publique envoyée par le site de l'AHMV dans l'en-tête `authorization`
 (visible dans les outils de développement du navigateur). Elle n'est pas versionnée.
 
+Les feuilles de match et alignements des matchs terminés sont gardés en cache dans `.cache/spordle/`
+(non versionné, puisqu'il contient les noms complets ; conservé entre les exécutions par le cache
+GitHub Actions). Seuls les nouveaux matchs sont demandés à l'API : une exécution sans nouveau match
+fait environ 11 appels pour les 3 équipes. La fiche de chaque équipe (nom, catégorie, logo,
+organisation) est aussi gardée en cache, puisqu'elle ne change pratiquement pas. Une feuille n'est mise en cache que si elle est complète
+(buts = score final, alignement présent). Pour tout retélécharger, supprimer `.cache/spordle/`
+(ou les caches « spordle-… » dans l'onglet Actions → Caches).
+
 Les statistiques individuelles (buts, passes, MP, etc.) sont calculées dans la page à partir des
 feuilles de match (`/games/{id}/boxScore`) et des alignements (`/games/{id}/lineups`), ce qui
 permet de les filtrer par type de match (Tous, Saison, Tournoi). Les matchs hors concours sont exclus.
