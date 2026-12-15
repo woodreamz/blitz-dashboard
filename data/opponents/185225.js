@@ -1,72 +1,72 @@
-// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).
+// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).
 (window.OPPONENTS ??= {})["185225"] = {
  "id": 185225,
  "name": "SELECTS 2 COLLEGE FRANCAIS",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1f076c47-5099-647e-b719-02338d534395/logos/small/1f077961-9b77-6df2-9eac-0207247345f5.jpg",
- "generatedAt": "2026-12-14T20:18-05:00",
- "gp": 17,
- "gf": 49,
- "ga": 70,
- "pim": 125,
- "ppg": 13,
- "ppo": 57,
- "oppPpg": 12,
- "oppPpo": 43,
- "w": 6,
- "l": 9,
- "t": 2,
+ "generatedAt": "2026-12-14T20:40-05:00",
+ "gp": 13,
+ "gf": 39,
+ "ga": 61,
+ "pim": 109,
+ "ppg": 10,
+ "ppo": 46,
+ "oppPpg": 11,
+ "oppPpo": 35,
+ "w": 4,
+ "l": 8,
+ "t": 1,
  "periods": [
   {
    "period": "1",
-   "gf": 13,
-   "ga": 18
+   "gf": 12,
+   "ga": 15
   },
   {
    "period": "2",
-   "gf": 14,
-   "ga": 26
+   "gf": 12,
+   "ga": 22
   },
   {
    "period": "3",
-   "gf": 22,
-   "ga": 26
+   "gf": 15,
+   "ga": 24
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 6,
+   "w": 4,
    "l": 1,
    "t": 0
   },
   "firstAgainst": {
    "w": 0,
-   "l": 8,
-   "t": 2
+   "l": 7,
+   "t": 1
   },
   "leadAfter2": {
-   "w": 5,
+   "w": 4,
    "l": 0,
    "t": 0
   },
   "tiedAfter2": {
-   "w": 1,
+   "w": 0,
    "l": 0,
    "t": 0
   },
   "trailAfter2": {
    "w": 0,
-   "l": 9,
-   "t": 2
+   "l": 8,
+   "t": 1
   }
  },
  "lastGames": [
   {
-   "date": "2026-11-14",
+   "date": "2026-11-08",
    "home": false,
-   "opponent": "ÉTOILES ST-LAURENT",
-   "gf": 1,
-   "ga": 4,
-   "result": "D"
+   "opponent": "ÉLITES ST-LAURENT",
+   "gf": 6,
+   "ga": 3,
+   "result": "V"
   },
   {
    "date": "2026-11-21",
@@ -104,11 +104,11 @@
  "infractions": [
   [
    "Faire trébucher",
-   17
+   15
   ],
   [
    "Rudesse",
-   9
+   8
   ],
   [
    "Accrocher",
@@ -119,71 +119,63 @@
    5
   ],
   [
-   "Abus verbal envers les officiels, conduite antisportive et inconduite",
+   "Contact avec la tête",
    3
   ]
  ],
  "scorers": [
   {
-   "name": "DENIS K.",
-   "number": 83,
-   "gp": 17,
-   "g": 11,
-   "a": 6,
-   "pts": 17
-  },
-  {
    "name": "DAVEN B.",
    "number": 93,
-   "gp": 17,
+   "gp": 13,
+   "g": 7,
+   "a": 4,
+   "pts": 11
+  },
+  {
+   "name": "DENIS K.",
+   "number": 83,
+   "gp": 13,
    "g": 8,
-   "a": 6,
-   "pts": 14
+   "a": 2,
+   "pts": 10
   },
   {
    "name": "LEO V.",
    "number": 77,
-   "gp": 17,
-   "g": 6,
-   "a": 6,
-   "pts": 12
+   "gp": 13,
+   "g": 4,
+   "a": 5,
+   "pts": 9
   },
   {
    "name": "ANTON M.",
    "number": 12,
-   "gp": 17,
-   "g": 4,
-   "a": 8,
-   "pts": 12
+   "gp": 13,
+   "g": 3,
+   "a": 5,
+   "pts": 8
   },
   {
    "name": "HUBERT V.",
    "number": 88,
-   "gp": 17,
+   "gp": 13,
    "g": 2,
-   "a": 7,
-   "pts": 9
+   "a": 6,
+   "pts": 8
   },
   {
    "name": "THOMAS B.",
    "number": 85,
-   "gp": 17,
+   "gp": 13,
    "g": 4,
    "a": 3,
    "pts": 7
   },
   {
-   "name": "LEO B.",
-   "number": 82,
-   "gp": 17,
-   "g": 1,
-   "a": 5,
-   "pts": 6
-  },
-  {
    "name": "DAMIEN B.",
    "number": 78,
-   "gp": 17,
+   "gp": 13,
    "g": 2,
    "a": 3,
    "pts": 5
@@ -191,15 +183,23 @@
   {
    "name": "JORDAN L.",
    "number": 92,
-   "gp": 17,
+   "gp": 13,
    "g": 2,
    "a": 3,
    "pts": 5
   },
   {
+   "name": "LEO B.",
+   "number": 82,
+   "gp": 13,
+   "g": 1,
+   "a": 4,
+   "pts": 5
+  },
+  {
    "name": "OLIVIER G.",
    "number": 91,
-   "gp": 17,
+   "gp": 13,
    "g": 4,
    "a": 0,
    "pts": 4
@@ -209,22 +209,22 @@
   {
    "name": "DAYMON-JAKOB C.",
    "number": 50,
-   "gp": 9,
-   "w": 3,
-   "l": 6,
+   "gp": 7,
+   "w": 2,
+   "l": 5,
    "t": 0,
-   "ga": 39,
-   "gaa": 4.33
+   "ga": 34,
+   "gaa": 4.86
   },
   {
    "name": "EDOUARD C.",
    "number": 90,
-   "gp": 8,
-   "w": 3,
+   "gp": 6,
+   "w": 2,
    "l": 3,
-   "t": 2,
-   "ga": 31,
-   "gaa": 3.88
+   "t": 1,
+   "ga": 27,
+   "gaa": 4.5
   }
  ]
 };

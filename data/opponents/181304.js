@@ -1,9 +1,9 @@
-// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).
+// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).
 (window.OPPONENTS ??= {})["181304"] = {
  "id": 181304,
  "name": "BLITZ 1 VARENNES",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
- "generatedAt": "2026-12-14T20:18-05:00",
+ "generatedAt": "2026-12-14T20:40-05:00",
  "gp": 14,
  "gf": 41,
  "ga": 35,

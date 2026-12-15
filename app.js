@@ -698,7 +698,7 @@
       const n = o.gp || 1;
       const vdn = (r) => `${r.w}-${r.l}-${r.t}`;
       const kpi = (label, value, sub) => h("div", { class: "kpi" }, h("span", { class: "kpi-label" }, label), h("span", { class: "kpi-value" }, value), sub && h("span", { class: "kpi-sub" }, sub));
-      const ours = games.filter((g) => g.opponentId === o.id);
+      const ours = games.filter((g) => g.opponentId === o.id && g.scheduleType === "Saison");
       const h2h = ours.filter((g) => g.played);
       const next = ours.filter((g) => !g.played && g.date >= today);
       const periods = o.periods.filter((p) => p.period !== "OT" || p.gf + p.ga);
@@ -711,6 +711,7 @@
       ].map(([label, r]) => [label, r.w + r.l + r.t, vdn(r)]);
       const section = (title, ...content) => h("section", { class: "opp-section" }, h("h3", {}, title), ...content);
       return [
+        h("p", { class: "opp-scope" }, "Matchs de saison seulement (ligue) : les tournois et matchs hors concours ne sont pas inclus."),
         h(
           "div",
           { class: "kpis" },
@@ -722,11 +723,11 @@
           kpi("Pénalités", fmtDec.format(o.pim / n), "min par match")
         ),
         section(
-          `Résultats de ${titleCase(team.name)} contre cette équipe`,
+          `Résultats de ${titleCase(team.name)} contre cette équipe (saison)`,
           h2h.length
             ? h("ol", { class: "form-chips" }, h2h.map((g) => h("li", { title: `${RESULT_FR[g.result]} ${g.goalsFor}-${g.goalsAgainst}` }, h("span", { class: `chip ${g.result}` }, `${g.goalsFor}-${g.goalsAgainst}`), fmtDay.format(parseDay(g.date)))))
-            : h("p", { class: "muted small" }, "Aucun match joué contre cette équipe."),
-          next.length > 0 && h("p", { class: "muted small" }, `Prochain match : ${fmtDay.format(parseDay(next[0].date))}, ${fmtTime(next[0].time)} · ${next[0].venue}`)
+            : h("p", { class: "muted small" }, "Aucun match de saison joué contre cette équipe."),
+          next.length > 0 && h("p", { class: "muted small" }, `Prochain match de saison : ${fmtDay.format(parseDay(next[0].date))}, ${fmtTime(next[0].time)} · ${next[0].venue}`)
         ),
         section(
           "Forme récente",
@@ -765,7 +766,7 @@
             section("Infractions les plus fréquentes", rankList(o.infractions))
           )
         ),
-        h("p", { class: "muted small" }, `Compilé à partir des feuilles de match de tous les matchs joués par l'adversaire (ligue et tournois). Mis à jour le ${fmtLong.format(new Date(o.generatedAt))}.`),
+        h("p", { class: "muted small" }, `Compilé à partir des feuilles de match des matchs de saison de l'adversaire. Mis à jour le ${fmtLong.format(new Date(o.generatedAt))}.`),
       ];
     }
 

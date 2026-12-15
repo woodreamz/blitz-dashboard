@@ -335,14 +335,14 @@ def infraction_fr(ev):
 
 
 def build_opponent(opp_id):
-    """Scouting report of an opponent, compiled from all of its own scored games.
+    """Scouting report of an opponent, compiled from its own scored league (season) games only.
 
     Players are minors from other associations: only 'First L.' and jersey numbers are kept, no ids.
     """
     games = get("games", {
         "order": ["startTime ASC"],
         "where": {"or": [{"awayTeamId": opp_id}, {"homeTeamId": opp_id}]},
-        "include": ["teamStats", "awayTeam", "homeTeam"],
+        "include": ["teamStats", "awayTeam", "homeTeam", "schedule"],
     })
     info = None
     played = []
@@ -350,6 +350,8 @@ def build_opponent(opp_id):
         home = g["homeTeamId"] == opp_id
         me, other = (g["homeTeam"], g["awayTeam"]) if home else (g["awayTeam"], g["homeTeam"])
         info = info or me
+        if (g.get("schedule") or {}).get("type") != "League":
+            continue
         ts = {t["teamId"]: t for t in (g.get("teamStats") or [])}
         us, them = ts.get(opp_id), ts.get(other["id"])
         if us and them and us.get("goalFor") is not None and them.get("goalFor") is not None:
@@ -479,35 +481,40 @@ def write_js(path, var, value, comment=None):
 
 index = []
 today = datetime.datetime.now(TZ).strftime("%Y-%m-%d")
-upcoming_opponents = set()
-for team_id in TEAMS:
-    data = build_team(team_id)
-    data["scouted"] = sorted({g["opponentId"] for g in data["games"] if not g["played"] and g["date"] >= today})
-    upcoming_opponents.update(data["scouted"])
+teams = [build_team(team_id) for team_id in TEAMS]
+
+# Opponent reports (loaded on demand by the page) for every opponent of an upcoming game that has
+# season games to report on; stale files of past opponents are removed.
+upcoming_opponents = {g["opponentId"] for d in teams for g in d["games"] if not g["played"] and g["date"] >= today}
+opp_dir = DATA_DIR / "opponents"
+opp_dir.mkdir(parents=True, exist_ok=True)
+reported = set()
+for opp_id in sorted(upcoming_opponents):
+    report = build_opponent(opp_id)
+    if not report["gp"]:
+        continue
+    reported.add(opp_id)
+    with open(opp_dir / f"{opp_id}.js", "w", encoding="utf-8") as f:
+        f.write("// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).\n")
+        f.write(f'(window.OPPONENTS ??= {{}})["{opp_id}"] = ')
+        json.dump(report, f, ensure_ascii=False, indent=1)
+        f.write(";\n")
+for old in opp_dir.glob("*.js"):
+    if int(old.stem) not in reported:
+        old.unlink()
+
+for data in teams:
+    data["scouted"] = sorted({g["opponentId"] for g in data["games"] if not g["played"] and g["date"] >= today} & reported)
     team = data["team"]
     # Short names are inconsistent ("BLITZ 2" vs "BLITZ 1 VARENNES"): drop the city for a stable slug.
     slug = re.sub(r"-varennes$", "", slugify(f"{team['category']} {team['shortName']}"))
     write_js(DATA_DIR / "teams" / f"{slug}.js", "TEAM_DATA", data,
              f"Données statiques extraites de Spordle (Hockey Québec). Générées le {data['generatedAt']}")
-    index.append({"slug": slug, "id": team_id, "category": team["category"], "name": team["name"]})
+    index.append({"slug": slug, "id": team["id"], "category": team["category"], "name": team["name"]})
     games = data["games"]
     print(slug, "games", len(games), "played", sum(g["played"] for g in games), "roster", len(data["roster"]),
           "standings", [len(s["rows"]) for s in data["standings"]])
 
 write_js(DATA_DIR / "teams.js", "TEAMS", index, "Équipes disponibles ; la première est affichée par défaut.")
-
-# Opponent reports are loaded on demand by the page; stale files of past opponents are removed.
-opp_dir = DATA_DIR / "opponents"
-opp_dir.mkdir(parents=True, exist_ok=True)
-for old in opp_dir.glob("*.js"):
-    if int(old.stem) not in upcoming_opponents:
-        old.unlink()
-for opp_id in sorted(upcoming_opponents):
-    report = build_opponent(opp_id)
-    with open(opp_dir / f"{opp_id}.js", "w", encoding="utf-8") as f:
-        f.write("// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).\n")
-        f.write(f'(window.OPPONENTS ??= {{}})["{opp_id}"] = ')
-        json.dump(report, f, ensure_ascii=False, indent=1)
-        f.write(";\n")
-print("adversaires à venir :", len(upcoming_opponents))
+print("adversaires à venir :", len(upcoming_opponents), "| avec rapport (matchs de saison) :", len(reported))
 print("appels à l'API Spordle :", api_calls)

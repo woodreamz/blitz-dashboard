@@ -1,50 +1,50 @@
-// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).
+// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).
 (window.OPPONENTS ??= {})["189806"] = {
  "id": 189806,
  "name": "RAPIDES 3 CHAMBLY",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
- "generatedAt": "2026-12-14T20:18-05:00",
- "gp": 16,
- "gf": 51,
- "ga": 25,
- "pim": 36,
- "ppg": 6,
- "ppo": 17,
+ "generatedAt": "2026-12-14T20:40-05:00",
+ "gp": 12,
+ "gf": 44,
+ "ga": 18,
+ "pim": 28,
+ "ppg": 5,
+ "ppo": 15,
  "oppPpg": 1,
  "oppPpo": 10,
- "w": 11,
- "l": 2,
+ "w": 9,
+ "l": 0,
  "t": 3,
  "periods": [
   {
    "period": "1",
-   "gf": 15,
-   "ga": 9
+   "gf": 12,
+   "ga": 8
   },
   {
    "period": "2",
-   "gf": 14,
-   "ga": 9
+   "gf": 13,
+   "ga": 4
   },
   {
    "period": "3",
-   "gf": 22,
-   "ga": 7
+   "gf": 19,
+   "ga": 6
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 9,
-   "l": 1,
+   "w": 7,
+   "l": 0,
    "t": 1
   },
   "firstAgainst": {
    "w": 2,
-   "l": 1,
+   "l": 0,
    "t": 2
   },
   "leadAfter2": {
-   "w": 8,
+   "w": 6,
    "l": 0,
    "t": 0
   },
@@ -55,34 +55,34 @@
   },
   "trailAfter2": {
    "w": 1,
-   "l": 2,
+   "l": 0,
    "t": 1
   }
  },
  "lastGames": [
   {
-   "date": "2026-12-04",
+   "date": "2026-11-15",
    "home": true,
-   "opponent": "GAULOIS 2 ST-LIN",
-   "gf": 4,
-   "ga": 1,
+   "opponent": "GRIZZLY 2 STE-JULIE",
+   "gf": 3,
+   "ga": 2,
    "result": "V"
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-11-21",
    "home": false,
-   "opponent": "SÉNATEURS 1 BELLECHASSE",
-   "gf": 1,
-   "ga": 2,
-   "result": "D"
+   "opponent": "BLITZ 2 VARENNES",
+   "gf": 3,
+   "ga": 0,
+   "result": "V"
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-11-22",
    "home": false,
-   "opponent": "ÉCLAIREURS 2 CHAUDIÈRE-ETCHEMIN",
-   "gf": 1,
-   "ga": 4,
-   "result": "D"
+   "opponent": "GRIZZLY 1 STE-JULIE",
+   "gf": 7,
+   "ga": 1,
+   "result": "V"
   },
   {
    "date": "2026-12-12",
@@ -104,113 +104,105 @@
  "infractions": [
   [
    "Faire trébucher",
-   13
+   12
   ],
   [
    "Obstruction",
-   3
-  ],
-  [
-   "Coup de bâton",
-   1
-  ],
-  [
-   "Mise en échec corporelle",
-   1
+   2
   ]
  ],
  "scorers": [
   {
    "name": "MAXIM R.",
    "number": 97,
-   "gp": 16,
-   "g": 12,
+   "gp": 12,
+   "g": 9,
    "a": 4,
-   "pts": 16
+   "pts": 13
   },
   {
    "name": "ZACK L.",
    "number": 9,
-   "gp": 16,
+   "gp": 12,
    "g": 8,
    "a": 2,
    "pts": 10
   },
   {
-   "name": "NATHAN F.",
-   "number": 10,
-   "gp": 16,
-   "g": 9,
-   "a": 0,
-   "pts": 9
-  },
-  {
-   "name": "CHARLOTTE S.",
-   "number": 88,
-   "gp": 16,
-   "g": 8,
-   "a": 1,
-   "pts": 9
-  },
-  {
    "name": "ELOY R.",
    "number": 16,
-   "gp": 16,
+   "gp": 12,
    "g": 1,
    "a": 8,
    "pts": 9
   },
   {
+   "name": "NATHAN F.",
+   "number": 10,
+   "gp": 12,
+   "g": 7,
+   "a": 0,
+   "pts": 7
+  },
+  {
+   "name": "CHARLOTTE S.",
+   "number": 88,
+   "gp": 12,
+   "g": 6,
+   "a": 1,
+   "pts": 7
+  },
+  {
    "name": "NICOLAS K.",
    "number": 77,
-   "gp": 15,
+   "gp": 11,
    "g": 4,
    "a": 3,
    "pts": 7
   },
   {
-   "name": "THOMAS B.",
-   "number": 3,
-   "gp": 16,
-   "g": 3,
-   "a": 4,
-   "pts": 7
-  },
-  {
    "name": "TALLEN N.",
    "number": 66,
-   "gp": 16,
+   "gp": 12,
    "g": 4,
    "a": 2,
    "pts": 6
   },
   {
+   "name": "THOMAS B.",
+   "number": 3,
+   "gp": 12,
+   "g": 3,
+   "a": 3,
+   "pts": 6
+  },
+  {
    "name": "THOMAS R.",
    "number": 55,
-   "gp": 16,
+   "gp": 12,
    "g": 1,
    "a": 4,
    "pts": 5
   },
   {
-   "name": "LÉONIE D.",
-   "number": 99,
-   "gp": 16,
-   "g": 0,
-   "a": 2,
-   "pts": 2
+   "name": "NOAH L.",
+   "number": 43,
+   "gp": 12,
+   "g": 1,
+   "a": 0,
+   "pts": 1
   }
  ],
  "goalies": [
   {
    "name": "THOMAS P.",
    "number": 80,
-   "gp": 16,
-   "w": 11,
-   "l": 2,
+   "gp": 12,
+   "w": 9,
+   "l": 0,
    "t": 3,
-   "ga": 25,
-   "gaa": 1.56
+   "ga": 18,
+   "gaa": 1.5
   }
  ]
 };

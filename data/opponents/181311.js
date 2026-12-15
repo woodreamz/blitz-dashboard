@@ -1,80 +1,80 @@
-// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).
+// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).
 (window.OPPONENTS ??= {})["181311"] = {
  "id": 181311,
  "name": "MOUSQUETAIRES 2 ST-HYACINTHE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
- "generatedAt": "2026-12-14T20:18-05:00",
- "gp": 16,
- "gf": 50,
- "ga": 20,
- "pim": 78,
- "ppg": 15,
- "ppo": 34,
- "oppPpg": 5,
- "oppPpo": 28,
+ "generatedAt": "2026-12-14T20:40-05:00",
+ "gp": 13,
+ "gf": 45,
+ "ga": 13,
+ "pim": 68,
+ "ppg": 13,
+ "ppo": 27,
+ "oppPpg": 3,
+ "oppPpo": 23,
  "w": 12,
- "l": 2,
- "t": 2,
+ "l": 0,
+ "t": 1,
  "periods": [
   {
    "period": "1",
-   "gf": 19,
-   "ga": 8
+   "gf": 18,
+   "ga": 6
   },
   {
    "period": "2",
-   "gf": 16,
-   "ga": 5
+   "gf": 15,
+   "ga": 4
   },
   {
    "period": "3",
-   "gf": 14,
-   "ga": 8
+   "gf": 11,
+   "ga": 4
   }
  ],
  "splits": {
   "firstFor": {
    "w": 11,
    "l": 0,
-   "t": 2
+   "t": 1
   },
   "firstAgainst": {
    "w": 1,
-   "l": 2,
+   "l": 0,
    "t": 0
   },
   "leadAfter2": {
    "w": 10,
    "l": 0,
-   "t": 2
+   "t": 1
   },
   "tiedAfter2": {
    "w": 1,
-   "l": 1,
+   "l": 0,
    "t": 0
   },
   "trailAfter2": {
    "w": 1,
-   "l": 1,
+   "l": 0,
    "t": 0
   }
  },
  "lastGames": [
   {
-   "date": "2026-11-25",
-   "home": false,
-   "opponent": "GRIZZLY 1 STE-JULIE",
-   "gf": 1,
-   "ga": 2,
-   "result": "D"
-  },
-  {
-   "date": "2026-11-28",
+   "date": "2026-11-15",
    "home": false,
    "opponent": "SEIGNEURS 1 BOUCHERVILLE",
-   "gf": 1,
-   "ga": 2,
-   "result": "D"
+   "gf": 4,
+   "ga": 1,
+   "result": "V"
+  },
+  {
+   "date": "2026-11-22",
+   "home": false,
+   "opponent": "MOUSQUETAIRES 1 ST-HYACINTHE",
+   "gf": 3,
+   "ga": 1,
+   "result": "V"
   },
   {
    "date": "2026-12-05",
@@ -104,7 +104,7 @@
  "infractions": [
   [
    "Faire trébucher",
-   11
+   9
   ],
   [
    "Contact avec la tête",
@@ -120,22 +120,22 @@
   ],
   [
    "Rudesse",
-   4
+   3
   ]
  ],
  "scorers": [
   {
    "name": "ELIOTT F.",
    "number": 22,
-   "gp": 16,
-   "g": 16,
+   "gp": 13,
+   "g": 12,
    "a": 5,
-   "pts": 21
+   "pts": 17
   },
   {
    "name": "HUGO L.",
    "number": 13,
-   "gp": 16,
+   "gp": 13,
    "g": 4,
    "a": 7,
    "pts": 11
@@ -143,15 +143,7 @@
   {
    "name": "LOGAN G.",
    "number": 14,
-   "gp": 14,
-   "g": 4,
-   "a": 6,
-   "pts": 10
-  },
-  {
-   "name": "ALEXI L.",
-   "number": 18,
-   "gp": 16,
+   "gp": 11,
    "g": 4,
    "a": 5,
    "pts": 9
@@ -159,23 +151,23 @@
   {
    "name": "ZACK D.",
    "number": 21,
-   "gp": 15,
+   "gp": 12,
    "g": 5,
    "a": 3,
    "pts": 8
   },
   {
-   "name": "YURI V.",
-   "number": 16,
-   "gp": 16,
-   "g": 1,
-   "a": 7,
+   "name": "ALEXI L.",
+   "number": 18,
+   "gp": 13,
+   "g": 3,
+   "a": 5,
    "pts": 8
   },
   {
    "name": "JACOB L.",
    "number": 19,
-   "gp": 16,
+   "gp": 13,
    "g": 4,
    "a": 3,
    "pts": 7
@@ -183,7 +175,7 @@
   {
    "name": "EMILE J.",
    "number": 15,
-   "gp": 13,
+   "gp": 10,
    "g": 3,
    "a": 4,
    "pts": 7
@@ -191,15 +183,23 @@
   {
    "name": "MAXYM L.",
    "number": 10,
-   "gp": 16,
+   "gp": 13,
    "g": 3,
    "a": 4,
    "pts": 7
   },
   {
+   "name": "YURI V.",
+   "number": 16,
+   "gp": 13,
+   "g": 1,
+   "a": 6,
+   "pts": 7
+  },
+  {
    "name": "VIKTOR C.",
    "number": 17,
-   "gp": 16,
+   "gp": 13,
    "g": 4,
    "a": 2,
    "pts": 6
@@ -207,24 +207,24 @@
  ],
  "goalies": [
   {
-   "name": "LOGAN L.",
-   "number": 1,
-   "gp": 8,
-   "w": 6,
-   "l": 1,
-   "t": 1,
-   "ga": 13,
-   "gaa": 1.62
-  },
-  {
    "name": "LUCAS D.",
    "number": 30,
-   "gp": 8,
+   "gp": 7,
    "w": 6,
-   "l": 1,
+   "l": 0,
    "t": 1,
-   "ga": 7,
-   "gaa": 0.88
+   "ga": 5,
+   "gaa": 0.71
+  },
+  {
+   "name": "LOGAN L.",
+   "number": 1,
+   "gp": 6,
+   "w": 6,
+   "l": 0,
+   "t": 0,
+   "ga": 8,
+   "gaa": 1.33
   }
  ]
 };

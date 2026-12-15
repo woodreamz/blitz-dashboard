@@ -1,50 +1,50 @@
-// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).
+// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).
 (window.OPPONENTS ??= {})["182152"] = {
  "id": 182152,
  "name": "PATRIOTES 1",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb793fd-3166-6c9a-8092-06ba8f7ba4e0/logos/1ebc017d-f701-6d28-ab18-0255dd204abc.png",
- "generatedAt": "2026-12-14T20:18-05:00",
- "gp": 13,
- "gf": 36,
- "ga": 46,
- "pim": 32,
+ "generatedAt": "2026-12-14T20:40-05:00",
+ "gp": 10,
+ "gf": 32,
+ "ga": 39,
+ "pim": 28,
  "ppg": 6,
- "ppo": 16,
+ "ppo": 12,
  "oppPpg": 4,
- "oppPpo": 15,
- "w": 5,
- "l": 7,
+ "oppPpo": 13,
+ "w": 4,
+ "l": 5,
  "t": 1,
  "periods": [
   {
    "period": "1",
-   "gf": 8,
-   "ga": 9
+   "gf": 7,
+   "ga": 7
   },
   {
    "period": "2",
-   "gf": 12,
-   "ga": 18
+   "gf": 11,
+   "ga": 15
   },
   {
    "period": "3",
-   "gf": 16,
-   "ga": 19
+   "gf": 14,
+   "ga": 17
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 3,
+   "w": 2,
    "l": 1,
    "t": 0
   },
   "firstAgainst": {
    "w": 2,
-   "l": 6,
+   "l": 4,
    "t": 1
   },
   "leadAfter2": {
-   "w": 3,
+   "w": 2,
    "l": 1,
    "t": 0
   },
@@ -55,24 +55,24 @@
   },
   "trailAfter2": {
    "w": 0,
-   "l": 5,
+   "l": 3,
    "t": 1
   }
  },
  "lastGames": [
   {
-   "date": "2026-11-27",
-   "home": false,
-   "opponent": "LIONS 2 ST-JÉRÔME",
+   "date": "2026-11-15",
+   "home": true,
+   "opponent": "MONTAGNARDS 1",
    "gf": 4,
-   "ga": 1,
-   "result": "V"
+   "ga": 8,
+   "result": "D"
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-11-21",
    "home": false,
-   "opponent": "CHEVALIERS",
-   "gf": 0,
+   "opponent": "HARFANGS SADP/BDF",
+   "gf": 2,
    "ga": 3,
    "result": "D"
   },
@@ -104,7 +104,7 @@
  "infractions": [
   [
    "Faire trébucher",
-   9
+   8
   ],
   [
    "Coup de bâton",
@@ -119,7 +119,7 @@
    1
   ],
   [
-   "Rudesse",
+   "Trop de joueurs sur la patinoire",
    1
   ]
  ],
@@ -127,23 +127,23 @@
   {
    "name": "NOAH L.",
    "number": 63,
-   "gp": 13,
-   "g": 11,
+   "gp": 10,
+   "g": 10,
    "a": 3,
-   "pts": 14
+   "pts": 13
   },
   {
    "name": "BRANDON M.",
    "number": 60,
-   "gp": 12,
-   "g": 7,
+   "gp": 10,
+   "g": 6,
    "a": 3,
-   "pts": 10
+   "pts": 9
   },
   {
    "name": "ISAAC S.",
    "number": 74,
-   "gp": 13,
+   "gp": 10,
    "g": 7,
    "a": 1,
    "pts": 8
@@ -151,23 +151,15 @@
   {
    "name": "JULIEN B.",
    "number": 10,
-   "gp": 13,
+   "gp": 10,
    "g": 4,
    "a": 3,
    "pts": 7
   },
   {
-   "name": "MAYSON M.",
-   "number": 96,
-   "gp": 13,
-   "g": 4,
-   "a": 2,
-   "pts": 6
-  },
-  {
    "name": "ARNAUD C.",
    "number": 12,
-   "gp": 13,
+   "gp": 10,
    "g": 2,
    "a": 3,
    "pts": 5
@@ -175,15 +167,23 @@
   {
    "name": "NOAM B.",
    "number": 80,
-   "gp": 12,
+   "gp": 9,
    "g": 1,
    "a": 4,
    "pts": 5
   },
   {
+   "name": "MAYSON M.",
+   "number": 96,
+   "gp": 10,
+   "g": 2,
+   "a": 2,
+   "pts": 4
+  },
+  {
    "name": "TRYSTAN A.",
    "number": 77,
-   "gp": 11,
+   "gp": 8,
    "g": 0,
    "a": 3,
    "pts": 3
@@ -191,7 +191,7 @@
   {
    "name": "CHARLIE A.",
    "number": 24,
-   "gp": 13,
+   "gp": 10,
    "g": 0,
    "a": 2,
    "pts": 2
@@ -201,12 +201,12 @@
   {
    "name": "WILLIAM F.",
    "number": 1,
-   "gp": 10,
-   "w": 3,
-   "l": 6,
+   "gp": 7,
+   "w": 2,
+   "l": 4,
    "t": 1,
-   "ga": 36,
-   "gaa": 3.6
+   "ga": 29,
+   "gaa": 4.14
   },
   {
    "name": "ALEX T.",

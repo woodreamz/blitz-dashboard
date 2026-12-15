@@ -1,93 +1,88 @@
-// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).
+// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).
 (window.OPPONENTS ??= {})["182225"] = {
  "id": 182225,
  "name": "ÉPERVIERS ST-BRUNO",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0420cf-2773-614c-be0d-06ec3eeea2d1/logos/1f0420cf-2760-6588-a13f-06ec3eeea2d1.png",
- "generatedAt": "2026-12-14T20:18-05:00",
- "gp": 21,
- "gf": 62,
- "ga": 36,
- "pim": 50,
- "ppg": 8,
- "ppo": 17,
- "oppPpg": 1,
- "oppPpo": 18,
- "w": 16,
- "l": 5,
+ "generatedAt": "2026-12-14T20:40-05:00",
+ "gp": 12,
+ "gf": 37,
+ "ga": 12,
+ "pim": 22,
+ "ppg": 2,
+ "ppo": 12,
+ "oppPpg": 0,
+ "oppPpo": 11,
+ "w": 10,
+ "l": 2,
  "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 19,
-   "ga": 9
+   "gf": 13,
+   "ga": 6
   },
   {
    "period": "2",
-   "gf": 20,
-   "ga": 13
+   "gf": 15,
+   "ga": 2
   },
   {
    "period": "3",
-   "gf": 22,
-   "ga": 13
-  },
-  {
-   "period": "OT",
-   "gf": 0,
-   "ga": 1
+   "gf": 9,
+   "ga": 4
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 12,
+   "w": 8,
    "l": 0,
    "t": 0
   },
   "firstAgainst": {
-   "w": 3,
-   "l": 5,
+   "w": 2,
+   "l": 2,
    "t": 0
   },
   "leadAfter2": {
-   "w": 11,
+   "w": 8,
    "l": 0,
    "t": 0
   },
   "tiedAfter2": {
-   "w": 5,
-   "l": 2,
+   "w": 2,
+   "l": 1,
    "t": 0
   },
   "trailAfter2": {
    "w": 0,
-   "l": 3,
+   "l": 1,
    "t": 0
   }
  },
  "lastGames": [
   {
-   "date": "2026-12-05",
-   "home": true,
-   "opponent": "AIGLES 2 ST-JEAN",
-   "gf": 2,
-   "ga": 0,
-   "result": "V"
-  },
-  {
-   "date": "2026-12-06",
-   "home": true,
-   "opponent": "AIGLES 3 ST-JEAN",
-   "gf": 1,
-   "ga": 0,
-   "result": "V"
-  },
-  {
-   "date": "2026-12-06",
+   "date": "2026-11-08",
    "home": false,
-   "opponent": "SEIGNEURS 1 LOTBINIÈRE",
+   "opponent": "MOUSQUETAIRES 1 ST-HYACINTHE",
+   "gf": 7,
+   "ga": 1,
+   "result": "V"
+  },
+  {
+   "date": "2026-11-21",
+   "home": true,
+   "opponent": "PRÉDATEURS 1 VALLÉE RICHELIEU",
    "gf": 2,
-   "ga": 7,
-   "result": "D"
+   "ga": 0,
+   "result": "V"
+  },
+  {
+   "date": "2026-11-22",
+   "home": true,
+   "opponent": "RAPIDES 1 CHAMBLY",
+   "gf": 4,
+   "ga": 3,
+   "result": "V"
   },
   {
    "date": "2026-12-12",
@@ -109,11 +104,11 @@
  "infractions": [
   [
    "Faire trébucher",
-   15
+   6
   ],
   [
    "Accrocher",
-   6
+   2
   ],
   [
    "Avoir retenu le bâton",
@@ -124,122 +119,112 @@
    1
   ],
   [
-   "Retenir",
+   "Rudesse",
    1
   ]
  ],
  "scorers": [
   {
-   "name": "ARTHUR H.",
-   "number": 62,
-   "gp": 21,
-   "g": 9,
-   "a": 8,
-   "pts": 17
-  },
-  {
-   "name": "ZAYAN M.",
-   "number": 64,
-   "gp": 19,
-   "g": 11,
-   "a": 5,
-   "pts": 16
-  },
-  {
    "name": "CHRISTOPHE S.",
    "number": 67,
-   "gp": 21,
-   "g": 8,
-   "a": 7,
-   "pts": 15
+   "gp": 12,
+   "g": 6,
+   "a": 6,
+   "pts": 12
   },
   {
-   "name": "AIDEN F.",
-   "number": 60,
-   "gp": 8,
-   "g": 11,
-   "a": 3,
-   "pts": 14
+   "name": "ARTHUR H.",
+   "number": 62,
+   "gp": 12,
+   "g": 6,
+   "a": 4,
+   "pts": 10
   },
   {
    "name": "WILLIAM M.",
    "number": 61,
-   "gp": 16,
-   "g": 7,
+   "gp": 11,
+   "g": 6,
    "a": 4,
-   "pts": 11
+   "pts": 10
+  },
+  {
+   "name": "ZAYAN M.",
+   "number": 64,
+   "gp": 11,
+   "g": 5,
+   "a": 3,
+   "pts": 8
+  },
+  {
+   "name": "AIDEN F.",
+   "number": 60,
+   "gp": 3,
+   "g": 5,
+   "a": 2,
+   "pts": 7
   },
   {
    "name": "RAPHAEL F.",
    "number": 66,
-   "gp": 19,
-   "g": 6,
-   "a": 3,
-   "pts": 9
+   "gp": 11,
+   "g": 3,
+   "a": 2,
+   "pts": 5
   },
   {
    "name": "LINCOLN A.",
    "number": 69,
-   "gp": 20,
+   "gp": 12,
    "g": 2,
-   "a": 7,
-   "pts": 9
+   "a": 3,
+   "pts": 5
   },
   {
    "name": "NATHAN M.",
    "number": 71,
-   "gp": 21,
-   "g": 4,
+   "gp": 12,
+   "g": 1,
    "a": 4,
-   "pts": 8
+   "pts": 5
   },
   {
    "name": "THOMAS G.",
    "number": 63,
-   "gp": 21,
+   "gp": 12,
    "g": 1,
-   "a": 5,
-   "pts": 6
+   "a": 2,
+   "pts": 3
   },
   {
    "name": "SAMUEL L.",
    "number": 68,
-   "gp": 20,
+   "gp": 12,
    "g": 2,
-   "a": 1,
-   "pts": 3
+   "a": 0,
+   "pts": 2
   }
  ],
  "goalies": [
   {
    "name": "AIDEN F.",
    "number": 60,
-   "gp": 13,
-   "w": 10,
-   "l": 3,
+   "gp": 9,
+   "w": 7,
+   "l": 2,
    "t": 0,
-   "ga": 21,
-   "gaa": 1.62
+   "ga": 10,
+   "gaa": 1.11
   },
   {
    "name": "MATIAS T.",
    "number": 30,
-   "gp": 7,
-   "w": 5,
-   "l": 2,
-   "t": 0,
-   "ga": 15,
-   "gaa": 2.14
-  },
-  {
-   "name": "LOIC G.",
-   "number": 35,
-   "gp": 1,
-   "w": 1,
+   "gp": 3,
+   "w": 3,
    "l": 0,
    "t": 0,
-   "ga": 0,
-   "gaa": 0.0
+   "ga": 2,
+   "gaa": 0.67
   }
  ]
 };

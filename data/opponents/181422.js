@@ -1,46 +1,46 @@
-// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).
+// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).
 (window.OPPONENTS ??= {})["181422"] = {
  "id": 181422,
  "name": "MOUSQUETAIRES ST-HYACINTHE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
- "generatedAt": "2026-12-14T20:18-05:00",
- "gp": 19,
- "gf": 66,
- "ga": 29,
- "pim": 167,
- "ppg": 16,
- "ppo": 57,
- "oppPpg": 8,
- "oppPpo": 66,
- "w": 13,
- "l": 5,
- "t": 1,
+ "generatedAt": "2026-12-14T20:40-05:00",
+ "gp": 16,
+ "gf": 61,
+ "ga": 24,
+ "pim": 141,
+ "ppg": 14,
+ "ppo": 44,
+ "oppPpg": 5,
+ "oppPpo": 56,
+ "w": 12,
+ "l": 4,
+ "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 22,
-   "ga": 8
+   "gf": 20,
+   "ga": 7
   },
   {
    "period": "2",
-   "gf": 18,
-   "ga": 11
+   "gf": 17,
+   "ga": 8
   },
   {
    "period": "3",
-   "gf": 25,
-   "ga": 9
+   "gf": 23,
+   "ga": 8
   }
  ],
  "splits": {
   "firstFor": {
    "w": 8,
    "l": 0,
-   "t": 1
+   "t": 0
   },
   "firstAgainst": {
-   "w": 5,
-   "l": 5,
+   "w": 4,
+   "l": 4,
    "t": 0
   },
   "leadAfter2": {
@@ -50,11 +50,11 @@
   },
   "tiedAfter2": {
    "w": 3,
-   "l": 1,
-   "t": 1
+   "l": 0,
+   "t": 0
   },
   "trailAfter2": {
-   "w": 1,
+   "w": 0,
    "l": 4,
    "t": 0
   }
@@ -104,19 +104,19 @@
  "infractions": [
   [
    "Faire trébucher",
-   18
+   14
   ],
   [
    "Rudesse",
-   13
+   11
   ],
   [
    "Donner un double échec",
-   9
+   8
   ],
   [
    "Mise en échec corporelle",
-   8
+   7
   ],
   [
    "Obstruction",
@@ -127,15 +127,15 @@
   {
    "name": "ELI V.",
    "number": 41,
-   "gp": 19,
-   "g": 12,
+   "gp": 16,
+   "g": 11,
    "a": 4,
-   "pts": 16
+   "pts": 15
   },
   {
    "name": "NATHAN H.",
    "number": 55,
-   "gp": 19,
+   "gp": 16,
    "g": 10,
    "a": 5,
    "pts": 15
@@ -143,31 +143,31 @@
   {
    "name": "JEREMY H.",
    "number": 43,
-   "gp": 17,
-   "g": 7,
-   "a": 8,
-   "pts": 15
+   "gp": 14,
+   "g": 6,
+   "a": 7,
+   "pts": 13
   },
   {
    "name": "ELLIOTT C.",
    "number": 37,
-   "gp": 18,
-   "g": 3,
+   "gp": 15,
+   "g": 2,
    "a": 10,
-   "pts": 13
+   "pts": 12
   },
   {
    "name": "MYLAN A.",
    "number": 27,
-   "gp": 19,
-   "g": 7,
+   "gp": 16,
+   "g": 6,
    "a": 5,
-   "pts": 12
+   "pts": 11
   },
   {
    "name": "FELIX L.",
    "number": 42,
-   "gp": 18,
+   "gp": 15,
    "g": 2,
    "a": 9,
    "pts": 11
@@ -175,7 +175,7 @@
   {
    "name": "LIAM R.",
    "number": 50,
-   "gp": 19,
+   "gp": 16,
    "g": 7,
    "a": 2,
    "pts": 9
@@ -183,48 +183,48 @@
   {
    "name": "ELLIOT B.",
    "number": 28,
-   "gp": 18,
+   "gp": 15,
    "g": 4,
    "a": 4,
    "pts": 8
   },
   {
-   "name": "ALEXIS P.",
-   "number": 35,
-   "gp": 19,
-   "g": 4,
-   "a": 2,
-   "pts": 6
-  },
-  {
    "name": "EDOUARD L.",
    "number": 49,
-   "gp": 19,
+   "gp": 16,
    "g": 3,
    "a": 3,
    "pts": 6
+  },
+  {
+   "name": "ALEXIS P.",
+   "number": 35,
+   "gp": 16,
+   "g": 4,
+   "a": 1,
+   "pts": 5
   }
  ],
  "goalies": [
   {
    "name": "EDOUARD A.",
    "number": 32,
-   "gp": 10,
+   "gp": 8,
    "w": 6,
-   "l": 3,
-   "t": 1,
-   "ga": 13,
-   "gaa": 1.3
+   "l": 2,
+   "t": 0,
+   "ga": 10,
+   "gaa": 1.25
   },
   {
    "name": "MAXIM M.",
    "number": 29,
-   "gp": 9,
-   "w": 7,
+   "gp": 8,
+   "w": 6,
    "l": 2,
    "t": 0,
-   "ga": 16,
-   "gaa": 1.78
+   "ga": 14,
+   "gaa": 1.75
   }
  ]
 };

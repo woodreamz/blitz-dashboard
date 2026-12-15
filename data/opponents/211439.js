@@ -1,61 +1,61 @@
-// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).
+// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).
 (window.OPPONENTS ??= {})["211439"] = {
  "id": 211439,
  "name": "PRÉDATEURS 3 VALLÉE RICHELIEU",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
- "generatedAt": "2026-12-14T20:18-05:00",
- "gp": 19,
- "gf": 53,
- "ga": 42,
- "pim": 100,
- "ppg": 6,
- "ppo": 41,
+ "generatedAt": "2026-12-14T20:40-05:00",
+ "gp": 14,
+ "gf": 40,
+ "ga": 29,
+ "pim": 78,
+ "ppg": 4,
+ "ppo": 34,
  "oppPpg": 5,
- "oppPpo": 45,
- "w": 10,
- "l": 8,
+ "oppPpo": 37,
+ "w": 7,
+ "l": 6,
  "t": 1,
  "periods": [
   {
    "period": "1",
-   "gf": 14,
-   "ga": 15
+   "gf": 8,
+   "ga": 11
   },
   {
    "period": "2",
-   "gf": 22,
-   "ga": 15
+   "gf": 19,
+   "ga": 12
   },
   {
    "period": "3",
-   "gf": 17,
-   "ga": 12
+   "gf": 13,
+   "ga": 6
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 10,
-   "l": 1,
+   "w": 7,
+   "l": 0,
    "t": 0
   },
   "firstAgainst": {
    "w": 0,
-   "l": 7,
+   "l": 6,
    "t": 1
   },
   "leadAfter2": {
-   "w": 10,
+   "w": 7,
    "l": 0,
    "t": 0
   },
   "tiedAfter2": {
    "w": 0,
-   "l": 1,
+   "l": 0,
    "t": 0
   },
   "trailAfter2": {
    "w": 0,
-   "l": 7,
+   "l": 6,
    "t": 1
   }
  },
@@ -104,102 +104,102 @@
  "infractions": [
   [
    "Faire trébucher",
-   10
-  ],
-  [
-   "Accrocher",
-   6
+   8
   ],
   [
    "Donner un double échec",
    6
   ],
   [
-   "Rudesse",
-   6
-  ],
-  [
    "Mise en échec corporelle",
    5
+  ],
+  [
+   "Accrocher",
+   4
+  ],
+  [
+   "Rudesse",
+   4
   ]
  ],
  "scorers": [
   {
+   "name": "JUSTIN G.",
+   "number": 12,
+   "gp": 14,
+   "g": 5,
+   "a": 8,
+   "pts": 13
+  },
+  {
    "name": "FRANÇOIS-XAVIER S.",
    "number": 10,
-   "gp": 19,
-   "g": 10,
-   "a": 5,
-   "pts": 15
+   "gp": 14,
+   "g": 9,
+   "a": 2,
+   "pts": 11
   },
   {
    "name": "LOUIS M.",
    "number": 80,
-   "gp": 19,
-   "g": 10,
-   "a": 5,
-   "pts": 15
-  },
-  {
-   "name": "JUSTIN G.",
-   "number": 12,
-   "gp": 19,
-   "g": 7,
-   "a": 8,
-   "pts": 15
-  },
-  {
-   "name": "ARNAUD D.",
-   "number": 94,
-   "gp": 19,
-   "g": 4,
-   "a": 8,
-   "pts": 12
+   "gp": 14,
+   "g": 6,
+   "a": 2,
+   "pts": 8
   },
   {
    "name": "HUGO J.",
    "number": 98,
-   "gp": 18,
-   "g": 6,
-   "a": 4,
-   "pts": 10
+   "gp": 13,
+   "g": 5,
+   "a": 3,
+   "pts": 8
+  },
+  {
+   "name": "ARNAUD D.",
+   "number": 94,
+   "gp": 14,
+   "g": 2,
+   "a": 5,
+   "pts": 7
   },
   {
    "name": "SAMUEL F.",
    "number": 32,
-   "gp": 18,
-   "g": 4,
+   "gp": 13,
+   "g": 2,
    "a": 4,
-   "pts": 8
-  },
-  {
-   "name": "SIMON L.",
-   "number": 28,
-   "gp": 18,
-   "g": 3,
-   "a": 4,
-   "pts": 7
+   "pts": 6
   },
   {
    "name": "ANTOINE B.",
    "number": 18,
-   "gp": 19,
+   "gp": 14,
    "g": 4,
+   "a": 1,
+   "pts": 5
+  },
+  {
+   "name": "SIMON L.",
+   "number": 28,
+   "gp": 13,
+   "g": 3,
    "a": 2,
-   "pts": 6
+   "pts": 5
   },
   {
    "name": "ANTOINE D.",
    "number": 64,
-   "gp": 18,
-   "g": 2,
+   "gp": 13,
+   "g": 1,
    "a": 2,
-   "pts": 4
+   "pts": 3
   },
   {
    "name": "HENRI S.",
    "number": 68,
-   "gp": 18,
+   "gp": 13,
    "g": 1,
    "a": 2,
    "pts": 3
@@ -209,12 +209,12 @@
   {
    "name": "LOIK A.",
    "number": 30,
-   "gp": 19,
-   "w": 10,
-   "l": 8,
+   "gp": 14,
+   "w": 7,
+   "l": 6,
    "t": 1,
-   "ga": 42,
-   "gaa": 2.21
+   "ga": 29,
+   "gaa": 2.07
   }
  ]
 };

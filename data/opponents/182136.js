@@ -1,52 +1,52 @@
-// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).
+// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).
 (window.OPPONENTS ??= {})["182136"] = {
  "id": 182136,
  "name": "MONARQUES",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb7ee68-2cca-6a72-adb9-06ba8f7ba4e0/logos/small/1f1bd332-e7cb-6e94-9a3c-06ffe29c4c37.jpg",
- "generatedAt": "2026-12-14T20:18-05:00",
- "gp": 15,
- "gf": 42,
- "ga": 32,
- "pim": 16,
+ "generatedAt": "2026-12-14T20:40-05:00",
+ "gp": 11,
+ "gf": 32,
+ "ga": 23,
+ "pim": 12,
  "ppg": 0,
- "ppo": 6,
+ "ppo": 4,
  "oppPpg": 0,
- "oppPpo": 4,
- "w": 7,
- "l": 6,
- "t": 2,
+ "oppPpo": 2,
+ "w": 6,
+ "l": 5,
+ "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 15,
-   "ga": 9
+   "gf": 12,
+   "ga": 6
   },
   {
    "period": "2",
-   "gf": 14,
-   "ga": 14
+   "gf": 12,
+   "ga": 11
   },
   {
    "period": "3",
-   "gf": 13,
-   "ga": 8
+   "gf": 8,
+   "ga": 5
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 7,
+   "w": 6,
    "l": 1,
-   "t": 1
+   "t": 0
   },
   "firstAgainst": {
    "w": 0,
-   "l": 5,
-   "t": 1
+   "l": 4,
+   "t": 0
   },
   "leadAfter2": {
-   "w": 6,
+   "w": 5,
    "l": 0,
-   "t": 1
+   "t": 0
   },
   "tiedAfter2": {
    "w": 1,
@@ -55,8 +55,8 @@
   },
   "trailAfter2": {
    "w": 0,
-   "l": 5,
-   "t": 1
+   "l": 4,
+   "t": 0
   }
  },
  "lastGames": [
@@ -107,19 +107,15 @@
    3
   ],
   [
-   "Obstruction",
-   2
-  ],
-  [
    "Coup de bâton",
    1
   ],
   [
-   "Donner de la bande",
+   "Faire trébucher",
    1
   ],
   [
-   "Faire trébucher",
+   "Obstruction",
    1
   ]
  ],
@@ -127,74 +123,66 @@
   {
    "name": "JACOB R.",
    "number": 18,
-   "gp": 15,
+   "gp": 11,
    "g": 10,
-   "a": 5,
-   "pts": 15
-  },
-  {
-   "name": "ÉLIOT B.",
-   "number": 11,
-   "gp": 15,
-   "g": 9,
-   "a": 6,
-   "pts": 15
+   "a": 3,
+   "pts": 13
   },
   {
    "name": "SAMUEL L.",
    "number": 10,
-   "gp": 15,
+   "gp": 11,
+   "g": 5,
+   "a": 5,
+   "pts": 10
+  },
+  {
+   "name": "ÉLIOT B.",
+   "number": 11,
+   "gp": 11,
    "g": 6,
-   "a": 6,
-   "pts": 12
+   "a": 2,
+   "pts": 8
   },
   {
    "name": "AXEL GIOVANI A.",
    "number": 47,
-   "gp": 15,
-   "g": 7,
-   "a": 4,
-   "pts": 11
+   "gp": 11,
+   "g": 5,
+   "a": 3,
+   "pts": 8
   },
   {
    "name": "LEXIE B.",
    "number": 19,
-   "gp": 14,
-   "g": 5,
-   "a": 4,
-   "pts": 9
-  },
-  {
-   "name": "JIMMY B.",
-   "number": 9,
-   "gp": 15,
-   "g": 2,
-   "a": 2,
-   "pts": 4
-  },
-  {
-   "name": "WYATT S.",
-   "number": 73,
-   "gp": 15,
-   "g": 2,
-   "a": 2,
-   "pts": 4
-  },
-  {
-   "name": "EDOUARD A.",
-   "number": 4,
-   "gp": 14,
-   "g": 1,
-   "a": 3,
+   "gp": 10,
+   "g": 3,
+   "a": 1,
    "pts": 4
   },
   {
    "name": "ARIELLE B.",
    "number": 12,
-   "gp": 15,
+   "gp": 11,
    "g": 0,
    "a": 4,
    "pts": 4
+  },
+  {
+   "name": "EDOUARD A.",
+   "number": 4,
+   "gp": 10,
+   "g": 1,
+   "a": 2,
+   "pts": 3
+  },
+  {
+   "name": "JIMMY B.",
+   "number": 9,
+   "gp": 11,
+   "g": 1,
+   "a": 1,
+   "pts": 2
   },
   {
    "name": "OLLI T.",
@@ -203,18 +191,26 @@
    "g": 0,
    "a": 2,
    "pts": 2
+  },
+  {
+   "name": "WYATT S.",
+   "number": 73,
+   "gp": 11,
+   "g": 1,
+   "a": 0,
+   "pts": 1
   }
  ],
  "goalies": [
   {
    "name": "MAXIME B.",
    "number": 29,
-   "gp": 14,
-   "w": 6,
-   "l": 6,
-   "t": 2,
-   "ga": 31,
-   "gaa": 2.21
+   "gp": 10,
+   "w": 5,
+   "l": 5,
+   "t": 0,
+   "ga": 22,
+   "gaa": 2.2
   },
   {
    "name": "ALEXIS B.",

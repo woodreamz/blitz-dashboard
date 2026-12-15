@@ -1,50 +1,50 @@
-// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).
+// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).
 (window.OPPONENTS ??= {})["181313"] = {
  "id": 181313,
  "name": "CENTURIONS  ST-BASILE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-3454-6e66-bade-06ba8f7ba4e0/logos/1ebcf0a3-945c-6b8a-97f7-06bfa1b8e666.jpg",
- "generatedAt": "2026-12-14T20:18-05:00",
- "gp": 16,
- "gf": 35,
- "ga": 38,
- "pim": 34,
- "ppg": 6,
- "ppo": 25,
+ "generatedAt": "2026-12-14T20:40-05:00",
+ "gp": 12,
+ "gf": 29,
+ "ga": 30,
+ "pim": 26,
+ "ppg": 5,
+ "ppo": 16,
  "oppPpg": 3,
- "oppPpo": 16,
- "w": 8,
- "l": 8,
+ "oppPpo": 13,
+ "w": 6,
+ "l": 6,
  "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 17,
-   "ga": 10
+   "gf": 14,
+   "ga": 7
   },
   {
    "period": "2",
-   "gf": 9,
-   "ga": 18
+   "gf": 7,
+   "ga": 15
   },
   {
    "period": "3",
-   "gf": 9,
-   "ga": 10
+   "gf": 8,
+   "ga": 8
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 8,
+   "w": 6,
    "l": 0,
    "t": 0
   },
   "firstAgainst": {
    "w": 0,
-   "l": 8,
+   "l": 6,
    "t": 0
   },
   "leadAfter2": {
-   "w": 8,
+   "w": 6,
    "l": 0,
    "t": 0
   },
@@ -55,34 +55,34 @@
   },
   "trailAfter2": {
    "w": 0,
-   "l": 8,
+   "l": 6,
    "t": 0
   }
  },
  "lastGames": [
   {
-   "date": "2026-11-24",
+   "date": "2026-11-15",
    "home": false,
-   "opponent": "SÉNATEURS DELSON",
+   "opponent": "BLITZ 1 VARENNES",
    "gf": 1,
    "ga": 4,
    "result": "D"
   },
   {
-   "date": "2026-11-26",
-   "home": true,
-   "opponent": "PRÉDATEURS 1 VALLÉE RICHELIEU",
-   "gf": 3,
-   "ga": 2,
-   "result": "V"
+   "date": "2026-11-21",
+   "home": false,
+   "opponent": "PRÉDATEURS 3 VALLÉE RICHELIEU",
+   "gf": 2,
+   "ga": 4,
+   "result": "D"
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-22",
    "home": true,
-   "opponent": "AIGLES ST-BRUNO",
-   "gf": 1,
-   "ga": 2,
-   "result": "D"
+   "opponent": "PRÉDATEURS 1 VALLÉE RICHELIEU",
+   "gf": 6,
+   "ga": 1,
+   "result": "V"
   },
   {
    "date": "2026-12-11",
@@ -104,78 +104,78 @@
  "infractions": [
   [
    "Faire trébucher",
-   7
-  ],
-  [
-   "Accrocher",
-   3
+   6
   ],
   [
    "Obstruction",
    3
   ],
   [
-   "Mise en échec corporelle",
+   "Accrocher",
    2
   ],
   [
+   "Mise en échec corporelle",
+   1
+  ],
+  [
    "Rudesse",
-   2
+   1
   ]
  ],
  "scorers": [
   {
    "name": "ELLIOTT D.",
    "number": 13,
-   "gp": 15,
-   "g": 8,
-   "a": 4,
-   "pts": 12
+   "gp": 11,
+   "g": 6,
+   "a": 3,
+   "pts": 9
   },
   {
    "name": "FELIX J.",
    "number": 3,
-   "gp": 15,
-   "g": 7,
+   "gp": 11,
+   "g": 6,
    "a": 2,
-   "pts": 9
+   "pts": 8
   },
   {
    "name": "MATHIEU B.",
    "number": 24,
-   "gp": 16,
-   "g": 7,
+   "gp": 12,
+   "g": 5,
    "a": 2,
-   "pts": 9
+   "pts": 7
   },
   {
    "name": "OLIVIER P.",
    "number": 17,
-   "gp": 16,
-   "g": 3,
-   "a": 4,
-   "pts": 7
-  },
-  {
-   "name": "JEREMY P.",
-   "number": 14,
-   "gp": 16,
-   "g": 2,
-   "a": 5,
-   "pts": 7
-  },
-  {
-   "name": "JIMMY P.",
-   "number": 55,
-   "gp": 16,
+   "gp": 12,
    "g": 3,
    "a": 3,
    "pts": 6
   },
   {
+   "name": "JIMMY P.",
+   "number": 55,
+   "gp": 12,
+   "g": 3,
+   "a": 2,
+   "pts": 5
+  },
+  {
+   "name": "JEREMY P.",
+   "number": 14,
+   "gp": 12,
+   "g": 2,
+   "a": 3,
+   "pts": 5
+  },
+  {
    "name": "DEREK D.",
    "number": 40,
-   "gp": 15,
+   "gp": 11,
    "g": 1,
    "a": 3,
    "pts": 4
@@ -183,7 +183,7 @@
   {
    "name": "LOUIS H.",
    "number": 91,
-   "gp": 16,
+   "gp": 12,
    "g": 1,
    "a": 3,
    "pts": 4
@@ -191,7 +191,7 @@
   {
    "name": "NOLAN F.",
    "number": 98,
-   "gp": 8,
+   "gp": 7,
    "g": 1,
    "a": 3,
    "pts": 4
@@ -199,22 +199,22 @@
   {
    "name": "RAPHAELLE L.",
    "number": 29,
-   "gp": 15,
+   "gp": 11,
    "g": 0,
-   "a": 3,
-   "pts": 3
+   "a": 2,
+   "pts": 2
   }
  ],
  "goalies": [
   {
    "name": "LUDOVIC F.",
    "number": 30,
-   "gp": 16,
-   "w": 8,
-   "l": 8,
+   "gp": 12,
+   "w": 6,
+   "l": 6,
    "t": 0,
-   "ga": 38,
-   "gaa": 2.38
+   "ga": 30,
+   "gaa": 2.5
   }
  ]
 };

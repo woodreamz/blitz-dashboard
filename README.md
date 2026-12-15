@@ -58,8 +58,9 @@ organisation) est aussi gardée en cache, puisqu'elle ne change pratiquement pas
 par la ligue (feuille finale). Pour tout retélécharger, supprimer `.cache/spordle/`
 (ou les caches « spordle-… » dans l'onglet Actions → Caches).
 
-Les rapports sur les adversaires sont compilés à partir de toutes les feuilles de match de
-l'adversaire (ligue et tournois). Les joueurs adverses sont aussi mineurs : seuls le prénom,
+Les rapports sur les adversaires sont compilés à partir des feuilles de match des matchs de
+saison (ligue) de l'adversaire seulement ; un adversaire sans match de saison (souvent en
+tournoi) n'a pas de rapport. Les joueurs adverses sont aussi mineurs : seuls le prénom,
 l'initiale du nom et le numéro de chandail sont publiés. Chaque adversaire à venir ajoute un appel
 par exécution (sa liste de matchs) ; ses feuilles de match passent par le même cache.
 

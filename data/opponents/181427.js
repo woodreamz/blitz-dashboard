@@ -1,61 +1,61 @@
-// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).
+// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).
 (window.OPPONENTS ??= {})["181427"] = {
  "id": 181427,
  "name": "GRIFFON 1 RICHELIEU",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1ed22d0b-7e9e-63de-ae9e-0203e3f8a0f8/logos/1ed22d0b-7ecc-6b8a-bc7d-0203e3f8a0f8.png",
- "generatedAt": "2026-12-14T20:18-05:00",
- "gp": 19,
- "gf": 95,
- "ga": 53,
- "pim": 143,
- "ppg": 13,
- "ppo": 53,
- "oppPpg": 7,
- "oppPpo": 52,
- "w": 13,
- "l": 5,
- "t": 1,
+ "generatedAt": "2026-12-14T20:40-05:00",
+ "gp": 14,
+ "gf": 76,
+ "ga": 44,
+ "pim": 109,
+ "ppg": 10,
+ "ppo": 42,
+ "oppPpg": 4,
+ "oppPpo": 42,
+ "w": 10,
+ "l": 4,
+ "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 26,
-   "ga": 16
+   "gf": 22,
+   "ga": 15
   },
   {
    "period": "2",
-   "gf": 31,
-   "ga": 20
+   "gf": 25,
+   "ga": 18
   },
   {
    "period": "3",
-   "gf": 38,
-   "ga": 16
+   "gf": 29,
+   "ga": 10
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 9,
+   "w": 6,
    "l": 3,
-   "t": 1
+   "t": 0
   },
   "firstAgainst": {
    "w": 4,
-   "l": 2,
+   "l": 1,
    "t": 0
   },
   "leadAfter2": {
-   "w": 11,
+   "w": 8,
    "l": 1,
    "t": 0
   },
   "tiedAfter2": {
    "w": 1,
    "l": 0,
-   "t": 1
+   "t": 0
   },
   "trailAfter2": {
    "w": 1,
-   "l": 4,
+   "l": 3,
    "t": 0
   }
  },
@@ -104,127 +104,127 @@
  "infractions": [
   [
    "Faire trébucher",
-   12
+   11
   ],
   [
    "Accrocher",
-   10
+   8
   ],
   [
    "Obstruction",
-   9
+   7
   ],
   [
    "Rudesse",
-   9
+   6
   ],
   [
    "Contact avec la tête",
-   6
+   5
   ]
  ],
  "scorers": [
   {
    "name": "OLIVIER T.",
    "number": 92,
-   "gp": 19,
-   "g": 19,
-   "a": 12,
-   "pts": 31
+   "gp": 14,
+   "g": 15,
+   "a": 10,
+   "pts": 25
   },
   {
    "name": "GREGORY M.",
    "number": 94,
-   "gp": 18,
-   "g": 22,
-   "a": 5,
-   "pts": 27
+   "gp": 13,
+   "g": 16,
+   "a": 4,
+   "pts": 20
   },
   {
    "name": "HUGO F.",
    "number": 82,
-   "gp": 18,
+   "gp": 13,
    "g": 9,
-   "a": 10,
-   "pts": 19
-  },
-  {
-   "name": "ENZO M.",
-   "number": 86,
-   "gp": 19,
-   "g": 10,
-   "a": 8,
-   "pts": 18
+   "a": 7,
+   "pts": 16
   },
   {
    "name": "MASON F.",
    "number": 84,
-   "gp": 19,
-   "g": 10,
-   "a": 8,
-   "pts": 18
+   "gp": 14,
+   "g": 8,
+   "a": 7,
+   "pts": 15
+  },
+  {
+   "name": "ENZO M.",
+   "number": 86,
+   "gp": 14,
+   "g": 7,
+   "a": 7,
+   "pts": 14
   },
   {
    "name": "LEO B.",
    "number": 72,
-   "gp": 19,
+   "gp": 14,
    "g": 6,
-   "a": 11,
-   "pts": 17
-  },
-  {
-   "name": "ARTHUR D.",
-   "number": 80,
-   "gp": 19,
-   "g": 6,
-   "a": 5,
-   "pts": 11
+   "a": 8,
+   "pts": 14
   },
   {
    "name": "RAPHAEL G.",
    "number": 90,
-   "gp": 19,
+   "gp": 14,
    "g": 6,
-   "a": 5,
-   "pts": 11
+   "a": 4,
+   "pts": 10
+  },
+  {
+   "name": "ARTHUR D.",
+   "number": 80,
+   "gp": 14,
+   "g": 5,
+   "a": 4,
+   "pts": 9
   },
   {
    "name": "NATHAN D.",
    "number": 69,
-   "gp": 19,
-   "g": 2,
-   "a": 7,
-   "pts": 9
+   "gp": 14,
+   "g": 0,
+   "a": 6,
+   "pts": 6
   },
   {
    "name": "HAYDEN B.",
    "number": 96,
-   "gp": 18,
+   "gp": 13,
    "g": 2,
-   "a": 3,
-   "pts": 5
+   "a": 2,
+   "pts": 4
   }
  ],
  "goalies": [
   {
    "name": "SANTIAGO L.",
    "number": 30,
-   "gp": 10,
-   "w": 7,
-   "l": 3,
+   "gp": 7,
+   "w": 5,
+   "l": 2,
    "t": 0,
-   "ga": 29,
-   "gaa": 2.9
+   "ga": 22,
+   "gaa": 3.14
   },
   {
    "name": "GABRIEL B.",
    "number": 31,
-   "gp": 9,
-   "w": 6,
+   "gp": 7,
+   "w": 5,
    "l": 2,
-   "t": 1,
-   "ga": 24,
-   "gaa": 2.67
+   "t": 0,
+   "ga": 22,
+   "gaa": 3.14
   }
  ]
 };

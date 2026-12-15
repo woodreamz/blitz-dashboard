@@ -1,88 +1,88 @@
-// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).
+// Rapport sur un adversaire, compilé à partir de ses matchs de saison (Spordle).
 (window.OPPONENTS ??= {})["213358"] = {
  "id": 213358,
  "name": "GRAND DUCS 2 RICHELIEU",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ee58899-36e3-6858-8fc4-0294283b7376/logos/1ee58899-36ff-658a-b96e-0294283b7376.jpg",
- "generatedAt": "2026-12-14T20:18-05:00",
- "gp": 22,
- "gf": 97,
- "ga": 54,
- "pim": 190,
- "ppg": 17,
- "ppo": 61,
- "oppPpg": 13,
- "oppPpo": 60,
- "w": 16,
- "l": 4,
- "t": 2,
+ "generatedAt": "2026-12-14T20:40-05:00",
+ "gp": 17,
+ "gf": 83,
+ "ga": 49,
+ "pim": 156,
+ "ppg": 13,
+ "ppo": 44,
+ "oppPpg": 12,
+ "oppPpo": 45,
+ "w": 13,
+ "l": 3,
+ "t": 1,
  "periods": [
   {
    "period": "1",
-   "gf": 34,
-   "ga": 15
+   "gf": 30,
+   "ga": 13
   },
   {
    "period": "2",
-   "gf": 26,
-   "ga": 12
+   "gf": 22,
+   "ga": 10
   },
   {
    "period": "3",
-   "gf": 33,
-   "ga": 27
+   "gf": 27,
+   "ga": 26
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 13,
+   "w": 10,
    "l": 1,
-   "t": 1
+   "t": 0
   },
   "firstAgainst": {
    "w": 3,
-   "l": 3,
+   "l": 2,
    "t": 1
   },
   "leadAfter2": {
-   "w": 14,
+   "w": 12,
    "l": 0,
    "t": 0
   },
   "tiedAfter2": {
-   "w": 1,
+   "w": 0,
    "l": 1,
-   "t": 1
+   "t": 0
   },
   "trailAfter2": {
    "w": 1,
-   "l": 3,
+   "l": 2,
    "t": 1
   }
  },
  "lastGames": [
   {
-   "date": "2026-12-05",
-   "home": false,
-   "opponent": "MUSTANGS BLEU SUD-OUEST",
-   "gf": 3,
-   "ga": 2,
-   "result": "V"
-  },
-  {
-   "date": "2026-12-06",
-   "home": false,
-   "opponent": "SELECTS 1 COLLEGE FRANCAIS",
-   "gf": 0,
-   "ga": 1,
-   "result": "D"
-  },
-  {
-   "date": "2026-12-06",
+   "date": "2026-11-21",
    "home": true,
-   "opponent": "NORTHSTARS BLACK E.H.L.",
-   "gf": 4,
-   "ga": 0,
+   "opponent": "SELECTS 1 COLLEGE FRANCAIS",
+   "gf": 2,
+   "ga": 1,
    "result": "V"
+  },
+  {
+   "date": "2026-11-27",
+   "home": true,
+   "opponent": "GRAND DUCS 1 RICHELIEU",
+   "gf": 6,
+   "ga": 4,
+   "result": "V"
+  },
+  {
+   "date": "2026-11-28",
+   "home": false,
+   "opponent": "FORTS 1 CHAMBLY",
+   "gf": 5,
+   "ga": 5,
+   "result": "N"
   },
   {
    "date": "2026-12-11",
@@ -103,23 +103,23 @@
  ],
  "infractions": [
   [
-   "Faire trébucher",
-   15
-  ],
-  [
    "Rudesse",
    14
   ],
   [
-   "Mise en échec corporelle",
-   8
-  ],
-  [
-   "Retenir",
-   8
+   "Faire trébucher",
+   12
   ],
   [
    "Accrocher",
+   7
+  ],
+  [
+   "Donner un double échec",
+   7
+  ],
+  [
+   "Retenir",
    7
   ]
  ],
@@ -127,104 +127,104 @@
   {
    "name": "MADDOX B.",
    "number": 97,
-   "gp": 20,
-   "g": 16,
-   "a": 15,
-   "pts": 31
+   "gp": 17,
+   "g": 14,
+   "a": 14,
+   "pts": 28
   },
   {
    "name": "ÉLI D.",
    "number": 13,
-   "gp": 22,
-   "g": 13,
-   "a": 12,
-   "pts": 25
-  },
-  {
-   "name": "ARNAUD T.",
-   "number": 25,
-   "gp": 22,
-   "g": 6,
-   "a": 14,
-   "pts": 20
+   "gp": 17,
+   "g": 12,
+   "a": 9,
+   "pts": 21
   },
   {
    "name": "JULES B.",
    "number": 91,
-   "gp": 22,
+   "gp": 17,
    "g": 7,
    "a": 12,
    "pts": 19
   },
   {
+   "name": "ARNAUD T.",
+   "number": 25,
+   "gp": 17,
+   "g": 5,
+   "a": 12,
+   "pts": 17
+  },
+  {
    "name": "LAURENT B.",
    "number": 96,
-   "gp": 22,
-   "g": 10,
-   "a": 7,
-   "pts": 17
+   "gp": 17,
+   "g": 8,
+   "a": 6,
+   "pts": 14
   },
   {
    "name": "SAMUEL D.",
    "number": 87,
-   "gp": 22,
-   "g": 14,
+   "gp": 17,
+   "g": 11,
    "a": 2,
-   "pts": 16
+   "pts": 13
   },
   {
    "name": "LEO A.",
    "number": 15,
-   "gp": 22,
-   "g": 11,
-   "a": 4,
-   "pts": 15
+   "gp": 17,
+   "g": 10,
+   "a": 3,
+   "pts": 13
   },
   {
    "name": "ELLIOT P.",
    "number": 17,
-   "gp": 22,
-   "g": 7,
-   "a": 6,
-   "pts": 13
+   "gp": 17,
+   "g": 6,
+   "a": 5,
+   "pts": 11
   },
   {
    "name": "NATHAN G.",
    "number": 28,
-   "gp": 21,
-   "g": 2,
-   "a": 10,
-   "pts": 12
+   "gp": 16,
+   "g": 1,
+   "a": 8,
+   "pts": 9
   },
   {
    "name": "HUBERT M.",
    "number": 73,
-   "gp": 22,
+   "gp": 17,
    "g": 2,
-   "a": 7,
-   "pts": 9
+   "a": 4,
+   "pts": 6
   }
  ],
  "goalies": [
   {
    "name": "CÉDRYCK T.",
    "number": 41,
-   "gp": 20,
-   "w": 15,
-   "l": 4,
+   "gp": 16,
+   "w": 12,
+   "l": 3,
    "t": 1,
-   "ga": 49,
-   "gaa": 2.45
+   "ga": 46,
+   "gaa": 2.88
   },
   {
    "name": "LUDOVIC L.",
    "number": 60,
-   "gp": 2,
+   "gp": 1,
    "w": 1,
    "l": 0,
-   "t": 1,
-   "ga": 5,
-   "gaa": 2.5
+   "t": 0,
+   "ga": 3,
+   "gaa": 3.0
   }
  ]
 };
