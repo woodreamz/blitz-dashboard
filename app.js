@@ -207,7 +207,8 @@
                 {},
                 dateBadge(g.date),
                 h("strong", {}, `${g.home ? "vs" : "@"} ${titleCase(g.opponent)}`),
-                h("span", { class: "muted small" }, `${fmtDay.format(parseDay(g.date))}, ${fmtTime(g.time)} · ${g.scheduleType} · ${g.venue}`)
+                h("span", { class: "muted small" }, `${fmtDay.format(parseDay(g.date))}, ${fmtTime(g.time)} · ${g.scheduleType} · ${g.venue}`),
+                reportButton(g)
               )
             )
           : [h("li", { class: "muted" }, "Aucun match à venir.")])
@@ -673,6 +674,132 @@
       renderOffense(played);
     }
 
+    /* ---------- Opponent reports (upcoming opponents, loaded on demand) ---------- */
+    const scouted = new Set(data.scouted || []);
+    const oppDialog = $("#opponent-dialog");
+
+    function reportButton(g) {
+      if (!scouted.has(g.opponentId)) return null;
+      return h("button", { type: "button", class: "report-btn", "data-opponent": g.opponentId }, "Rapport sur l'adversaire");
+    }
+
+    function loadOpponent(id) {
+      if (window.OPPONENTS?.[id]) return Promise.resolve(window.OPPONENTS[id]);
+      return new Promise((resolve, reject) => {
+        const s = document.createElement("script");
+        s.src = `data/opponents/${id}.js`;
+        s.onload = () => (window.OPPONENTS?.[id] ? resolve(window.OPPONENTS[id]) : reject());
+        s.onerror = reject;
+        document.head.append(s);
+      });
+    }
+
+    function renderOpponent(o) {
+      const n = o.gp || 1;
+      const vdn = (r) => `${r.w}-${r.l}-${r.t}`;
+      const kpi = (label, value, sub) => h("div", { class: "kpi" }, h("span", { class: "kpi-label" }, label), h("span", { class: "kpi-value" }, value), sub && h("span", { class: "kpi-sub" }, sub));
+      const ours = games.filter((g) => g.opponentId === o.id);
+      const h2h = ours.filter((g) => g.played);
+      const next = ours.filter((g) => !g.played && g.date >= today);
+      const periods = o.periods.filter((p) => p.period !== "OT" || p.gf + p.ga);
+      const splitRows = [
+        ["Marque le premier but", o.splits.firstFor],
+        ["Accorde le premier but", o.splits.firstAgainst],
+        ["Mène après 2 périodes", o.splits.leadAfter2],
+        ["Égalité après 2 périodes", o.splits.tiedAfter2],
+        ["Tire de l'arrière après 2 périodes", o.splits.trailAfter2],
+      ].map(([label, r]) => [label, r.w + r.l + r.t, vdn(r)]);
+      const section = (title, ...content) => h("section", { class: "opp-section" }, h("h3", {}, title), ...content);
+      return [
+        h(
+          "div",
+          { class: "kpis" },
+          kpi("Fiche", vdn(o), `${plural(o.gp, "match")} joué${o.gp > 1 ? "s" : ""}`),
+          kpi("Buts pour", fmtDec.format(o.gf / n), "par match"),
+          kpi("Buts contre", fmtDec.format(o.ga / n), "par match"),
+          kpi("Avantage numérique", o.ppo ? fmtPct.format(o.ppg / o.ppo) : "–", o.ppo ? `${o.ppg} en ${o.ppo}` : "Non disponible"),
+          kpi("Désavantage numérique", o.oppPpo ? fmtPct.format(1 - o.oppPpg / o.oppPpo) : "–", o.oppPpo ? `${o.oppPpo - o.oppPpg} sur ${o.oppPpo}` : "Non disponible"),
+          kpi("Pénalités", fmtDec.format(o.pim / n), "min par match")
+        ),
+        section(
+          `Résultats de ${titleCase(team.name)} contre cette équipe`,
+          h2h.length
+            ? h("ol", { class: "form-chips" }, h2h.map((g) => h("li", { title: `${RESULT_FR[g.result]} ${g.goalsFor}-${g.goalsAgainst}` }, h("span", { class: `chip ${g.result}` }, `${g.goalsFor}-${g.goalsAgainst}`), fmtDay.format(parseDay(g.date)))))
+            : h("p", { class: "muted small" }, "Aucun match joué contre cette équipe."),
+          next.length > 0 && h("p", { class: "muted small" }, `Prochain match : ${fmtDay.format(parseDay(next[0].date))}, ${fmtTime(next[0].time)} · ${next[0].venue}`)
+        ),
+        section(
+          "Forme récente",
+          h(
+            "ol",
+            { class: "form-chips" },
+            o.lastGames.map((g) =>
+              h("li", { title: `${RESULT_FR[g.result]} ${g.gf}-${g.ga} ${g.home ? "contre" : "à"} ${titleCase(g.opponent)}` }, h("span", { class: `chip ${g.result}` }, `${g.gf}-${g.ga}`), fmtDay.format(parseDay(g.date)))
+            )
+          )
+        ),
+        h(
+          "div",
+          { class: "grid-2" },
+          section("Buts par période", statTable("opp-periods", "Buts pour et contre de l'adversaire par période", ["Période", abbr("BP", "Buts pour"), abbr("BC", "Buts contre"), abbr("+/-", "Différentiel")], periods.map((p) => [PERIOD_NAMES[p.period] ?? p.period, p.gf, p.ga, signed(p.gf - p.ga)]))),
+          section("Selon le déroulement du match", statTable("opp-splits", "Fiche de l'adversaire selon le déroulement du match", ["Situation", abbr("PJ", "Parties jouées"), abbr("V-D-N", "Victoires-Défaites-Nulles")], splitRows))
+        ),
+        h(
+          "div",
+          { class: "grid-2" },
+          section(
+            "Meneurs",
+            o.scorers.length
+              ? statTable("opp-scorers", "Meneurs offensifs de l'adversaire", ["Joueur", "#", abbr("PJ", "Parties jouées"), abbr("B", "Buts"), abbr("A", "Passes"), abbr("PTS", "Points")], o.scorers.map((p) => [titleCase(p.name), p.number ?? "–", p.gp, p.g, p.a, p.pts]))
+              : h("p", { class: "muted small" }, "Aucune donnée.")
+          ),
+          h(
+            "div",
+            {},
+            section(
+              "Gardiens",
+              o.goalies.length
+                ? statTable("opp-goalies", "Gardiens de l'adversaire", ["Gardien", "#", abbr("PJ", "Parties jouées"), abbr("V-D-N", "Victoires-Défaites-Nulles"), abbr("MOY", "Moyenne de buts contre par match")], o.goalies.map((g) => [titleCase(g.name), g.number ?? "–", g.gp, vdn(g), fmtDec.format(g.gaa)]))
+                : h("p", { class: "muted small" }, "Aucune donnée.")
+            ),
+            section("Infractions les plus fréquentes", rankList(o.infractions))
+          )
+        ),
+        h("p", { class: "muted small" }, `Compilé à partir des feuilles de match de tous les matchs joués par l'adversaire (ligue et tournois). Mis à jour le ${fmtLong.format(new Date(o.generatedAt))}.`),
+      ];
+    }
+
+    async function openOpponent(id) {
+      const g = games.find((x) => x.opponentId === id);
+      $("#opp-title").textContent = titleCase(g?.opponent || "Adversaire");
+      const logo = $("#opp-logo");
+      logo.hidden = !g?.opponentLogo;
+      if (g?.opponentLogo) logo.src = g.opponentLogo;
+      $("#opp-content").replaceChildren(h("p", { class: "muted" }, "Chargement…"));
+      if (!oppDialog.open) oppDialog.showModal();
+      try {
+        $("#opp-content").replaceChildren(...renderOpponent(await loadOpponent(id)));
+      } catch {
+        $("#opp-content").replaceChildren(h("p", { class: "muted" }, "Rapport introuvable pour cet adversaire."));
+      }
+      oppDialog.scrollTop = 0;
+    }
+
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-opponent]");
+      if (btn) openOpponent(Number(btn.dataset.opponent));
+    });
+    // Light dismiss for browsers without <dialog closedby>.
+    if (!("closedBy" in HTMLDialogElement.prototype)) {
+      const outside = (e) => {
+        const r = oppDialog.getBoundingClientRect();
+        return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      };
+      let pressedOutside = false;
+      oppDialog.addEventListener("pointerdown", (e) => (pressedOutside = outside(e)));
+      oppDialog.addEventListener("pointerup", (e) => pressedOutside && outside(e) && oppDialog.close());
+    }
+
     /* ---------- Games tab ---------- */
 
     function eventList(title, items, render) {
@@ -695,7 +822,8 @@
           titleCase(g.opponent)
         ),
         score,
-        h("div", { class: "game-info" }, `${g.scheduleType} · ${g.scheduleName} · ${g.venue}${g.number && g.number !== String(g.id) ? ` · Match #${g.number}` : ""}`)
+        h("div", { class: "game-info" }, `${g.scheduleType} · ${g.scheduleName} · ${g.venue}${g.number && g.number !== String(g.id) ? ` · Match #${g.number}` : ""}`),
+        !g.played && g.date >= today && reportButton(g)
       );
       let details = null;
       if (g.played && (g.goals.length || g.penalties.length)) {

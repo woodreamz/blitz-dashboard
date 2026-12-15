@@ -2,7 +2,8 @@
 et génère les fichiers de données du tableau de bord :
 
 - data/teams.js : liste des équipes (la première est l'équipe affichée par défaut) ;
-- data/teams/<slug>.js : données anonymisées d'une équipe.
+- data/teams/<slug>.js : données anonymisées d'une équipe ;
+- data/opponents/<id>.js : rapport sur chaque adversaire d'un match à venir (chargé à la demande).
 
 Les feuilles de match et alignements des matchs terminés sont gardés dans .cache/spordle/
 (non versionné ; conservé entre les exécutions par le cache GitHub Actions) : seuls les nouveaux
@@ -61,22 +62,19 @@ def get(path, flt=None):
     return json.loads(subprocess.run(cmd + [url], check=True, capture_output=True).stdout)
 
 
-def game_details(game_id, team_id, goals_for, goals_against):
+def game_details(game):
     """Box score and lineups of a finished game, from the cache when available.
 
-    Only complete sheets are cached (goal events match the final score and a lineup exists), so a
-    sheet still being entered right after the game is fetched again on the next run.
+    Only sheets approved by the league are cached: they are final. The goal count is not used as a
+    completeness check because shootout winners and scorekeeper errors make it differ from the score.
     """
-    path = CACHE_DIR / f"{game_id}.json"
+    path = CACHE_DIR / f"{game['id']}.json"
     if path.exists():
         cached = json.loads(path.read_text(encoding="utf-8"))
         return cached["boxScore"], cached["lineups"]
-    box = get(f"games/{game_id}/boxScore")
-    lineups = get(f"games/{game_id}/lineups")
-    goals = box.get("goals", [])
-    ours = sum(1 for e in goals if e["teamId"] == team_id)
-    complete = ours == goals_for and len(goals) - ours == goals_against and lineups.get(str(team_id))
-    if complete:
+    box = get(f"games/{game['id']}/boxScore")
+    lineups = get(f"games/{game['id']}/lineups")
+    if game.get("isApproved"):
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps({"boxScore": box, "lineups": lineups}, ensure_ascii=False), encoding="utf-8")
     return box, lineups
@@ -217,6 +215,7 @@ def build_team(team_id):
             "time": start.strftime("%H:%M"),
             "home": home,
             "opponent": opp["name"],
+            "opponentId": opp["id"],
             "opponentLogo": opp.get("logoUrl"),
             "scheduleId": g["scheduleId"],
             "scheduleName": sched.get("name"),
@@ -235,7 +234,7 @@ def build_team(team_id):
                 "ppg": us.get("ppg"), "ppo": us.get("ppo"),
                 "oppPpg": them.get("ppg"), "oppPpo": them.get("ppo"),
             })
-            box, lineups = game_details(g["id"], team_id, us["goalFor"], them["goalFor"])
+            box, lineups = game_details(g)
             lineup = lineups.get(str(team_id), [])
             goals = []
             for ev in sorted(box.get("goals", []), key=event_order):
@@ -331,6 +330,138 @@ def build_team(team_id):
     return data
 
 
+def infraction_fr(ev):
+    return ((ev.get("i18n") or {}).get("fr") or {}).get("infraction") or INFRACTION_FR.get(ev.get("infraction"), ev.get("infraction"))
+
+
+def build_opponent(opp_id):
+    """Scouting report of an opponent, compiled from all of its own scored games.
+
+    Players are minors from other associations: only 'First L.' and jersey numbers are kept, no ids.
+    """
+    games = get("games", {
+        "order": ["startTime ASC"],
+        "where": {"or": [{"awayTeamId": opp_id}, {"homeTeamId": opp_id}]},
+        "include": ["teamStats", "awayTeam", "homeTeam"],
+    })
+    info = None
+    played = []
+    for g in games:
+        home = g["homeTeamId"] == opp_id
+        me, other = (g["homeTeam"], g["awayTeam"]) if home else (g["awayTeam"], g["homeTeam"])
+        info = info or me
+        ts = {t["teamId"]: t for t in (g.get("teamStats") or [])}
+        us, them = ts.get(opp_id), ts.get(other["id"])
+        if us and them and us.get("goalFor") is not None and them.get("goalFor") is not None:
+            played.append((g, home, other, us, them))
+
+    people = {}  # Spordle id -> {first, last, full, number}
+    skaters, goalies = {}, {}
+    periods = {k: {"gf": 0, "ga": 0} for k in ("1", "2", "3")}
+    infractions = {}
+    splits = {k: {"w": 0, "l": 0, "t": 0} for k in ("firstFor", "firstAgainst", "leadAfter2", "tiedAfter2", "trailAfter2")}
+    totals = {"gf": 0, "ga": 0, "pim": 0, "ppg": 0, "ppo": 0, "oppPpg": 0, "oppPpo": 0, "w": 0, "l": 0, "t": 0}
+    results = []
+    for g, home, other, us, them in played:
+        gf, ga = us["goalFor"], them["goalFor"]
+        result = {"win": "V", "loss": "D", "tie": "N"}.get(us.get("gameResult")) or ("V" if gf > ga else "D" if gf < ga else "N")
+        key = {"V": "w", "D": "l", "N": "t"}[result]
+        totals[key] += 1
+        totals["gf"] += gf
+        totals["ga"] += ga
+        totals["pim"] += us.get("pim") or 0
+        if us.get("ppo") is not None:
+            totals["ppg"] += us.get("ppg") or 0
+            totals["ppo"] += us["ppo"]
+        if them.get("ppo") is not None:
+            totals["oppPpg"] += them.get("ppg") or 0
+            totals["oppPpo"] += them["ppo"]
+        start = datetime.datetime.fromisoformat(g["startTime"].replace("Z", "+00:00")).astimezone(TZ)
+        results.append({"date": start.strftime("%Y-%m-%d"), "home": home, "opponent": other["name"], "gf": gf, "ga": ga, "result": result})
+
+        box, lineups = game_details(g)
+        lineup = lineups.get(str(opp_id), [])
+        starters = []
+        for m in lineup:
+            pos = m.get("positions") or []
+            p = m.get("participant") or {}
+            if m.get("number") is None and not any(x in ("C", "D", "F", "G") for x in pos):
+                continue
+            pid = p.get("id")
+            people.setdefault(pid, {"first": p.get("firstName"), "last": p.get("lastName"), "full": p.get("fullName")})
+            people[pid]["number"] = m.get("number")
+            if "G" in pos:
+                starters.append((bool(m.get("isStarter")), pid))
+            else:
+                skaters.setdefault(pid, {"gp": 0, "g": 0, "a": 0})["gp"] += 1
+        if starters:
+            gid = sorted(starters, reverse=True)[0][1]
+            gl = goalies.setdefault(gid, {"gp": 0, "w": 0, "l": 0, "t": 0, "ga": 0})
+            gl["gp"] += 1
+            gl[key] += 1
+            gl["ga"] += ga
+
+        diff, first, after2 = 0, None, 0
+        for ev in sorted(box.get("goals", []), key=event_order):
+            period = str((ev.get("gameTime") or {}).get("period"))
+            if period == "SO":
+                continue
+            mine = ev["teamId"] == opp_id
+            if first is None:
+                first = mine
+            diff += 1 if mine else -1
+            if period in ("1", "2"):
+                after2 = diff
+            periods.setdefault("OT" if period not in periods else period, {"gf": 0, "ga": 0})["gf" if mine else "ga"] += 1
+            if mine:
+                for who, field in [(ev.get("participant"), "g")] + [(a, "a") for a in ev.get("assists", [])]:
+                    pid = (who or {}).get("participantId")
+                    if pid is None:
+                        continue
+                    people.setdefault(pid, {"first": None, "last": None, "full": who.get("fullName"), "number": who.get("number")})
+                    skaters.setdefault(pid, {"gp": 0, "g": 0, "a": 0})[field] += 1
+        if first is not None:
+            splits["firstFor" if first else "firstAgainst"][key] += 1
+        splits["leadAfter2" if after2 > 0 else "tiedAfter2" if after2 == 0 else "trailAfter2"][key] += 1
+        for ev in box.get("penalties", []):
+            if ev["teamId"] == opp_id:
+                name = infraction_fr(ev)
+                infractions[name] = infractions.get(name, 0) + 1
+
+    # 'First L.', extending the last-name initial only when two players would share a name.
+    names, taken = {}, set()
+    for pid, p in sorted(people.items(), key=lambda kv: (kv[1].get("number") is None, kv[1].get("number") or 0)):
+        letters = 1
+        name = short_name(p["full"], p["first"], p["last"], letters)
+        while name in taken and letters < len(p.get("last") or ""):
+            letters += 1
+            name = short_name(p["full"], p["first"], p["last"], letters)
+        taken.add(name)
+        names[pid] = name
+
+    def person(pid):
+        return {"name": names[pid], "number": people[pid].get("number")}
+
+    scorers = sorted(({**person(pid), **s, "pts": s["g"] + s["a"]} for pid, s in skaters.items() if s["g"] + s["a"]),
+                     key=lambda x: (-x["pts"], -x["g"], x["name"]))[:10]
+    goalie_list = sorted(({**person(pid), **gl, "gaa": round(gl["ga"] / gl["gp"], 2)} for pid, gl in goalies.items()),
+                         key=lambda x: -x["gp"])
+    return {
+        "id": opp_id,
+        "name": (info or {}).get("name"),
+        "logo": (info or {}).get("logoUrl"),
+        "generatedAt": datetime.datetime.now(TZ).isoformat(timespec="minutes"),
+        "gp": len(played),
+        **totals,
+        "periods": [{"period": k, **v} for k, v in periods.items()],
+        "splits": splits,
+        "lastGames": results[-5:],
+        "infractions": sorted(infractions.items(), key=lambda kv: (-kv[1], kv[0]))[:5],
+        "scorers": scorers,
+        "goalies": goalie_list,
+    }
+
+
 def slugify(text):
     text = unicodedata.normalize("NFD", text).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
@@ -347,8 +478,12 @@ def write_js(path, var, value, comment=None):
 
 
 index = []
+today = datetime.datetime.now(TZ).strftime("%Y-%m-%d")
+upcoming_opponents = set()
 for team_id in TEAMS:
     data = build_team(team_id)
+    data["scouted"] = sorted({g["opponentId"] for g in data["games"] if not g["played"] and g["date"] >= today})
+    upcoming_opponents.update(data["scouted"])
     team = data["team"]
     # Short names are inconsistent ("BLITZ 2" vs "BLITZ 1 VARENNES"): drop the city for a stable slug.
     slug = re.sub(r"-varennes$", "", slugify(f"{team['category']} {team['shortName']}"))
@@ -360,4 +495,19 @@ for team_id in TEAMS:
           "standings", [len(s["rows"]) for s in data["standings"]])
 
 write_js(DATA_DIR / "teams.js", "TEAMS", index, "Équipes disponibles ; la première est affichée par défaut.")
+
+# Opponent reports are loaded on demand by the page; stale files of past opponents are removed.
+opp_dir = DATA_DIR / "opponents"
+opp_dir.mkdir(parents=True, exist_ok=True)
+for old in opp_dir.glob("*.js"):
+    if int(old.stem) not in upcoming_opponents:
+        old.unlink()
+for opp_id in sorted(upcoming_opponents):
+    report = build_opponent(opp_id)
+    with open(opp_dir / f"{opp_id}.js", "w", encoding="utf-8") as f:
+        f.write("// Rapport sur un adversaire, compilé à partir de ses feuilles de match (Spordle).\n")
+        f.write(f'(window.OPPONENTS ??= {{}})["{opp_id}"] = ')
+        json.dump(report, f, ensure_ascii=False, indent=1)
+        f.write(";\n")
+print("adversaires à venir :", len(upcoming_opponents))
 print("appels à l'API Spordle :", api_calls)
