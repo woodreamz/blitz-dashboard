@@ -3,7 +3,7 @@
  "id": 182309,
  "name": "RIVERAINS 2 BÉCANCOUR",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb7edf4-467a-6b58-abdb-06ba8f7ba4e0/logos/1ebc017e-35d8-6a60-97af-06d7167eb1a8.jpg",
- "generatedAt": "2026-12-14T20:54-05:00",
+ "generatedAt": "2026-12-15T08:12-05:00",
  "gp": 7,
  "gf": 39,
  "ga": 47,
