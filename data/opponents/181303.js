@@ -3,7 +3,7 @@
  "id": 181303,
  "name": "GRIZZLY 1 STE-JULIE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-fc58-6d0e-9936-06ba8f7ba4e0/logos/1ebc017d-4486-6c84-a0a6-020ca418dc48.png",
- "generatedAt": "2026-12-14T20:40-05:00",
+ "generatedAt": "2026-12-14T20:51-05:00",
  "gp": 14,
  "gf": 33,
  "ga": 37,

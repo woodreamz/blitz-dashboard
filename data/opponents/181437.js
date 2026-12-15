@@ -3,7 +3,7 @@
  "id": 181437,
  "name": "SELECTS 1 COLLEGE FRANCAIS",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0422d4-6170-6c44-bbe5-0627b38ad1df/logos/1f0422d4-615a-61d8-a405-0627b38ad1df.jpg",
- "generatedAt": "2026-12-14T20:40-05:00",
+ "generatedAt": "2026-12-14T20:53-05:00",
  "gp": 15,
  "gf": 69,
  "ga": 52,
