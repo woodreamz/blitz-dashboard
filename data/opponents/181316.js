@@ -3,7 +3,7 @@
  "id": 181316,
  "name": "REMPARTS CHAMBLY",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
- "generatedAt": "2026-12-15T23:49-05:00",
+ "generatedAt": "2026-12-16T14:59-05:00",
  "gp": 14,
  "gf": 36,
  "ga": 37,
