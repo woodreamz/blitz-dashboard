@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-15T08:11-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-15T23:49-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-15T08:11-05:00",
+ "generatedAt": "2026-12-15T23:49-05:00",
  "source": "https://www.ahmv.net/fr/teams/212042",
  "team": {
   "id": 212042,
@@ -2091,7 +2091,7 @@ window.TEAM_DATA = {
    "scheduleId": 204103,
    "scheduleName": "U13 HOUSE A",
    "scheduleType": "Tournoi",
-   "venue": "Bell Sensplex (Mattamy Homes) – Stittsville",
+   "venue": "Esso Sensplex (Mattamy Homes) – Stittsville",
    "status": "Active",
    "played": true,
    "goalsFor": 3,
@@ -2257,7 +2257,7 @@ window.TEAM_DATA = {
    "scheduleId": 204103,
    "scheduleName": "U13 HOUSE A",
    "scheduleType": "Tournoi",
-   "venue": "Bell Sensplex (Canadian Tire) – Stittsville",
+   "venue": "Esso Sensplex (Canadian Tire) – Stittsville",
    "status": "Active",
    "played": true,
    "goalsFor": 2,
@@ -2543,7 +2543,7 @@ window.TEAM_DATA = {
    "scheduleId": 204103,
    "scheduleName": "U13 HOUSE A",
    "scheduleType": "Tournoi",
-   "venue": "Bell Sensplex (Mattamy Homes) – Stittsville",
+   "venue": "Esso Sensplex (Mattamy Homes) – Stittsville",
    "status": "Active",
    "played": true,
    "goalsFor": 1,
@@ -2979,7 +2979,7 @@ window.TEAM_DATA = {
    "time": "19:10",
    "home": true,
    "opponent": "LYNX 2 ST-CONSTANT",
-   "opponentId": 185580,
+   "opponentId": 220431,
    "opponentLogo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dace-dfe1-6fac-bc1a-06ba8f7ba4e0/logos/1ebc017d-32e4-65a8-86ff-020ca418dc48.jpg",
    "scheduleId": 195626,
    "scheduleName": "Moins de 13 ans A - Mixte",
@@ -3649,6 +3649,27 @@ window.TEAM_DATA = {
    "rows": [
     {
      "rank": 1,
+     "teamId": 211439,
+     "team": "PRÉDATEURS 3 VALLÉE RICHELIEU",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
+     "gp": 3,
+     "w": 1,
+     "l": 1,
+     "t": 1,
+     "pts": 6,
+     "gf": 7,
+     "ga": 5,
+     "diff": 2,
+     "pim": 10,
+     "ppPct": 0,
+     "pkPct": 80,
+     "ppFraction": "0/4",
+     "pkFraction": "4/5",
+     "sportsmanship": 3,
+     "pointsPct": 0.667
+    },
+    {
+     "rank": 2,
      "teamId": 181304,
      "team": "BLITZ 1 VARENNES",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
@@ -3666,27 +3687,6 @@ window.TEAM_DATA = {
      "ppFraction": "2/8",
      "pkFraction": "7/8",
      "sportsmanship": 3,
-     "pointsPct": 0.667
-    },
-    {
-     "rank": 2,
-     "teamId": 211439,
-     "team": "PRÉDATEURS 3 VALLÉE RICHELIEU",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
-     "gp": 2,
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "pts": 4,
-     "gf": 5,
-     "ga": 3,
-     "diff": 2,
-     "pim": 6,
-     "ppPct": 0,
-     "pkPct": 66.67,
-     "ppFraction": "0/3",
-     "pkFraction": "2/3",
-     "sportsmanship": 2,
      "pointsPct": 0.667
     },
     {
@@ -3796,6 +3796,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 8,
+     "teamId": 181320,
+     "team": "MARINIERS SOREL-TRACY",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
+     "gp": 1,
+     "w": 0,
+     "l": 0,
+     "t": 1,
+     "pts": 2,
+     "gf": 2,
+     "ga": 2,
+     "diff": 0,
+     "pim": 2,
+     "ppPct": 0,
+     "pkPct": 100,
+     "ppFraction": "0/2",
+     "pkFraction": "1/1",
+     "sportsmanship": 1,
+     "pointsPct": 0.667
+    },
+    {
+     "rank": 9,
      "teamId": 181309,
      "team": "AIGLES ST-BRUNO",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0422d2-c3e2-6a1e-9762-06ec3eeea2d1/logos/1f0422d2-c3cc-6d72-9d33-06ec3eeea2d1.png",
@@ -3816,7 +3837,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.333
     },
     {
-     "rank": 9,
+     "rank": 10,
      "teamId": 181313,
      "team": "CENTURIONS  ST-BASILE",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-3454-6e66-bade-06ba8f7ba4e0/logos/1ebcf0a3-945c-6b8a-97f7-06bfa1b8e666.jpg",
@@ -3835,27 +3856,6 @@ window.TEAM_DATA = {
      "pkFraction": "0/0",
      "sportsmanship": 1,
      "pointsPct": 0.333
-    },
-    {
-     "rank": 10,
-     "teamId": 181320,
-     "team": "MARINIERS SOREL-TRACY",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "pim": 0,
-     "ppPct": 0,
-     "pkPct": 0,
-     "ppFraction": "0/0",
-     "pkFraction": "0/0",
-     "sportsmanship": null,
-     "pointsPct": 0
     }
    ]
   }
@@ -3872,7 +3872,7 @@ window.TEAM_DATA = {
   181316,
   181320,
   181325,
-  185580,
-  211439
+  211439,
+  220431
  ]
 };

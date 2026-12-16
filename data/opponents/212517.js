@@ -3,7 +3,7 @@
  "id": 212517,
  "name": "JETS 2 ST-HUBERT",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacc-c6d4-6d4a-8546-06ba8f7ba4e0/logos/1ebc017d-2d02-6f40-be6b-02d407c77c5a.jpg",
- "generatedAt": "2026-12-15T08:12-05:00",
+ "generatedAt": "2026-12-15T23:49-05:00",
  "gp": 15,
  "gf": 45,
  "ga": 22,

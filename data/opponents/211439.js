@@ -3,32 +3,32 @@
  "id": 211439,
  "name": "PRÉDATEURS 3 VALLÉE RICHELIEU",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
- "generatedAt": "2026-12-15T08:12-05:00",
- "gp": 14,
- "gf": 40,
- "ga": 29,
- "pim": 78,
+ "generatedAt": "2026-12-15T23:49-05:00",
+ "gp": 15,
+ "gf": 42,
+ "ga": 31,
+ "pim": 82,
  "ppg": 4,
- "ppo": 34,
+ "ppo": 35,
  "oppPpg": 5,
- "oppPpo": 37,
+ "oppPpo": 39,
  "w": 7,
  "l": 6,
- "t": 1,
+ "t": 2,
  "periods": [
   {
    "period": "1",
    "gf": 8,
-   "ga": 11
-  },
-  {
-   "period": "2",
-   "gf": 19,
    "ga": 12
   },
   {
+   "period": "2",
+   "gf": 20,
+   "ga": 13
+  },
+  {
    "period": "3",
-   "gf": 13,
+   "gf": 14,
    "ga": 6
   }
  ],
@@ -41,7 +41,7 @@
   "firstAgainst": {
    "w": 0,
    "l": 6,
-   "t": 1
+   "t": 2
   },
   "leadAfter2": {
    "w": 7,
@@ -56,18 +56,10 @@
   "trailAfter2": {
    "w": 0,
    "l": 6,
-   "t": 1
+   "t": 2
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-22",
-   "home": true,
-   "opponent": "SEIGNEURS 1 BOUCHERVILLE",
-   "gf": 3,
-   "ga": 0,
-   "result": "V"
-  },
   {
    "date": "2026-11-27",
    "home": true,
@@ -99,6 +91,14 @@
    "gf": 1,
    "ga": 3,
    "result": "D"
+  },
+  {
+   "date": "2026-12-15",
+   "home": true,
+   "opponent": "MARINIERS SOREL-TRACY",
+   "gf": 2,
+   "ga": 2,
+   "result": "N"
   }
  ],
  "infractions": [
@@ -115,11 +115,11 @@
    5
   ],
   [
-   "Accrocher",
-   4
+   "Rudesse",
+   5
   ],
   [
-   "Rudesse",
+   "Accrocher",
    4
   ]
  ],
@@ -127,15 +127,15 @@
   {
    "name": "JUSTIN G.",
    "number": 12,
-   "gp": 14,
+   "gp": 15,
    "g": 5,
-   "a": 8,
-   "pts": 13
+   "a": 9,
+   "pts": 14
   },
   {
    "name": "FRANÇOIS-XAVIER S.",
    "number": 10,
-   "gp": 14,
+   "gp": 15,
    "g": 9,
    "a": 2,
    "pts": 11
@@ -143,33 +143,41 @@
   {
    "name": "LOUIS M.",
    "number": 80,
-   "gp": 14,
-   "g": 6,
+   "gp": 15,
+   "g": 7,
    "a": 2,
-   "pts": 8
+   "pts": 9
   },
   {
    "name": "HUGO J.",
    "number": 98,
-   "gp": 13,
+   "gp": 14,
    "g": 5,
-   "a": 3,
-   "pts": 8
+   "a": 4,
+   "pts": 9
+  },
+  {
+   "name": "SAMUEL F.",
+   "number": 32,
+   "gp": 14,
+   "g": 3,
+   "a": 4,
+   "pts": 7
   },
   {
    "name": "ARNAUD D.",
    "number": 94,
-   "gp": 14,
+   "gp": 15,
    "g": 2,
    "a": 5,
    "pts": 7
   },
   {
-   "name": "SAMUEL F.",
-   "number": 32,
-   "gp": 13,
-   "g": 2,
-   "a": 4,
+   "name": "SIMON L.",
+   "number": 28,
+   "gp": 14,
+   "g": 3,
+   "a": 3,
    "pts": 6
   },
   {
@@ -181,25 +189,17 @@
    "pts": 5
   },
   {
-   "name": "SIMON L.",
-   "number": 28,
-   "gp": 13,
-   "g": 3,
-   "a": 2,
-   "pts": 5
-  },
-  {
    "name": "ANTOINE D.",
    "number": 64,
-   "gp": 13,
+   "gp": 14,
    "g": 1,
-   "a": 2,
-   "pts": 3
+   "a": 3,
+   "pts": 4
   },
   {
    "name": "HENRI S.",
    "number": 68,
-   "gp": 13,
+   "gp": 14,
    "g": 1,
    "a": 2,
    "pts": 3
@@ -209,11 +209,11 @@
   {
    "name": "LOIK A.",
    "number": 30,
-   "gp": 14,
+   "gp": 15,
    "w": 7,
    "l": 6,
-   "t": 1,
-   "ga": 29,
+   "t": 2,
+   "ga": 31,
    "gaa": 2.07
   }
  ]

@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-15T08:11-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-15T23:49-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-15T08:11-05:00",
+ "generatedAt": "2026-12-15T23:49-05:00",
  "source": "https://www.ahmv.net/fr/teams/181419",
  "team": {
   "id": 181419,
@@ -5855,9 +5855,9 @@ window.TEAM_DATA = {
      "ga": 50,
      "diff": 6,
      "pim": 124,
-     "ppPct": 26.09,
+     "ppPct": 25.53,
      "pkPct": 92.86,
-     "ppFraction": "12/46",
+     "ppFraction": "12/47",
      "pkFraction": "39/42",
      "sportsmanship": 16,
      "pointsPct": 0.745
@@ -5938,11 +5938,11 @@ window.TEAM_DATA = {
      "gf": 69,
      "ga": 52,
      "diff": 17,
-     "pim": 142,
+     "pim": 144,
      "ppPct": 8.16,
-     "pkPct": 82.22,
+     "pkPct": 82.61,
      "ppFraction": "4/49",
-     "pkFraction": "37/45",
+     "pkFraction": "38/46",
      "sportsmanship": 14,
      "pointsPct": 0.756
     },
@@ -6001,11 +6001,11 @@ window.TEAM_DATA = {
      "gf": 53,
      "ga": 46,
      "diff": 7,
-     "pim": 132,
+     "pim": 134,
      "ppPct": 17.31,
-     "pkPct": 86.21,
+     "pkPct": 86.44,
      "ppFraction": "9/52",
-     "pkFraction": "50/58",
+     "pkFraction": "51/59",
      "sportsmanship": 14,
      "pointsPct": 0.69
     },
@@ -6065,9 +6065,9 @@ window.TEAM_DATA = {
      "ga": 61,
      "diff": -22,
      "pim": 109,
-     "ppPct": 21.74,
+     "ppPct": 21.28,
      "pkPct": 80,
-     "ppFraction": "10/46",
+     "ppFraction": "10/47",
      "pkFraction": "28/35",
      "sportsmanship": 12,
      "pointsPct": 0.538

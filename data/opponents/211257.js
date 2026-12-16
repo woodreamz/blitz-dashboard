@@ -3,7 +3,7 @@
  "id": 211257,
  "name": "GRIFFON 2 RICHELIEU",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ededd63-b899-6196-835e-06bba40fa00c/logos/1ededd63-b8b6-6728-95ff-06bba40fa00c.jpg",
- "generatedAt": "2026-12-15T08:12-05:00",
+ "generatedAt": "2026-12-15T23:49-05:00",
  "gp": 15,
  "gf": 76,
  "ga": 48,
