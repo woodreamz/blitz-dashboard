@@ -3,7 +3,7 @@
  "id": 182152,
  "name": "PATRIOTES 1",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb793fd-3166-6c9a-8092-06ba8f7ba4e0/logos/1ebc017d-f701-6d28-ab18-0255dd204abc.png",
- "generatedAt": "2026-12-16T14:59-05:00",
+ "generatedAt": "2026-12-17T11:47-05:00",
  "gp": 10,
  "gf": 32,
  "ga": 39,
