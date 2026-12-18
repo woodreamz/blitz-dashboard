@@ -337,15 +337,28 @@ tr.us th { color: var(--accent); }
   vertical-align: middle;
 }
 .pos { color: var(--muted); }
-.team-cell { display: inline-flex; align-items: center; gap: 0.5rem; }
+.team-cell { display: inline-flex; align-items: center; gap: 0.5rem; max-inline-size: 100%; }
+.team-cell .team-name { min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* On narrow tables, cap the frozen team column so the stats stay visible (full name in the tooltip). */
+@container (width < 560px) {
+  .standings .team-cell { max-inline-size: 9rem; }
+}
 .mini-logo { inline-size: 22px; block-size: 22px; border-radius: 50%; object-fit: cover; background: white; border: 1px solid var(--line); }
 
-@container (width < 560px) {
-  #skaters-table thead th:nth-child(n + 8),
-  #skaters-table tbody td:nth-child(n + 8),
-  .standings thead th:nth-child(n + 10),
-  .standings tbody td:nth-child(n + 10) { display: none; }
+/* Wide tables scroll sideways on small screens; the identifying column(s) stay visible.
+   Sticky cells need an opaque background, which repeats the row highlight over the surface. */
+table.data :is(th, td):first-child,
+table.data.freeze-2 :is(th, td):nth-child(2) {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background: var(--sticky-bg, var(--surface));
 }
+table.data.freeze-2 :is(th, td):first-child { inline-size: 3rem; min-inline-size: 3rem; max-inline-size: 3rem; }
+table.data.freeze-2 :is(th, td):nth-child(2) { inset-inline-start: 3rem; border-inline-end: 1px solid var(--line); }
+table.data thead th:is(:first-child, :nth-child(2)) { z-index: 2; }
+table.data tbody tr:hover { --sticky-bg: color-mix(in oklab, var(--accent) 5%, var(--surface)); }
+table.data tr.us { --sticky-bg: color-mix(in oklab, var(--accent) 10%, var(--surface)); }
 
 /* Advanced stats */
 table.stat th:nth-child(2), table.stat td:nth-child(2) { text-align: end; }

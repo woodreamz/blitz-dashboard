@@ -934,9 +934,9 @@
               { scope: "row" },
               h(
                 "span",
-                { class: "team-cell" },
+                { class: "team-cell", title: titleCase(r.team) },
                 r.logo && h("img", { class: "mini-logo", src: r.logo, alt: "", loading: "lazy", referrerpolicy: "no-referrer", width: 22, height: 22 }),
-                titleCase(r.team)
+                h("span", { class: "team-name" }, titleCase(r.team))
               )
             ),
             h("td", {}, r.gp),
