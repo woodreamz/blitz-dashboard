@@ -3,7 +3,7 @@
  "id": 181428,
  "name": "PATRIOTES RICHELIEU",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f15dee9-bab8-6440-82dc-0602a60cf5a7/logos/small/1f15eb14-7b09-636c-b563-06ea9bff85b5.png",
- "generatedAt": "2026-12-17T16:25-05:00",
+ "generatedAt": "2026-12-18T09:03-05:00",
  "gp": 15,
  "gf": 62,
  "ga": 32,

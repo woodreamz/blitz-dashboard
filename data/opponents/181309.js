@@ -3,7 +3,7 @@
  "id": 181309,
  "name": "AIGLES ST-BRUNO",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0422d2-c3e2-6a1e-9762-06ec3eeea2d1/logos/1f0422d2-c3cc-6d72-9d33-06ec3eeea2d1.png",
- "generatedAt": "2026-12-17T16:25-05:00",
+ "generatedAt": "2026-12-18T09:03-05:00",
  "gp": 13,
  "gf": 49,
  "ga": 15,

@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-17T16:25-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-18T09:03-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-17T16:25-05:00",
+ "generatedAt": "2026-12-18T09:03-05:00",
  "source": "https://www.ahmv.net/fr/teams/181419",
  "team": {
   "id": 181419,
@@ -5780,6 +5780,27 @@ window.TEAM_DATA = {
    "rows": [
     {
      "rank": 1,
+     "teamId": 181422,
+     "team": "MOUSQUETAIRES ST-HYACINTHE",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
+     "gp": 17,
+     "w": 13,
+     "l": 4,
+     "t": 0,
+     "pts": 43,
+     "gf": 66,
+     "ga": 28,
+     "diff": 38,
+     "pim": 147,
+     "ppPct": 33.33,
+     "pkPct": 91.38,
+     "ppFraction": "15/45",
+     "pkFraction": "53/58",
+     "sportsmanship": 16,
+     "pointsPct": 0.843
+    },
+    {
+     "rank": 2,
      "teamId": 213358,
      "team": "GRAND DUCS 2 RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ee58899-36e3-6858-8fc4-0294283b7376/logos/1ee58899-36ff-658a-b96e-0294283b7376.jpg",
@@ -5798,27 +5819,6 @@ window.TEAM_DATA = {
      "pkFraction": "35/45",
      "sportsmanship": 15,
      "pointsPct": 0.824
-    },
-    {
-     "rank": 2,
-     "teamId": 181422,
-     "team": "MOUSQUETAIRES ST-HYACINTHE",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
-     "gp": 16,
-     "w": 12,
-     "l": 4,
-     "t": 0,
-     "pts": 40,
-     "gf": 61,
-     "ga": 24,
-     "diff": 37,
-     "pim": 141,
-     "ppPct": 31.82,
-     "pkPct": 91.07,
-     "ppFraction": "14/44",
-     "pkFraction": "51/56",
-     "sportsmanship": 15,
-     "pointsPct": 0.833
     },
     {
      "rank": 3,
@@ -5948,6 +5948,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 9,
+     "teamId": 214225,
+     "team": "MARINIERS SOREL-TRACY",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
+     "gp": 17,
+     "w": 6,
+     "l": 10,
+     "t": 1,
+     "pts": 34,
+     "gf": 59,
+     "ga": 49,
+     "diff": 10,
+     "pim": 146,
+     "ppPct": 9.38,
+     "pkPct": 81.63,
+     "ppFraction": "6/64",
+     "pkFraction": "40/49",
+     "sportsmanship": 16,
+     "pointsPct": 0.667
+    },
+    {
+     "rank": 10,
      "teamId": 211257,
      "team": "GRIFFON 2 RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ededd63-b899-6196-835e-06bba40fa00c/logos/1ededd63-b8b6-6728-95ff-06bba40fa00c.jpg",
@@ -5966,27 +5987,6 @@ window.TEAM_DATA = {
      "pkFraction": "43/51",
      "sportsmanship": 15,
      "pointsPct": 0.733
-    },
-    {
-     "rank": 10,
-     "teamId": 214225,
-     "team": "MARINIERS SOREL-TRACY",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
-     "gp": 16,
-     "w": 6,
-     "l": 9,
-     "t": 1,
-     "pts": 32,
-     "gf": 55,
-     "ga": 44,
-     "diff": 11,
-     "pim": 142,
-     "ppPct": 9.68,
-     "pkPct": 83.33,
-     "ppFraction": "6/62",
-     "pkFraction": "40/48",
-     "sportsmanship": 15,
-     "pointsPct": 0.667
     },
     {
      "rank": 11,

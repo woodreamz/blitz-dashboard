@@ -3,7 +3,7 @@
  "id": 182210,
  "name": "SEIGNEURS 2 BOUCHERVILLE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-8946-6f18-a81f-06ba8f7ba4e0/logos/1ebc017d-45ea-649a-a263-06213da53fb2.png",
- "generatedAt": "2026-12-17T16:25-05:00",
+ "generatedAt": "2026-12-18T09:03-05:00",
  "gp": 13,
  "gf": 28,
  "ga": 31,

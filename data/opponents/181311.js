@@ -3,38 +3,38 @@
  "id": 181311,
  "name": "MOUSQUETAIRES 2 ST-HYACINTHE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
- "generatedAt": "2026-12-17T16:25-05:00",
- "gp": 13,
- "gf": 45,
+ "generatedAt": "2026-12-18T09:03-05:00",
+ "gp": 14,
+ "gf": 50,
  "ga": 13,
- "pim": 68,
+ "pim": 72,
  "ppg": 13,
  "ppo": 27,
  "oppPpg": 3,
  "oppPpo": 23,
- "w": 12,
+ "w": 13,
  "l": 0,
  "t": 1,
  "periods": [
   {
    "period": "1",
-   "gf": 18,
+   "gf": 20,
    "ga": 6
   },
   {
    "period": "2",
-   "gf": 15,
+   "gf": 17,
    "ga": 4
   },
   {
    "period": "3",
-   "gf": 11,
+   "gf": 12,
    "ga": 4
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 11,
+   "w": 12,
    "l": 0,
    "t": 1
   },
@@ -44,7 +44,7 @@
    "t": 0
   },
   "leadAfter2": {
-   "w": 10,
+   "w": 11,
    "l": 0,
    "t": 1
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-15",
-   "home": false,
-   "opponent": "SEIGNEURS 1 BOUCHERVILLE",
-   "gf": 4,
-   "ga": 1,
-   "result": "V"
-  },
   {
    "date": "2026-11-22",
    "home": false,
@@ -99,6 +91,14 @@
    "gf": 5,
    "ga": 1,
    "result": "V"
+  },
+  {
+   "date": "2026-12-17",
+   "home": false,
+   "opponent": "MARINIERS SOREL-TRACY",
+   "gf": 5,
+   "ga": 0,
+   "result": "V"
   }
  ],
  "infractions": [
@@ -108,14 +108,14 @@
   ],
   [
    "Contact avec la tête",
+   6
+  ],
+  [
+   "Mise en échec corporelle",
    5
   ],
   [
    "Accrocher",
-   4
-  ],
-  [
-   "Mise en échec corporelle",
    4
   ],
   [
@@ -127,7 +127,7 @@
   {
    "name": "ELIOTT F.",
    "number": 22,
-   "gp": 13,
+   "gp": 14,
    "g": 12,
    "a": 5,
    "pts": 17
@@ -135,23 +135,39 @@
   {
    "name": "HUGO L.",
    "number": 13,
-   "gp": 13,
-   "g": 4,
-   "a": 7,
-   "pts": 11
+   "gp": 14,
+   "g": 5,
+   "a": 9,
+   "pts": 14
   },
   {
    "name": "LOGAN G.",
    "number": 14,
-   "gp": 11,
-   "g": 4,
+   "gp": 12,
+   "g": 5,
    "a": 5,
-   "pts": 9
+   "pts": 10
+  },
+  {
+   "name": "MAXYM L.",
+   "number": 10,
+   "gp": 14,
+   "g": 4,
+   "a": 6,
+   "pts": 10
+  },
+  {
+   "name": "VIKTOR C.",
+   "number": 17,
+   "gp": 14,
+   "g": 6,
+   "a": 2,
+   "pts": 8
   },
   {
    "name": "ZACK D.",
    "number": 21,
-   "gp": 12,
+   "gp": 13,
    "g": 5,
    "a": 3,
    "pts": 8
@@ -159,15 +175,23 @@
   {
    "name": "ALEXI L.",
    "number": 18,
-   "gp": 13,
+   "gp": 14,
    "g": 3,
    "a": 5,
    "pts": 8
   },
   {
+   "name": "YURI V.",
+   "number": 16,
+   "gp": 14,
+   "g": 1,
+   "a": 7,
+   "pts": 8
+  },
+  {
    "name": "JACOB L.",
    "number": 19,
-   "gp": 13,
+   "gp": 14,
    "g": 4,
    "a": 3,
    "pts": 7
@@ -179,42 +203,18 @@
    "g": 3,
    "a": 4,
    "pts": 7
-  },
-  {
-   "name": "MAXYM L.",
-   "number": 10,
-   "gp": 13,
-   "g": 3,
-   "a": 4,
-   "pts": 7
-  },
-  {
-   "name": "YURI V.",
-   "number": 16,
-   "gp": 13,
-   "g": 1,
-   "a": 6,
-   "pts": 7
-  },
-  {
-   "name": "VIKTOR C.",
-   "number": 17,
-   "gp": 13,
-   "g": 4,
-   "a": 2,
-   "pts": 6
   }
  ],
  "goalies": [
   {
    "name": "LUCAS D.",
    "number": 30,
-   "gp": 7,
-   "w": 6,
+   "gp": 8,
+   "w": 7,
    "l": 0,
    "t": 1,
    "ga": 5,
-   "gaa": 0.71
+   "gaa": 0.62
   },
   {
    "name": "LOGAN L.",

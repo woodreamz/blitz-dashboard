@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-17T16:25-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-18T09:03-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-17T16:25-05:00",
+ "generatedAt": "2026-12-18T09:03-05:00",
  "source": "https://www.ahmv.net/fr/teams/182223",
  "team": {
   "id": 182223,
@@ -2266,7 +2266,7 @@ window.TEAM_DATA = {
    "home": false,
    "opponent": "RAPIDES 1 CHAMBLY",
    "opponentId": 182230,
-   "opponentLogo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
+   "opponentLogo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
    "scheduleId": 194901,
    "scheduleName": "M11 B Saison Vallée Phase 1",
    "scheduleType": "Saison",
@@ -2679,7 +2679,7 @@ window.TEAM_DATA = {
    "home": true,
    "opponent": "RAPIDES 1 CHAMBLY",
    "opponentId": 182230,
-   "opponentLogo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
+   "opponentLogo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
    "scheduleId": 203722,
    "scheduleName": "M11 B Vallée Phase 2 Division 1",
    "scheduleType": "Saison",
@@ -3178,7 +3178,7 @@ window.TEAM_DATA = {
      "rank": 10,
      "teamId": 182230,
      "team": "RAPIDES 1 CHAMBLY",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
+     "logo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
      "gp": 12,
      "w": 6,
      "l": 4,
@@ -3563,7 +3563,7 @@ window.TEAM_DATA = {
      "rank": 5,
      "teamId": 182230,
      "team": "RAPIDES 1 CHAMBLY",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
+     "logo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
      "gp": 1,
      "w": 0,
      "l": 0,
