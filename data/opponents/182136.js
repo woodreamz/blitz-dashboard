@@ -3,7 +3,7 @@
  "id": 182136,
  "name": "MONARQUES",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb7ee68-2cca-6a72-adb9-06ba8f7ba4e0/logos/small/1f1bd332-e7cb-6e94-9a3c-06ffe29c4c37.jpg",
- "generatedAt": "2026-12-18T12:23-05:00",
+ "generatedAt": "2026-12-18T13:29-05:00",
  "gp": 11,
  "gf": 32,
  "ga": 23,
