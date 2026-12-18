@@ -898,14 +898,16 @@
     }
 
     typeFilter.append(...TYPES.map((t) => h("option", { value: t }, t)));
+    // Season games are shown by default; ?type=tous shows all games, ?type=tournoi tournaments only.
+    const DEFAULT_TYPE = TYPES.includes("Saison") ? "Saison" : "";
     const requestedType = new URLSearchParams(location.search).get("type");
-    currentType = TYPES.find((t) => typeSlug(t) === requestedType) ?? "";
+    currentType = requestedType === "tous" ? "" : TYPES.find((t) => typeSlug(t) === requestedType) ?? DEFAULT_TYPE;
     typeFilter.value = currentType;
     typeFilter.addEventListener("change", () => {
       currentType = typeFilter.value;
       const url = new URL(location.href);
-      if (currentType) url.searchParams.set("type", typeSlug(currentType));
-      else url.searchParams.delete("type");
+      if (currentType === DEFAULT_TYPE) url.searchParams.delete("type");
+      else url.searchParams.set("type", currentType ? typeSlug(currentType) : "tous");
       history.replaceState(null, "", url);
       renderFiltered();
     });

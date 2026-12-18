@@ -3,7 +3,7 @@
 Tableau de bord statique des statistiques d'équipes de hockey mineur suivies sur le site de l'AHM Varennes (saison 2026-27).
 L'équipe affichée par défaut est M13 A – Blitz 2 ; le titre de la page est une liste déroulante
 pour changer d'équipe, et `?equipe=<slug>` dans l'adresse présélectionne une équipe
-(ex. `?equipe=m11-b-blitz-1`). `?type=saison` ou `?type=tournoi` présélectionne le filtre Type.
+(ex. `?equipe=m11-b-blitz-1`). Le filtre Type affiche les matchs de saison par défaut ; `?type=tous` ou `?type=tournoi` présélectionne un autre choix.
 
 ## Utilisation
 
