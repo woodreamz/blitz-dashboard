@@ -3,7 +3,7 @@
  "id": 181427,
  "name": "GRIFFON 1 RICHELIEU",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1ed22d0b-7e9e-63de-ae9e-0203e3f8a0f8/logos/1ed22d0b-7ecc-6b8a-bc7d-0203e3f8a0f8.png",
- "generatedAt": "2026-12-18T11:26-05:00",
+ "generatedAt": "2026-12-18T12:22-05:00",
  "gp": 14,
  "gf": 76,
  "ga": 44,
