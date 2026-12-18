@@ -301,7 +301,10 @@ table.data th:nth-child(2), table.data td:nth-child(2), table.data th[scope="row
 table.data thead th { font-size: 0.8rem; color: var(--muted); font-weight: 600; background: var(--surface); position: sticky; inset-block-start: 0; z-index: 1; }
 table.data tbody tr:hover { background: color-mix(in oklab, var(--accent) 5%, transparent); }
 table.data tbody th { font-weight: 600; }
-th:has(> button) { padding: 0; }
+/* The sort button carries the padding; needs table.data to beat the generic cell padding rule. */
+table.data th:has(> button) { padding: 0; }
+/* In right-aligned number columns, show the sort arrow before the label so labels line up with the numbers. */
+table.data th[data-type="number"] > button { flex-direction: row-reverse; }
 th > button {
   font: inherit;
   color: inherit;
