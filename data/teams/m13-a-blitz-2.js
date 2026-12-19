@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-18T16:16-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-18T20:34-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-18T16:16-05:00",
+ "generatedAt": "2026-12-18T20:34-05:00",
  "source": "https://www.ahmv.net/fr/teams/212042",
  "team": {
   "id": 212042,
@@ -2826,7 +2826,172 @@ window.TEAM_DATA = {
    "scheduleType": "Saison",
    "venue": "Sportplex de l'Énergie (Glace 1) – Varennes",
    "status": "Active",
-   "played": false
+   "played": true,
+   "goalsFor": 3,
+   "goalsAgainst": 3,
+   "result": "N",
+   "winLossType": "regulation",
+   "pim": 4,
+   "ppg": 1,
+   "ppo": 2,
+   "oppPpg": 0,
+   "oppPpo": 2,
+   "goals": [
+    {
+     "period": "1",
+     "time": "06:04",
+     "ours": false,
+     "scorer": "MAVRIK R.",
+     "scorerId": 79,
+     "number": 65,
+     "assists": [
+      {
+       "name": "JACOB L.",
+       "id": 80,
+       "number": 49
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "1",
+     "time": "04:31",
+     "ours": false,
+     "scorer": "LIAM R.",
+     "scorerId": 19,
+     "number": 64,
+     "assists": [
+      {
+       "name": "JACOB L.",
+       "id": 80,
+       "number": 49
+      },
+      {
+       "name": "MAVRIK R.",
+       "id": 79,
+       "number": 65
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "1",
+     "time": "04:02",
+     "ours": false,
+     "scorer": "WILLIAM D.",
+     "scorerId": 81,
+     "number": 46,
+     "assists": [
+      {
+       "name": "FELIX J.",
+       "id": 82,
+       "number": 50
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "05:57",
+     "ours": true,
+     "scorer": "MATHEO N.",
+     "scorerId": 7,
+     "number": 7,
+     "assists": [],
+     "pp": true,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "00:15",
+     "ours": true,
+     "scorer": "CHARLES H.",
+     "scorerId": 6,
+     "number": 4,
+     "assists": [
+      {
+       "name": "ALEX L.",
+       "id": 8,
+       "number": 9
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "3",
+     "time": "08:03",
+     "ours": true,
+     "scorer": "ALEC L.",
+     "scorerId": 16,
+     "number": 58,
+     "assists": [],
+     "pp": false,
+     "sh": false,
+     "en": false
+    }
+   ],
+   "penalties": [
+    {
+     "period": "2",
+     "time": "06:55",
+     "ours": false,
+     "player": "SIMON B.",
+     "playerId": 83,
+     "infraction": "Accrocher",
+     "duration": "Mineure"
+    },
+    {
+     "period": "2",
+     "time": "03:06",
+     "ours": true,
+     "player": "ALEX L.",
+     "playerId": 8,
+     "infraction": "Accrocher",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "05:43",
+     "ours": false,
+     "player": "LEO G.",
+     "playerId": 84,
+     "infraction": "Donner un double échec",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "01:14",
+     "ours": true,
+     "player": "MATHEO N.",
+     "playerId": 7,
+     "infraction": "Mise en échec corporelle",
+     "duration": "Mineure"
+    }
+   ],
+   "lineup": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    14,
+    15,
+    16,
+    18,
+    13,
+    17
+   ],
+   "goalieId": 13
   },
   {
    "id": 942071,
@@ -3393,21 +3558,21 @@ window.TEAM_DATA = {
      "teamId": 212042,
      "team": "BLITZ 2 VARENNES",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
-     "gp": 10,
+     "gp": 11,
      "w": 8,
      "l": 2,
-     "t": 0,
-     "pts": 25,
-     "gf": 41,
-     "ga": 23,
+     "t": 1,
+     "pts": 27,
+     "gf": 44,
+     "ga": 26,
      "diff": 18,
-     "pim": 68,
-     "ppPct": 18.75,
-     "pkPct": 95.83,
-     "ppFraction": "3/16",
-     "pkFraction": "23/24",
-     "sportsmanship": 9,
-     "pointsPct": 0.833
+     "pim": 72,
+     "ppPct": 22.22,
+     "pkPct": 96.15,
+     "ppFraction": "4/18",
+     "pkFraction": "25/26",
+     "sportsmanship": 10,
+     "pointsPct": 0.818
     },
     {
      "rank": 6,
@@ -3432,6 +3597,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 7,
+     "teamId": 181304,
+     "team": "BLITZ 1 VARENNES",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
+     "gp": 12,
+     "w": 5,
+     "l": 4,
+     "t": 3,
+     "pts": 25,
+     "gf": 38,
+     "ga": 31,
+     "diff": 7,
+     "pim": 36,
+     "ppPct": 13.64,
+     "pkPct": 82.35,
+     "ppFraction": "3/22",
+     "pkFraction": "14/17",
+     "sportsmanship": 12,
+     "pointsPct": 0.694
+    },
+    {
+     "rank": 8,
      "teamId": 181303,
      "team": "GRIZZLY 1 STE-JULIE",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-fc58-6d0e-9936-06ba8f7ba4e0/logos/1ebc017d-4486-6c84-a0a6-020ca418dc48.png",
@@ -3452,7 +3638,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.667
     },
     {
-     "rank": 8,
+     "rank": 9,
      "teamId": 181313,
      "team": "CENTURIONS  ST-BASILE",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-3454-6e66-bade-06ba8f7ba4e0/logos/1ebcf0a3-945c-6b8a-97f7-06bfa1b8e666.jpg",
@@ -3473,7 +3659,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.697
     },
     {
-     "rank": 9,
+     "rank": 10,
      "teamId": 181316,
      "team": "REMPARTS CHAMBLY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
@@ -3492,27 +3678,6 @@ window.TEAM_DATA = {
      "pkFraction": "23/29",
      "sportsmanship": 11,
      "pointsPct": 0.639
-    },
-    {
-     "rank": 10,
-     "teamId": 181304,
-     "team": "BLITZ 1 VARENNES",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
-     "gp": 11,
-     "w": 5,
-     "l": 4,
-     "t": 2,
-     "pts": 23,
-     "gf": 35,
-     "ga": 28,
-     "diff": 7,
-     "pim": 32,
-     "ppPct": 15,
-     "pkPct": 86.67,
-     "ppFraction": "3/20",
-     "pkFraction": "13/15",
-     "sportsmanship": 11,
-     "pointsPct": 0.697
     },
     {
      "rank": 11,

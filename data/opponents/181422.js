@@ -3,7 +3,7 @@
  "id": 181422,
  "name": "MOUSQUETAIRES ST-HYACINTHE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
- "generatedAt": "2026-12-18T16:16-05:00",
+ "generatedAt": "2026-12-18T20:34-05:00",
  "gp": 17,
  "gf": 66,
  "ga": 28,

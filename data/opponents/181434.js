@@ -3,39 +3,39 @@
  "id": 181434,
  "name": "GLADIATEURS ROUSSILLON",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f15dee9-baa5-6f2a-90c8-0602a60cf5a7/logos/small/1f19641d-933a-6014-8979-0208ea6a2381.png",
- "generatedAt": "2026-12-18T16:16-05:00",
- "gp": 14,
- "gf": 19,
- "ga": 67,
- "pim": 132,
+ "generatedAt": "2026-12-18T20:34-05:00",
+ "gp": 15,
+ "gf": 20,
+ "ga": 71,
+ "pim": 148,
  "ppg": 7,
- "ppo": 48,
- "oppPpg": 13,
- "oppPpo": 46,
+ "ppo": 50,
+ "oppPpg": 15,
+ "oppPpo": 49,
  "w": 2,
- "l": 12,
+ "l": 13,
  "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 5,
-   "ga": 21
+   "gf": 6,
+   "ga": 23
   },
   {
    "period": "2",
    "gf": 4,
-   "ga": 23
+   "ga": 24
   },
   {
    "period": "3",
    "gf": 10,
-   "ga": 23
+   "ga": 24
   }
  ],
  "splits": {
   "firstFor": {
    "w": 1,
-   "l": 2,
+   "l": 3,
    "t": 0
   },
   "firstAgainst": {
@@ -55,19 +55,11 @@
   },
   "trailAfter2": {
    "w": 0,
-   "l": 11,
+   "l": 12,
    "t": 0
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-14",
-   "home": false,
-   "opponent": "GRIFFON 3 RICHELIEU",
-   "gf": 2,
-   "ga": 7,
-   "result": "D"
-  },
   {
    "date": "2026-11-28",
    "home": true,
@@ -99,12 +91,20 @@
    "gf": 4,
    "ga": 1,
    "result": "V"
+  },
+  {
+   "date": "2026-12-18",
+   "home": false,
+   "opponent": "GRIFFON 2 RICHELIEU",
+   "gf": 1,
+   "ga": 4,
+   "result": "D"
   }
  ],
  "infractions": [
   [
    "Rudesse",
-   15
+   16
   ],
   [
    "Faire trébucher",
@@ -127,23 +127,23 @@
   {
    "name": "EVAN G.",
    "number": 97,
-   "gp": 14,
+   "gp": 15,
    "g": 4,
    "a": 2,
    "pts": 6
   },
   {
-   "name": "ALEXIS G.",
-   "number": 53,
-   "gp": 14,
-   "g": 2,
-   "a": 2,
-   "pts": 4
-  },
-  {
    "name": "DAVID C.",
    "number": 71,
-   "gp": 14,
+   "gp": 15,
+   "g": 2,
+   "a": 3,
+   "pts": 5
+  },
+  {
+   "name": "ALEXIS G.",
+   "number": 53,
+   "gp": 15,
    "g": 2,
    "a": 2,
    "pts": 4
@@ -151,7 +151,7 @@
   {
    "name": "DYLAN N.",
    "number": 13,
-   "gp": 13,
+   "gp": 14,
    "g": 1,
    "a": 3,
    "pts": 4
@@ -159,7 +159,7 @@
   {
    "name": "EVAN D.",
    "number": 7,
-   "gp": 14,
+   "gp": 15,
    "g": 3,
    "a": 0,
    "pts": 3
@@ -167,15 +167,23 @@
   {
    "name": "LUDOVIC C.",
    "number": 24,
-   "gp": 14,
+   "gp": 15,
    "g": 3,
    "a": 0,
    "pts": 3
   },
   {
+   "name": "LOUIS B.",
+   "number": 49,
+   "gp": 14,
+   "g": 2,
+   "a": 1,
+   "pts": 3
+  },
+  {
    "name": "MARVYN-JORDAN M.",
    "number": 76,
-   "gp": 13,
+   "gp": 14,
    "g": 2,
    "a": 1,
    "pts": 3
@@ -183,7 +191,7 @@
   {
    "name": "NOAH B.",
    "number": 19,
-   "gp": 14,
+   "gp": 15,
    "g": 0,
    "a": 3,
    "pts": 3
@@ -191,15 +199,7 @@
   {
    "name": "JUSTIN B.",
    "number": 95,
-   "gp": 14,
-   "g": 1,
-   "a": 1,
-   "pts": 2
-  },
-  {
-   "name": "LOUIS B.",
-   "number": 49,
-   "gp": 13,
+   "gp": 15,
    "g": 1,
    "a": 1,
    "pts": 2
@@ -209,12 +209,12 @@
   {
    "name": "DANIEL C.",
    "number": 1,
-   "gp": 13,
+   "gp": 14,
    "w": 2,
-   "l": 11,
+   "l": 12,
    "t": 0,
-   "ga": 61,
-   "gaa": 4.69
+   "ga": 65,
+   "gaa": 4.64
   },
   {
    "name": "NATHAN B.",

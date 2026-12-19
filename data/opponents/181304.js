@@ -3,40 +3,40 @@
  "id": 181304,
  "name": "BLITZ 1 VARENNES",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
- "generatedAt": "2026-12-18T16:16-05:00",
- "gp": 14,
- "gf": 41,
- "ga": 35,
- "pim": 50,
+ "generatedAt": "2026-12-18T20:34-05:00",
+ "gp": 15,
+ "gf": 44,
+ "ga": 38,
+ "pim": 54,
  "ppg": 5,
- "ppo": 28,
- "oppPpg": 3,
- "oppPpo": 23,
+ "ppo": 30,
+ "oppPpg": 4,
+ "oppPpo": 25,
  "w": 6,
  "l": 5,
- "t": 3,
+ "t": 4,
  "periods": [
   {
    "period": "1",
-   "gf": 12,
+   "gf": 15,
    "ga": 6
   },
   {
    "period": "2",
    "gf": 16,
-   "ga": 10
+   "ga": 12
   },
   {
    "period": "3",
    "gf": 13,
-   "ga": 19
+   "ga": 20
   }
  ],
  "splits": {
   "firstFor": {
    "w": 6,
    "l": 0,
-   "t": 2
+   "t": 3
   },
   "firstAgainst": {
    "w": 0,
@@ -46,7 +46,7 @@
   "leadAfter2": {
    "w": 6,
    "l": 0,
-   "t": 2
+   "t": 3
   },
   "tiedAfter2": {
    "w": 0,
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-21",
-   "home": true,
-   "opponent": "GRIZZLY 2 STE-JULIE",
-   "gf": 4,
-   "ga": 1,
-   "result": "V"
-  },
   {
    "date": "2026-12-05",
    "home": true,
@@ -99,16 +91,24 @@
    "gf": 1,
    "ga": 1,
    "result": "N"
+  },
+  {
+   "date": "2026-12-18",
+   "home": true,
+   "opponent": "BLITZ 2 VARENNES",
+   "gf": 3,
+   "ga": 3,
+   "result": "N"
   }
  ],
  "infractions": [
   [
-   "Faire trébucher",
+   "Accrocher",
    6
   ],
   [
-   "Accrocher",
-   5
+   "Faire trébucher",
+   6
   ],
   [
    "Obstruction",
@@ -127,15 +127,15 @@
   {
    "name": "WILLIAM D.",
    "number": 46,
-   "gp": 13,
-   "g": 8,
+   "gp": 14,
+   "g": 9,
    "a": 5,
-   "pts": 13
+   "pts": 14
   },
   {
    "name": "MATHIS M.",
    "number": 73,
-   "gp": 14,
+   "gp": 15,
    "g": 5,
    "a": 7,
    "pts": 12
@@ -149,44 +149,44 @@
    "pts": 11
   },
   {
-   "name": "LIAM R.",
-   "number": 64,
-   "gp": 6,
-   "g": 4,
-   "a": 4,
-   "pts": 8
-  },
-  {
    "name": "MAVRIK R.",
    "number": 65,
-   "gp": 14,
+   "gp": 15,
+   "g": 4,
+   "a": 6,
+   "pts": 10
+  },
+  {
+   "name": "LIAM R.",
+   "number": 64,
+   "gp": 7,
+   "g": 5,
+   "a": 4,
+   "pts": 9
+  },
+  {
+   "name": "JACOB L.",
+   "number": 49,
+   "gp": 15,
    "g": 3,
    "a": 5,
    "pts": 8
   },
   {
-   "name": "JÉRÉMIE L.",
-   "number": 62,
+   "name": "FELIX J.",
+   "number": 50,
    "gp": 14,
    "g": 3,
    "a": 4,
    "pts": 7
   },
   {
-   "name": "FELIX J.",
-   "number": 50,
-   "gp": 13,
+   "name": "JÉRÉMIE L.",
+   "number": 62,
+   "gp": 15,
    "g": 3,
-   "a": 3,
-   "pts": 6
-  },
-  {
-   "name": "JACOB L.",
-   "number": 49,
-   "gp": 14,
-   "g": 3,
-   "a": 3,
-   "pts": 6
+   "a": 4,
+   "pts": 7
   },
   {
    "name": "DYLAN T.",
@@ -199,7 +199,7 @@
   {
    "name": "LEO G.",
    "number": 2,
-   "gp": 14,
+   "gp": 15,
    "g": 1,
    "a": 3,
    "pts": 4
@@ -209,12 +209,12 @@
   {
    "name": "MATHIAS L.",
    "number": 31,
-   "gp": 14,
+   "gp": 15,
    "w": 6,
    "l": 5,
-   "t": 3,
-   "ga": 35,
-   "gaa": 2.5
+   "t": 4,
+   "ga": 38,
+   "gaa": 2.53
   }
  ]
 };

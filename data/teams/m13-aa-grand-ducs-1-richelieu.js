@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-18T16:16-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-18T20:34-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-18T16:16-05:00",
+ "generatedAt": "2026-12-18T20:34-05:00",
  "source": "https://www.ahmv.net/fr/teams/181419",
  "team": {
   "id": 181419,
@@ -5822,6 +5822,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 3,
+     "teamId": 181392,
+     "team": "BULLDOGS BROSSARD/LA PRAIRIE",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1f076c6e-1e98-6e44-b16b-02338d534395/logos/small/1f077bdd-2a4f-66ba-a7a0-068b95867d1f.jpg",
+     "gp": 18,
+     "w": 11,
+     "l": 6,
+     "t": 1,
+     "pts": 41,
+     "gf": 60,
+     "ga": 51,
+     "diff": 9,
+     "pim": 134,
+     "ppPct": 27.45,
+     "pkPct": 93.62,
+     "ppFraction": "14/51",
+     "pkFraction": "44/47",
+     "sportsmanship": 17,
+     "pointsPct": 0.759
+    },
+    {
+     "rank": 4,
      "teamId": 181428,
      "team": "PATRIOTES RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f15dee9-bab8-6440-82dc-0602a60cf5a7/logos/small/1f15eb14-7b09-636c-b563-06ea9bff85b5.png",
@@ -5840,27 +5861,6 @@ window.TEAM_DATA = {
      "pkFraction": "39/45",
      "sportsmanship": 15,
      "pointsPct": 0.867
-    },
-    {
-     "rank": 4,
-     "teamId": 181392,
-     "team": "BULLDOGS BROSSARD/LA PRAIRIE",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1f076c6e-1e98-6e44-b16b-02338d534395/logos/small/1f077bdd-2a4f-66ba-a7a0-068b95867d1f.jpg",
-     "gp": 17,
-     "w": 10,
-     "l": 6,
-     "t": 1,
-     "pts": 38,
-     "gf": 56,
-     "ga": 50,
-     "diff": 6,
-     "pim": 124,
-     "ppPct": 25.53,
-     "pkPct": 92.86,
-     "ppFraction": "12/47",
-     "pkFraction": "39/42",
-     "sportsmanship": 16,
-     "pointsPct": 0.745
     },
     {
      "rank": 5,
@@ -5885,6 +5885,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 6,
+     "teamId": 211257,
+     "team": "GRIFFON 2 RICHELIEU",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ededd63-b899-6196-835e-06bba40fa00c/logos/1ededd63-b8b6-6728-95ff-06bba40fa00c.jpg",
+     "gp": 16,
+     "w": 9,
+     "l": 6,
+     "t": 1,
+     "pts": 36,
+     "gf": 80,
+     "ga": 49,
+     "diff": 31,
+     "pim": 134,
+     "ppPct": 19.64,
+     "pkPct": 84.91,
+     "ppFraction": "11/56",
+     "pkFraction": "45/53",
+     "sportsmanship": 16,
+     "pointsPct": 0.75
+    },
+    {
+     "rank": 7,
      "teamId": 211258,
      "team": "GRIFFON 3 RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ededd63-b899-6196-835e-06bba40fa00c/logos/1ededd63-b8b6-6728-95ff-06bba40fa00c.jpg",
@@ -5905,7 +5926,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.81
     },
     {
-     "rank": 7,
+     "rank": 8,
      "teamId": 181427,
      "team": "GRIFFON 1 RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1ed22d0b-7e9e-63de-ae9e-0203e3f8a0f8/logos/1ed22d0b-7ecc-6b8a-bc7d-0203e3f8a0f8.png",
@@ -5926,7 +5947,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.81
     },
     {
-     "rank": 8,
+     "rank": 9,
      "teamId": 181437,
      "team": "SELECTS 1 COLLEGE FRANCAIS",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0422d4-6170-6c44-bbe5-0627b38ad1df/logos/1f0422d4-615a-61d8-a405-0627b38ad1df.jpg",
@@ -5947,7 +5968,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.756
     },
     {
-     "rank": 9,
+     "rank": 10,
      "teamId": 214225,
      "team": "MARINIERS SOREL-TRACY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
@@ -5966,27 +5987,6 @@ window.TEAM_DATA = {
      "pkFraction": "40/49",
      "sportsmanship": 16,
      "pointsPct": 0.667
-    },
-    {
-     "rank": 10,
-     "teamId": 211257,
-     "team": "GRIFFON 2 RICHELIEU",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ededd63-b899-6196-835e-06bba40fa00c/logos/1ededd63-b8b6-6728-95ff-06bba40fa00c.jpg",
-     "gp": 15,
-     "w": 8,
-     "l": 6,
-     "t": 1,
-     "pts": 33,
-     "gf": 76,
-     "ga": 48,
-     "diff": 28,
-     "pim": 128,
-     "ppPct": 16.98,
-     "pkPct": 84.31,
-     "ppFraction": "9/53",
-     "pkFraction": "43/51",
-     "sportsmanship": 15,
-     "pointsPct": 0.733
     },
     {
      "rank": 11,
@@ -6011,6 +6011,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 12,
+     "teamId": 212801,
+     "team": "ÉLITES ST-LAURENT",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f194cf9-9e79-6cee-8116-06749dcb47fd/logos/small/1f194d18-3f35-634a-ad5d-0208ea6a2381.png",
+     "gp": 15,
+     "w": 5,
+     "l": 10,
+     "t": 0,
+     "pts": 24,
+     "gf": 47,
+     "ga": 67,
+     "diff": -20,
+     "pim": 126,
+     "ppPct": 12.5,
+     "pkPct": 76.47,
+     "ppFraction": "7/56",
+     "pkFraction": "39/51",
+     "sportsmanship": 14,
+     "pointsPct": 0.533
+    },
+    {
+     "rank": 13,
      "teamId": 181425,
      "team": "ÉTOILES ST-LAURENT",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ed3f61a-8396-607e-a3d4-023f0ebd5734/logos/1ed3f61a-83ba-61fe-83b2-023f0ebd5734.png",
@@ -6029,27 +6050,6 @@ window.TEAM_DATA = {
      "pkFraction": "54/65",
      "sportsmanship": 13,
      "pointsPct": 0.511
-    },
-    {
-     "rank": 13,
-     "teamId": 212801,
-     "team": "ÉLITES ST-LAURENT",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f194cf9-9e79-6cee-8116-06749dcb47fd/logos/small/1f194d18-3f35-634a-ad5d-0208ea6a2381.png",
-     "gp": 14,
-     "w": 5,
-     "l": 9,
-     "t": 0,
-     "pts": 23,
-     "gf": 46,
-     "ga": 63,
-     "diff": -17,
-     "pim": 118,
-     "ppPct": 13.73,
-     "pkPct": 78.72,
-     "ppFraction": "7/51",
-     "pkFraction": "37/47",
-     "sportsmanship": 13,
-     "pointsPct": 0.548
     },
     {
      "rank": 14,
@@ -6119,21 +6119,21 @@ window.TEAM_DATA = {
      "teamId": 181434,
      "team": "GLADIATEURS ROUSSILLON",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f15dee9-baa5-6f2a-90c8-0602a60cf5a7/logos/small/1f19641d-933a-6014-8979-0208ea6a2381.png",
-     "gp": 14,
+     "gp": 15,
      "w": 2,
-     "l": 12,
+     "l": 13,
      "t": 0,
-     "pts": 15,
-     "gf": 19,
-     "ga": 67,
-     "diff": -48,
-     "pim": 132,
-     "ppPct": 14.58,
-     "pkPct": 73.91,
-     "ppFraction": "7/48",
-     "pkFraction": "34/46",
-     "sportsmanship": 11,
-     "pointsPct": 0.357
+     "pts": 16,
+     "gf": 20,
+     "ga": 71,
+     "diff": -51,
+     "pim": 148,
+     "ppPct": 14,
+     "pkPct": 71.43,
+     "ppFraction": "7/50",
+     "pkFraction": "35/49",
+     "sportsmanship": 12,
+     "pointsPct": 0.356
     }
    ]
   }

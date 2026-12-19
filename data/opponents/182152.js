@@ -3,39 +3,39 @@
  "id": 182152,
  "name": "PATRIOTES 1",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb793fd-3166-6c9a-8092-06ba8f7ba4e0/logos/1ebc017d-f701-6d28-ab18-0255dd204abc.png",
- "generatedAt": "2026-12-18T16:16-05:00",
- "gp": 10,
- "gf": 32,
- "ga": 39,
- "pim": 28,
+ "generatedAt": "2026-12-18T20:34-05:00",
+ "gp": 11,
+ "gf": 34,
+ "ga": 43,
+ "pim": 30,
  "ppg": 6,
- "ppo": 12,
+ "ppo": 13,
  "oppPpg": 4,
- "oppPpo": 13,
+ "oppPpo": 14,
  "w": 4,
- "l": 5,
+ "l": 6,
  "t": 1,
  "periods": [
   {
    "period": "1",
-   "gf": 7,
-   "ga": 7
+   "gf": 8,
+   "ga": 8
   },
   {
    "period": "2",
-   "gf": 11,
-   "ga": 15
+   "gf": 12,
+   "ga": 16
   },
   {
    "period": "3",
    "gf": 14,
-   "ga": 17
+   "ga": 19
   }
  ],
  "splits": {
   "firstFor": {
    "w": 2,
-   "l": 1,
+   "l": 2,
    "t": 0
   },
   "firstAgainst": {
@@ -50,7 +50,7 @@
   },
   "tiedAfter2": {
    "w": 2,
-   "l": 1,
+   "l": 2,
    "t": 0
   },
   "trailAfter2": {
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-15",
-   "home": true,
-   "opponent": "MONTAGNARDS 1",
-   "gf": 4,
-   "ga": 8,
-   "result": "D"
-  },
   {
    "date": "2026-11-21",
    "home": false,
@@ -99,6 +91,14 @@
    "gf": 2,
    "ga": 1,
    "result": "V"
+  },
+  {
+   "date": "2026-12-18",
+   "home": true,
+   "opponent": "CAVALIERS BLANC LAVAL-OUEST",
+   "gf": 2,
+   "ga": 4,
+   "result": "D"
   }
  ],
  "infractions": [
@@ -108,7 +108,7 @@
   ],
   [
    "Coup de bâton",
-   2
+   3
   ],
   [
    "Mise en échec corporelle",
@@ -127,15 +127,15 @@
   {
    "name": "NOAH L.",
    "number": 63,
-   "gp": 10,
-   "g": 10,
+   "gp": 11,
+   "g": 11,
    "a": 3,
-   "pts": 13
+   "pts": 14
   },
   {
    "name": "BRANDON M.",
    "number": 60,
-   "gp": 10,
+   "gp": 11,
    "g": 6,
    "a": 3,
    "pts": 9
@@ -143,7 +143,7 @@
   {
    "name": "ISAAC S.",
    "number": 74,
-   "gp": 10,
+   "gp": 11,
    "g": 7,
    "a": 1,
    "pts": 8
@@ -151,15 +151,23 @@
   {
    "name": "JULIEN B.",
    "number": 10,
-   "gp": 10,
+   "gp": 11,
    "g": 4,
-   "a": 3,
-   "pts": 7
+   "a": 4,
+   "pts": 8
+  },
+  {
+   "name": "MAYSON M.",
+   "number": 96,
+   "gp": 11,
+   "g": 3,
+   "a": 2,
+   "pts": 5
   },
   {
    "name": "ARNAUD C.",
    "number": 12,
-   "gp": 10,
+   "gp": 11,
    "g": 2,
    "a": 3,
    "pts": 5
@@ -167,34 +175,26 @@
   {
    "name": "NOAM B.",
    "number": 80,
-   "gp": 9,
+   "gp": 10,
    "g": 1,
    "a": 4,
    "pts": 5
   },
   {
-   "name": "MAYSON M.",
-   "number": 96,
-   "gp": 10,
-   "g": 2,
-   "a": 2,
-   "pts": 4
-  },
-  {
-   "name": "TRYSTAN A.",
-   "number": 77,
-   "gp": 8,
+   "name": "CHARLIE A.",
+   "number": 24,
+   "gp": 11,
    "g": 0,
    "a": 3,
    "pts": 3
   },
   {
-   "name": "CHARLIE A.",
-   "number": 24,
-   "gp": 10,
+   "name": "TRYSTAN A.",
+   "number": 77,
+   "gp": 9,
    "g": 0,
-   "a": 2,
-   "pts": 2
+   "a": 3,
+   "pts": 3
   }
  ],
  "goalies": [
@@ -217,6 +217,16 @@
    "t": 0,
    "ga": 10,
    "gaa": 3.33
+  },
+  {
+   "name": "JACKSON G.",
+   "number": 29,
+   "gp": 1,
+   "w": 0,
+   "l": 1,
+   "t": 0,
+   "ga": 4,
+   "gaa": 4.0
   }
  ]
 };

@@ -3,32 +3,32 @@
  "id": 211257,
  "name": "GRIFFON 2 RICHELIEU",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ededd63-b899-6196-835e-06bba40fa00c/logos/1ededd63-b8b6-6728-95ff-06bba40fa00c.jpg",
- "generatedAt": "2026-12-18T16:16-05:00",
- "gp": 15,
- "gf": 76,
- "ga": 48,
- "pim": 128,
- "ppg": 9,
- "ppo": 53,
+ "generatedAt": "2026-12-18T20:34-05:00",
+ "gp": 16,
+ "gf": 80,
+ "ga": 49,
+ "pim": 134,
+ "ppg": 11,
+ "ppo": 56,
  "oppPpg": 9,
- "oppPpo": 51,
- "w": 8,
+ "oppPpo": 53,
+ "w": 9,
  "l": 6,
  "t": 1,
  "periods": [
   {
    "period": "1",
-   "gf": 19,
-   "ga": 19
+   "gf": 21,
+   "ga": 20
   },
   {
    "period": "2",
-   "gf": 26,
+   "gf": 27,
    "ga": 10
   },
   {
    "period": "3",
-   "gf": 30,
+   "gf": 31,
    "ga": 18
   }
  ],
@@ -39,12 +39,12 @@
    "t": 1
   },
   "firstAgainst": {
-   "w": 1,
+   "w": 2,
    "l": 4,
    "t": 0
   },
   "leadAfter2": {
-   "w": 8,
+   "w": 9,
    "l": 1,
    "t": 1
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-14",
-   "home": false,
-   "opponent": "GRAND DUCS 1 RICHELIEU",
-   "gf": 6,
-   "ga": 7,
-   "result": "D"
-  },
   {
    "date": "2026-11-15",
    "home": true,
@@ -99,12 +91,20 @@
    "gf": 4,
    "ga": 7,
    "result": "D"
+  },
+  {
+   "date": "2026-12-18",
+   "home": true,
+   "opponent": "GLADIATEURS ROUSSILLON",
+   "gf": 4,
+   "ga": 1,
+   "result": "V"
   }
  ],
  "infractions": [
   [
    "Faire trébucher",
-   19
+   21
   ],
   [
    "Mise en échec corporelle",
@@ -112,7 +112,7 @@
   ],
   [
    "Rudesse",
-   7
+   8
   ],
   [
    "Coup de bâton",
@@ -133,33 +133,33 @@
    "pts": 26
   },
   {
+   "name": "JOSEPH R.",
+   "number": 77,
+   "gp": 16,
+   "g": 7,
+   "a": 10,
+   "pts": 17
+  },
+  {
    "name": "OLIVIER H.",
    "number": 91,
-   "gp": 15,
+   "gp": 16,
    "g": 6,
    "a": 11,
    "pts": 17
   },
   {
-   "name": "JOSEPH R.",
-   "number": 77,
-   "gp": 15,
-   "g": 6,
-   "a": 10,
-   "pts": 16
-  },
-  {
    "name": "BENJAMIN G.",
    "number": 71,
-   "gp": 14,
-   "g": 9,
+   "gp": 15,
+   "g": 10,
    "a": 5,
-   "pts": 14
+   "pts": 15
   },
   {
    "name": "ELOI F.",
    "number": 81,
-   "gp": 15,
+   "gp": 16,
    "g": 8,
    "a": 4,
    "pts": 12
@@ -167,7 +167,15 @@
   {
    "name": "EDOUARD D.",
    "number": 45,
-   "gp": 14,
+   "gp": 15,
+   "g": 6,
+   "a": 4,
+   "pts": 10
+  },
+  {
+   "name": "ARNAUD B.",
+   "number": 73,
+   "gp": 15,
    "g": 5,
    "a": 3,
    "pts": 8
@@ -175,7 +183,7 @@
   {
    "name": "NATHAN M.",
    "number": 49,
-   "gp": 3,
+   "gp": 4,
    "g": 5,
    "a": 3,
    "pts": 8
@@ -183,7 +191,7 @@
   {
    "name": "VICTOR B.",
    "number": 93,
-   "gp": 15,
+   "gp": 16,
    "g": 4,
    "a": 4,
    "pts": 8
@@ -191,30 +199,22 @@
   {
    "name": "LIAM L.",
    "number": 12,
-   "gp": 15,
+   "gp": 16,
    "g": 1,
    "a": 7,
    "pts": 8
-  },
-  {
-   "name": "ARNAUD B.",
-   "number": 73,
-   "gp": 14,
-   "g": 5,
-   "a": 2,
-   "pts": 7
   }
  ],
  "goalies": [
   {
    "name": "ALEK L.",
    "number": 31,
-   "gp": 8,
-   "w": 3,
+   "gp": 9,
+   "w": 4,
    "l": 4,
    "t": 1,
-   "ga": 35,
-   "gaa": 4.38
+   "ga": 36,
+   "gaa": 4.0
   },
   {
    "name": "ALEXYS D.",
