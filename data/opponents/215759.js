@@ -3,18 +3,18 @@
  "id": 215759,
  "name": "PRÉDATEURS 4 VALLÉE RICHELIEU",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f1a23fd-dfd7-6e94-b2bf-06262b6b783d/logos/small/1f1a2401-c0a3-60b0-9da5-06359e8128b5.png",
- "generatedAt": "2026-12-19T10:33-05:00",
- "gp": 12,
- "gf": 37,
- "ga": 23,
- "pim": 26,
+ "generatedAt": "2026-12-19T14:49-05:00",
+ "gp": 13,
+ "gf": 38,
+ "ga": 24,
+ "pim": 28,
  "ppg": 3,
- "ppo": 11,
+ "ppo": 12,
  "oppPpg": 0,
- "oppPpo": 11,
+ "oppPpo": 12,
  "w": 7,
  "l": 4,
- "t": 1,
+ "t": 2,
  "periods": [
   {
    "period": "1",
@@ -23,20 +23,20 @@
   },
   {
    "period": "2",
-   "gf": 13,
+   "gf": 14,
    "ga": 7
   },
   {
    "period": "3",
    "gf": 12,
-   "ga": 7
+   "ga": 8
   }
  ],
  "splits": {
   "firstFor": {
    "w": 6,
    "l": 1,
-   "t": 1
+   "t": 2
   },
   "firstAgainst": {
    "w": 1,
@@ -46,7 +46,7 @@
   "leadAfter2": {
    "w": 6,
    "l": 1,
-   "t": 0
+   "t": 1
   },
   "tiedAfter2": {
    "w": 0,
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-14",
-   "home": true,
-   "opponent": "GRIZZLY 2 STE-JULIE",
-   "gf": 7,
-   "ga": 1,
-   "result": "V"
-  },
   {
    "date": "2026-11-21",
    "home": false,
@@ -99,6 +91,14 @@
    "gf": 4,
    "ga": 1,
    "result": "V"
+  },
+  {
+   "date": "2026-12-19",
+   "home": false,
+   "opponent": "BLITZ 2 VARENNES",
+   "gf": 1,
+   "ga": 1,
+   "result": "N"
   }
  ],
  "infractions": [
@@ -112,7 +112,7 @@
   ],
   [
    "Obstruction",
-   2
+   3
   ],
   [
    "Rudesse",
@@ -127,15 +127,15 @@
   {
    "name": "THÉO G.",
    "number": 93,
-   "gp": 12,
+   "gp": 13,
    "g": 6,
-   "a": 8,
-   "pts": 14
+   "a": 9,
+   "pts": 15
   },
   {
    "name": "GABRIEL T.",
    "number": 71,
-   "gp": 12,
+   "gp": 13,
    "g": 10,
    "a": 3,
    "pts": 13
@@ -143,7 +143,7 @@
   {
    "name": "SAMUEL V.",
    "number": 67,
-   "gp": 12,
+   "gp": 13,
    "g": 7,
    "a": 5,
    "pts": 12
@@ -151,7 +151,7 @@
   {
    "name": "LOUIS G.",
    "number": 95,
-   "gp": 12,
+   "gp": 13,
    "g": 6,
    "a": 4,
    "pts": 10
@@ -159,15 +159,15 @@
   {
    "name": "MAXIME J.",
    "number": 97,
-   "gp": 12,
-   "g": 4,
+   "gp": 13,
+   "g": 5,
    "a": 2,
-   "pts": 6
+   "pts": 7
   },
   {
    "name": "EMILE D.",
    "number": 99,
-   "gp": 12,
+   "gp": 13,
    "g": 1,
    "a": 4,
    "pts": 5
@@ -175,7 +175,7 @@
   {
    "name": "THOMAS L.",
    "number": 75,
-   "gp": 12,
+   "gp": 13,
    "g": 1,
    "a": 3,
    "pts": 4
@@ -191,17 +191,17 @@
   {
    "name": "HENRI D.",
    "number": 79,
-   "gp": 10,
+   "gp": 11,
    "g": 0,
    "a": 3,
    "pts": 3
   },
   {
-   "name": "LÉONARD T.",
-   "number": 77,
-   "gp": 10,
-   "g": 0,
-   "a": 2,
+   "name": "MILANN B.",
+   "number": 91,
+   "gp": 11,
+   "g": 1,
+   "a": 1,
    "pts": 2
   }
  ],
@@ -209,12 +209,12 @@
   {
    "name": "ELLIOT G.",
    "number": 34,
-   "gp": 12,
+   "gp": 13,
    "w": 7,
    "l": 4,
-   "t": 1,
-   "ga": 23,
-   "gaa": 1.92
+   "t": 2,
+   "ga": 24,
+   "gaa": 1.85
   }
  ]
 };

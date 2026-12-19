@@ -3,28 +3,28 @@
  "id": 182213,
  "name": "PRÉDATEURS 1 VALLÉE RICHELIEU",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1ef21c90-2d9d-63e2-acad-02278fe9e5d9/logos/1ef21c90-2d83-617c-ae09-02278fe9e5d9.jpeg",
- "generatedAt": "2026-12-19T10:33-05:00",
- "gp": 13,
- "gf": 20,
- "ga": 26,
+ "generatedAt": "2026-12-19T14:49-05:00",
+ "gp": 14,
+ "gf": 21,
+ "ga": 29,
  "pim": 46,
  "ppg": 1,
  "ppo": 13,
  "oppPpg": 1,
  "oppPpo": 20,
  "w": 5,
- "l": 6,
+ "l": 7,
  "t": 2,
  "periods": [
   {
    "period": "1",
-   "gf": 4,
-   "ga": 5
+   "gf": 5,
+   "ga": 6
   },
   {
    "period": "2",
    "gf": 8,
-   "ga": 9
+   "ga": 11
   },
   {
    "period": "3",
@@ -35,7 +35,7 @@
  "splits": {
   "firstFor": {
    "w": 4,
-   "l": 1,
+   "l": 2,
    "t": 1
   },
   "firstAgainst": {
@@ -55,19 +55,11 @@
   },
   "trailAfter2": {
    "w": 0,
-   "l": 3,
+   "l": 4,
    "t": 1
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-21",
-   "home": false,
-   "opponent": "ÉPERVIERS ST-BRUNO",
-   "gf": 0,
-   "ga": 2,
-   "result": "D"
-  },
   {
    "date": "2026-11-22",
    "home": true,
@@ -99,6 +91,14 @@
    "gf": 0,
    "ga": 2,
    "result": "D"
+  },
+  {
+   "date": "2026-12-19",
+   "home": false,
+   "opponent": "MOUSQUETAIRES 3 ST-HYACINTHE",
+   "gf": 1,
+   "ga": 3,
+   "result": "D"
   }
  ],
  "infractions": [
@@ -127,7 +127,7 @@
   {
    "name": "OLIVIER G.",
    "number": 9,
-   "gp": 11,
+   "gp": 12,
    "g": 6,
    "a": 1,
    "pts": 7
@@ -135,15 +135,23 @@
   {
    "name": "VICTOR C.",
    "number": 17,
-   "gp": 12,
+   "gp": 13,
    "g": 4,
    "a": 2,
    "pts": 6
   },
   {
+   "name": "ELIOT T.",
+   "number": 19,
+   "gp": 13,
+   "g": 2,
+   "a": 2,
+   "pts": 4
+  },
+  {
    "name": "HAYDEN B.",
    "number": 11,
-   "gp": 13,
+   "gp": 14,
    "g": 1,
    "a": 3,
    "pts": 4
@@ -151,23 +159,23 @@
   {
    "name": "MILAN B.",
    "number": 7,
+   "gp": 14,
+   "g": 2,
+   "a": 1,
+   "pts": 3
+  },
+  {
+   "name": "OLIVIER J.",
+   "number": 27,
    "gp": 13,
    "g": 2,
    "a": 1,
    "pts": 3
   },
   {
-   "name": "ELIOT T.",
-   "number": 19,
-   "gp": 12,
-   "g": 1,
-   "a": 2,
-   "pts": 3
-  },
-  {
    "name": "RAPHAËL J.",
    "number": 25,
-   "gp": 12,
+   "gp": 13,
    "g": 1,
    "a": 2,
    "pts": 3
@@ -175,14 +183,6 @@
   {
    "name": "ANTOINE L.",
    "number": 13,
-   "gp": 11,
-   "g": 2,
-   "a": 0,
-   "pts": 2
-  },
-  {
-   "name": "OLIVIER J.",
-   "number": 27,
    "gp": 12,
    "g": 2,
    "a": 0,
@@ -191,7 +191,7 @@
   {
    "name": "SAMUEL G.",
    "number": 21,
-   "gp": 13,
+   "gp": 14,
    "g": 1,
    "a": 0,
    "pts": 1
@@ -199,7 +199,7 @@
   {
    "name": "CÉDRICK G.",
    "number": 3,
-   "gp": 13,
+   "gp": 14,
    "g": 0,
    "a": 1,
    "pts": 1
@@ -209,12 +209,12 @@
   {
    "name": "ARTHUR S.",
    "number": 30,
-   "gp": 10,
+   "gp": 11,
    "w": 4,
-   "l": 4,
+   "l": 5,
    "t": 2,
-   "ga": 22,
-   "gaa": 2.2
+   "ga": 25,
+   "gaa": 2.27
   },
   {
    "name": "VICTOR H.",

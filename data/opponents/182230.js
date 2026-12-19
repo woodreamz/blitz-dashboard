@@ -3,22 +3,22 @@
  "id": 182230,
  "name": "RAPIDES 1 CHAMBLY",
  "logo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
- "generatedAt": "2026-12-19T10:33-05:00",
- "gp": 13,
- "gf": 45,
- "ga": 28,
- "pim": 24,
+ "generatedAt": "2026-12-19T14:49-05:00",
+ "gp": 14,
+ "gf": 48,
+ "ga": 29,
+ "pim": 26,
  "ppg": 1,
- "ppo": 12,
+ "ppo": 13,
  "oppPpg": 3,
- "oppPpo": 11,
- "w": 6,
+ "oppPpo": 12,
+ "w": 7,
  "l": 4,
  "t": 3,
  "periods": [
   {
    "period": "1",
-   "gf": 15,
+   "gf": 16,
    "ga": 4
   },
   {
@@ -28,13 +28,13 @@
   },
   {
    "period": "3",
-   "gf": 14,
-   "ga": 9
+   "gf": 16,
+   "ga": 10
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 6,
+   "w": 7,
    "l": 1,
    "t": 1
   },
@@ -44,7 +44,7 @@
    "t": 2
   },
   "leadAfter2": {
-   "w": 6,
+   "w": 7,
    "l": 0,
    "t": 1
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-21",
-   "home": false,
-   "opponent": "AIGLES ROUVILLE",
-   "gf": 0,
-   "ga": 1,
-   "result": "D"
-  },
   {
    "date": "2026-11-22",
    "home": false,
@@ -99,12 +91,20 @@
    "gf": 1,
    "ga": 1,
    "result": "N"
+  },
+  {
+   "date": "2026-12-19",
+   "home": true,
+   "opponent": "SEIGNEURS 2 BOUCHERVILLE",
+   "gf": 3,
+   "ga": 1,
+   "result": "V"
   }
  ],
  "infractions": [
   [
    "Faire trébucher",
-   9
+   10
   ],
   [
    "Accrocher",
@@ -131,15 +131,15 @@
   {
    "name": "EDOUARD F.",
    "number": 6,
-   "gp": 10,
+   "gp": 11,
    "g": 9,
-   "a": 3,
-   "pts": 12
+   "a": 4,
+   "pts": 13
   },
   {
    "name": "ZACK C.",
    "number": 2,
-   "gp": 12,
+   "gp": 13,
    "g": 6,
    "a": 6,
    "pts": 12
@@ -147,23 +147,23 @@
   {
    "name": "JACOB M.",
    "number": 61,
-   "gp": 12,
-   "g": 7,
+   "gp": 13,
+   "g": 8,
    "a": 2,
-   "pts": 9
+   "pts": 10
   },
   {
    "name": "JAMES-JULIUS C.",
    "number": 51,
-   "gp": 13,
-   "g": 4,
+   "gp": 14,
+   "g": 6,
    "a": 3,
-   "pts": 7
+   "pts": 9
   },
   {
    "name": "MARC-EDOUARD T.",
    "number": 19,
-   "gp": 13,
+   "gp": 14,
    "g": 2,
    "a": 5,
    "pts": 7
@@ -171,7 +171,7 @@
   {
    "name": "JOSH P.",
    "number": 73,
-   "gp": 13,
+   "gp": 14,
    "g": 3,
    "a": 3,
    "pts": 6
@@ -195,7 +195,7 @@
   {
    "name": "RAFAELLE M.",
    "number": 17,
-   "gp": 12,
+   "gp": 13,
    "g": 0,
    "a": 3,
    "pts": 3
@@ -205,12 +205,12 @@
   {
    "name": "NATHAN A.",
    "number": 31,
-   "gp": 12,
-   "w": 6,
+   "gp": 13,
+   "w": 7,
    "l": 4,
    "t": 2,
-   "ga": 25,
-   "gaa": 2.08
+   "ga": 26,
+   "gaa": 2.0
   },
   {
    "name": "SAMUEL B.",

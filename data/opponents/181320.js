@@ -3,7 +3,7 @@
  "id": 181320,
  "name": "MARINIERS SOREL-TRACY",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
- "generatedAt": "2026-12-19T10:33-05:00",
+ "generatedAt": "2026-12-19T14:49-05:00",
  "gp": 14,
  "gf": 36,
  "ga": 24,

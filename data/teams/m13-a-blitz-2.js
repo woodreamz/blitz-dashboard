@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-19T10:32-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-19T14:48-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-19T10:32-05:00",
+ "generatedAt": "2026-12-19T14:48-05:00",
  "source": "https://www.ahmv.net/fr/teams/212042",
  "team": {
   "id": 212042,
@@ -3007,7 +3007,128 @@ window.TEAM_DATA = {
    "scheduleType": "Saison",
    "venue": "Sportplex de l'Énergie (Glace 1) – Varennes",
    "status": "Active",
-   "played": false
+   "played": true,
+   "goalsFor": 3,
+   "goalsAgainst": 1,
+   "result": "V",
+   "winLossType": "regulation",
+   "pim": 4,
+   "ppg": 0,
+   "ppo": 0,
+   "oppPpg": 0,
+   "oppPpo": 2,
+   "goals": [
+    {
+     "period": "1",
+     "time": "04:25",
+     "ours": true,
+     "scorer": "MAXIM D.",
+     "scorerId": 5,
+     "number": 3,
+     "assists": [
+      {
+       "name": "ETIENNE H.",
+       "id": 14,
+       "number": 48
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "09:18",
+     "ours": true,
+     "scorer": "DYLAN T.",
+     "scorerId": 12,
+     "number": 26,
+     "assists": [],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "06:21",
+     "ours": false,
+     "scorer": "LEO D.",
+     "scorerId": 85,
+     "number": 80,
+     "assists": [
+      {
+       "name": "LIAM J.",
+       "id": 86,
+       "number": 92
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "00:49",
+     "ours": true,
+     "scorer": "JACOB R.",
+     "scorerId": 18,
+     "number": 63,
+     "assists": [
+      {
+       "name": "MAXIM D.",
+       "id": 5,
+       "number": 3
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    }
+   ],
+   "penalties": [
+    {
+     "period": "3",
+     "time": "05:28",
+     "ours": true,
+     "player": "CHARLES H.",
+     "playerId": 6,
+     "infraction": "Rudesse",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "02:09",
+     "ours": true,
+     "player": "ZACHARY B.",
+     "playerId": 11,
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "00:26",
+     "ours": false,
+     "player": "JOAQUIM D.",
+     "playerId": 87,
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
+    }
+   ],
+   "lineup": [
+    5,
+    6,
+    7,
+    8,
+    12,
+    14,
+    15,
+    16,
+    18,
+    13,
+    11,
+    17
+   ],
+   "goalieId": 13
   },
   {
    "id": 1049378,
@@ -3097,7 +3218,7 @@ window.TEAM_DATA = {
    "home": true,
    "opponent": "PRÉDATEURS 3 VALLÉE RICHELIEU",
    "opponentId": 211439,
-   "opponentLogo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
+   "opponentLogo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
    "scheduleId": 203739,
    "scheduleName": "M13 A Vallée Phase 2 Division 1",
    "scheduleType": "Saison",
@@ -3113,7 +3234,7 @@ window.TEAM_DATA = {
    "home": false,
    "opponent": "PRÉDATEURS 3 VALLÉE RICHELIEU",
    "opponentId": 211439,
-   "opponentLogo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
+   "opponentLogo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
    "scheduleId": 203739,
    "scheduleName": "M13 A Vallée Phase 2 Division 1",
    "scheduleType": "Saison",
@@ -3513,6 +3634,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 3,
+     "teamId": 212042,
+     "team": "BLITZ 2 VARENNES",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
+     "gp": 12,
+     "w": 9,
+     "l": 2,
+     "t": 1,
+     "pts": 30,
+     "gf": 47,
+     "ga": 27,
+     "diff": 20,
+     "pim": 76,
+     "ppPct": 22.22,
+     "pkPct": 96.43,
+     "ppFraction": "4/18",
+     "pkFraction": "27/28",
+     "sportsmanship": 11,
+     "pointsPct": 0.833
+    },
+    {
+     "rank": 4,
      "teamId": 181320,
      "team": "MARINIERS SOREL-TRACY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
@@ -3533,7 +3675,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.806
     },
     {
-     "rank": 4,
+     "rank": 5,
      "teamId": 181306,
      "team": "MOUSQUETAIRES 1 ST-HYACINTHE",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
@@ -3554,31 +3696,10 @@ window.TEAM_DATA = {
      "pointsPct": 0.778
     },
     {
-     "rank": 5,
-     "teamId": 212042,
-     "team": "BLITZ 2 VARENNES",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
-     "gp": 11,
-     "w": 8,
-     "l": 2,
-     "t": 1,
-     "pts": 27,
-     "gf": 44,
-     "ga": 26,
-     "diff": 18,
-     "pim": 72,
-     "ppPct": 22.22,
-     "pkPct": 96.15,
-     "ppFraction": "4/18",
-     "pkFraction": "25/26",
-     "sportsmanship": 10,
-     "pointsPct": 0.818
-    },
-    {
      "rank": 6,
      "teamId": 211439,
      "team": "PRÉDATEURS 3 VALLÉE RICHELIEU",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
+     "logo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
      "gp": 12,
      "w": 6,
      "l": 5,
@@ -3747,21 +3868,21 @@ window.TEAM_DATA = {
      "teamId": 181307,
      "team": "PRÉDATEURS 1 VALLÉE RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1ef21c90-1a80-62b4-8860-02278fe9e5d9/logos/1ef21c90-1a69-62f8-b4e6-02278fe9e5d9.jpeg",
-     "gp": 11,
+     "gp": 12,
      "w": 1,
-     "l": 8,
+     "l": 9,
      "t": 2,
-     "pts": 15,
-     "gf": 10,
-     "ga": 46,
-     "diff": -36,
-     "pim": 70,
-     "ppPct": 10,
+     "pts": 16,
+     "gf": 11,
+     "ga": 49,
+     "diff": -38,
+     "pim": 72,
+     "ppPct": 9.09,
      "pkPct": 65.52,
-     "ppFraction": "2/20",
+     "ppFraction": "2/22",
      "pkFraction": "19/29",
-     "sportsmanship": 11,
-     "pointsPct": 0.455
+     "sportsmanship": 12,
+     "pointsPct": 0.444
     },
     {
      "rank": 15,
@@ -3837,7 +3958,7 @@ window.TEAM_DATA = {
      "rank": 2,
      "teamId": 211439,
      "team": "PRÉDATEURS 3 VALLÉE RICHELIEU",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
+     "logo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
      "gp": 3,
      "w": 1,
      "l": 1,
@@ -4030,7 +4151,6 @@ window.TEAM_DATA = {
   181303,
   181304,
   181306,
-  181307,
   181309,
   181311,
   181313,
