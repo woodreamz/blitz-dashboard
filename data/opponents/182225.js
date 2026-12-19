@@ -3,7 +3,7 @@
  "id": 182225,
  "name": "ÉPERVIERS ST-BRUNO",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0420cf-2773-614c-be0d-06ec3eeea2d1/logos/1f0420cf-2760-6588-a13f-06ec3eeea2d1.png",
- "generatedAt": "2026-12-18T20:34-05:00",
+ "generatedAt": "2026-12-19T10:33-05:00",
  "gp": 12,
  "gf": 37,
  "ga": 12,
