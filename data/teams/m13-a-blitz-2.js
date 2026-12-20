@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-20T10:45-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-20T13:09-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-20T10:45-05:00",
+ "generatedAt": "2026-12-20T13:09-05:00",
  "source": "https://www.ahmv.net/fr/teams/212042",
  "team": {
   "id": 212042,
@@ -3935,6 +3935,27 @@ window.TEAM_DATA = {
    "rows": [
     {
      "rank": 1,
+     "teamId": 181320,
+     "team": "MARINIERS SOREL-TRACY",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
+     "gp": 4,
+     "w": 2,
+     "l": 1,
+     "t": 1,
+     "pts": 9,
+     "gf": 9,
+     "ga": 8,
+     "diff": 1,
+     "pim": 14,
+     "ppPct": 0,
+     "pkPct": 100,
+     "ppFraction": "0/4",
+     "pkFraction": "5/5",
+     "sportsmanship": 4,
+     "pointsPct": 0.75
+    },
+    {
+     "rank": 2,
      "teamId": 181316,
      "team": "REMPARTS CHAMBLY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
@@ -3955,7 +3976,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.778
     },
     {
-     "rank": 2,
+     "rank": 3,
      "teamId": 211439,
      "team": "PRÉDATEURS 3 VALLÉE RICHELIEU",
      "logo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
@@ -3976,7 +3997,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.583
     },
     {
-     "rank": 3,
+     "rank": 4,
      "teamId": 181311,
      "team": "MOUSQUETAIRES 2 ST-HYACINTHE",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
@@ -3997,7 +4018,7 @@ window.TEAM_DATA = {
      "pointsPct": 1
     },
     {
-     "rank": 4,
+     "rank": 5,
      "teamId": 181304,
      "team": "BLITZ 1 VARENNES",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
@@ -4018,46 +4039,25 @@ window.TEAM_DATA = {
      "pointsPct": 0.667
     },
     {
-     "rank": 5,
-     "teamId": 181320,
-     "team": "MARINIERS SOREL-TRACY",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
+     "rank": 6,
+     "teamId": 181306,
+     "team": "MOUSQUETAIRES 1 ST-HYACINTHE",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
      "gp": 3,
      "w": 1,
      "l": 1,
      "t": 1,
      "pts": 6,
-     "gf": 4,
-     "ga": 8,
+     "gf": 5,
+     "ga": 9,
      "diff": -4,
-     "pim": 4,
-     "ppPct": 0,
+     "pim": 12,
+     "ppPct": 11.11,
      "pkPct": 100,
-     "ppFraction": "0/3",
-     "pkFraction": "2/2",
+     "ppFraction": "1/9",
+     "pkFraction": "5/5",
      "sportsmanship": 3,
      "pointsPct": 0.667
-    },
-    {
-     "rank": 6,
-     "teamId": 181306,
-     "team": "MOUSQUETAIRES 1 ST-HYACINTHE",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
-     "gp": 2,
-     "w": 1,
-     "l": 0,
-     "t": 1,
-     "pts": 5,
-     "gf": 5,
-     "ga": 4,
-     "diff": 1,
-     "pim": 8,
-     "ppPct": 16.67,
-     "pkPct": 100,
-     "ppFraction": "1/6",
-     "pkFraction": "4/4",
-     "sportsmanship": 2,
-     "pointsPct": 0.833
     },
     {
      "rank": 7,

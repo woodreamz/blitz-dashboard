@@ -3,7 +3,7 @@
  "id": 181313,
  "name": "CENTURIONS  ST-BASILE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-3454-6e66-bade-06ba8f7ba4e0/logos/1ebcf0a3-945c-6b8a-97f7-06bfa1b8e666.jpg",
- "generatedAt": "2026-12-20T10:45-05:00",
+ "generatedAt": "2026-12-20T13:09-05:00",
  "gp": 13,
  "gf": 31,
  "ga": 32,

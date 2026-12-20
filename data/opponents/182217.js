@@ -3,33 +3,33 @@
  "id": 182217,
  "name": "BLITZ 2 VARENNES",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
- "generatedAt": "2026-12-20T10:45-05:00",
- "gp": 13,
- "gf": 26,
- "ga": 28,
- "pim": 69,
+ "generatedAt": "2026-12-20T13:09-05:00",
+ "gp": 14,
+ "gf": 28,
+ "ga": 33,
+ "pim": 71,
  "ppg": 3,
- "ppo": 16,
+ "ppo": 17,
  "oppPpg": 3,
- "oppPpo": 18,
+ "oppPpo": 19,
  "w": 6,
- "l": 5,
+ "l": 6,
  "t": 2,
  "periods": [
   {
    "period": "1",
    "gf": 8,
-   "ga": 9
+   "ga": 10
   },
   {
    "period": "2",
-   "gf": 10,
-   "ga": 9
+   "gf": 11,
+   "ga": 12
   },
   {
    "period": "3",
-   "gf": 8,
-   "ga": 10
+   "gf": 9,
+   "ga": 11
   }
  ],
  "splits": {
@@ -40,7 +40,7 @@
   },
   "firstAgainst": {
    "w": 2,
-   "l": 3,
+   "l": 4,
    "t": 2
   },
   "leadAfter2": {
@@ -55,19 +55,11 @@
   },
   "trailAfter2": {
    "w": 0,
-   "l": 4,
+   "l": 5,
    "t": 1
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-21",
-   "home": true,
-   "opponent": "RAPIDES 3 CHAMBLY",
-   "gf": 0,
-   "ga": 3,
-   "result": "D"
-  },
   {
    "date": "2026-11-22",
    "home": false,
@@ -99,6 +91,14 @@
    "gf": 1,
    "ga": 1,
    "result": "N"
+  },
+  {
+   "date": "2026-12-20",
+   "home": true,
+   "opponent": "MOUSQUETAIRES 1 ST-HYACINTHE",
+   "gf": 2,
+   "ga": 5,
+   "result": "D"
   }
  ],
  "infractions": [
@@ -115,11 +115,11 @@
    4
   ],
   [
-   "Coup de bâton",
-   2
+   "Mise en échec corporelle",
+   3
   ],
   [
-   "Mise en échec corporelle",
+   "Coup de bâton",
    2
   ]
  ],
@@ -127,7 +127,7 @@
   {
    "name": "ANTHONY B.",
    "number": 67,
-   "gp": 13,
+   "gp": 14,
    "g": 4,
    "a": 6,
    "pts": 10
@@ -135,7 +135,7 @@
   {
    "name": "NOLAN B.",
    "number": 57,
-   "gp": 11,
+   "gp": 12,
    "g": 3,
    "a": 6,
    "pts": 9
@@ -143,23 +143,31 @@
   {
    "name": "LOÏC G.",
    "number": 66,
-   "gp": 12,
-   "g": 6,
+   "gp": 13,
+   "g": 7,
    "a": 1,
-   "pts": 7
+   "pts": 8
   },
   {
    "name": "MATTEO L.",
    "number": 53,
-   "gp": 11,
+   "gp": 12,
    "g": 4,
    "a": 2,
    "pts": 6
   },
   {
+   "name": "JULIEN M.",
+   "number": 71,
+   "gp": 14,
+   "g": 2,
+   "a": 3,
+   "pts": 5
+  },
+  {
    "name": "LINCOLN S.",
    "number": 58,
-   "gp": 13,
+   "gp": 14,
    "g": 3,
    "a": 1,
    "pts": 4
@@ -167,23 +175,15 @@
   {
    "name": "JAX P.",
    "number": 65,
-   "gp": 13,
+   "gp": 14,
    "g": 2,
    "a": 2,
    "pts": 4
   },
   {
-   "name": "JULIEN M.",
-   "number": 71,
-   "gp": 13,
-   "g": 1,
-   "a": 3,
-   "pts": 4
-  },
-  {
    "name": "MATTIS D.",
    "number": 63,
-   "gp": 13,
+   "gp": 14,
    "g": 2,
    "a": 0,
    "pts": 2
@@ -191,7 +191,7 @@
   {
    "name": "LAMBERT B.",
    "number": 69,
-   "gp": 13,
+   "gp": 14,
    "g": 1,
    "a": 0,
    "pts": 1
@@ -209,12 +209,12 @@
   {
    "name": "TRISTAN W.",
    "number": 31,
-   "gp": 13,
+   "gp": 14,
    "w": 6,
-   "l": 5,
+   "l": 6,
    "t": 2,
-   "ga": 28,
-   "gaa": 2.15
+   "ga": 33,
+   "gaa": 2.36
   }
  ]
 };

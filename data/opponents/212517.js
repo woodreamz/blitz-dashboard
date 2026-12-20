@@ -3,32 +3,32 @@
  "id": 212517,
  "name": "JETS 2 ST-HUBERT",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacc-c6d4-6d4a-8546-06ba8f7ba4e0/logos/1ebc017d-2d02-6f40-be6b-02d407c77c5a.jpg",
- "generatedAt": "2026-12-20T10:45-05:00",
- "gp": 16,
- "gf": 48,
- "ga": 25,
- "pim": 26,
+ "generatedAt": "2026-12-20T13:09-05:00",
+ "gp": 17,
+ "gf": 53,
+ "ga": 26,
+ "pim": 28,
  "ppg": 4,
  "ppo": 13,
  "oppPpg": 1,
  "oppPpo": 10,
- "w": 10,
+ "w": 11,
  "l": 2,
  "t": 4,
  "periods": [
   {
    "period": "1",
-   "gf": 15,
-   "ga": 8
+   "gf": 16,
+   "ga": 9
   },
   {
    "period": "2",
-   "gf": 15,
+   "gf": 17,
    "ga": 8
   },
   {
    "period": "3",
-   "gf": 18,
+   "gf": 20,
    "ga": 9
   }
  ],
@@ -39,12 +39,12 @@
    "t": 2
   },
   "firstAgainst": {
-   "w": 2,
+   "w": 3,
    "l": 1,
    "t": 2
   },
   "leadAfter2": {
-   "w": 8,
+   "w": 9,
    "l": 0,
    "t": 1
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-12-05",
-   "home": false,
-   "opponent": "HAWKS LA PRAIRIE",
-   "gf": 2,
-   "ga": 0,
-   "result": "V"
-  },
   {
    "date": "2026-12-10",
    "home": true,
@@ -99,6 +91,14 @@
    "gf": 3,
    "ga": 3,
    "result": "N"
+  },
+  {
+   "date": "2026-12-20",
+   "home": false,
+   "opponent": "AIGLES 3 ST-JEAN",
+   "gf": 5,
+   "ga": 1,
+   "result": "V"
   }
  ],
  "infractions": [
@@ -108,6 +108,10 @@
   ],
   [
    "Accrocher",
+   1
+  ],
+  [
+   "Coup de bâton",
    1
   ],
   [
@@ -123,47 +127,47 @@
   {
    "name": "ZACHARY L.",
    "number": 53,
-   "gp": 16,
-   "g": 14,
-   "a": 2,
-   "pts": 16
+   "gp": 17,
+   "g": 16,
+   "a": 4,
+   "pts": 20
   },
   {
    "name": "EZEKIEL C.",
    "number": 50,
-   "gp": 14,
-   "g": 11,
+   "gp": 15,
+   "g": 12,
    "a": 3,
-   "pts": 14
+   "pts": 15
   },
   {
    "name": "REMI C.",
    "number": 63,
+   "gp": 16,
+   "g": 7,
+   "a": 5,
+   "pts": 12
+  },
+  {
+   "name": "SONNY P.",
+   "number": 51,
    "gp": 15,
-   "g": 6,
-   "a": 4,
-   "pts": 10
+   "g": 5,
+   "a": 2,
+   "pts": 7
   },
   {
    "name": "ANTOINE B.",
    "number": 41,
-   "gp": 15,
+   "gp": 16,
    "g": 2,
    "a": 5,
    "pts": 7
   },
   {
-   "name": "SONNY P.",
-   "number": 51,
-   "gp": 14,
-   "g": 4,
-   "a": 2,
-   "pts": 6
-  },
-  {
    "name": "CHARLES L.",
    "number": 48,
-   "gp": 14,
+   "gp": 15,
    "g": 3,
    "a": 3,
    "pts": 6
@@ -171,7 +175,7 @@
   {
    "name": "ALEXIS B.",
    "number": 13,
-   "gp": 15,
+   "gp": 16,
    "g": 1,
    "a": 5,
    "pts": 6
@@ -179,7 +183,7 @@
   {
    "name": "MOHAMMED-RAYAN B.",
    "number": 88,
-   "gp": 13,
+   "gp": 14,
    "g": 3,
    "a": 2,
    "pts": 5
@@ -187,7 +191,7 @@
   {
    "name": "HENRI L.",
    "number": 20,
-   "gp": 15,
+   "gp": 16,
    "g": 2,
    "a": 3,
    "pts": 5
@@ -195,7 +199,7 @@
   {
    "name": "MATHIS L.",
    "number": 57,
-   "gp": 15,
+   "gp": 16,
    "g": 2,
    "a": 2,
    "pts": 4
@@ -205,12 +209,12 @@
   {
    "name": "ANATOLY S.",
    "number": 30,
-   "gp": 16,
-   "w": 10,
+   "gp": 17,
+   "w": 11,
    "l": 2,
    "t": 4,
-   "ga": 25,
-   "gaa": 1.56
+   "ga": 26,
+   "gaa": 1.53
   }
  ]
 };

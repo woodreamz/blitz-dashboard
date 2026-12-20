@@ -3,17 +3,17 @@
  "id": 182152,
  "name": "PATRIOTES 1",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb793fd-3166-6c9a-8092-06ba8f7ba4e0/logos/1ebc017d-f701-6d28-ab18-0255dd204abc.png",
- "generatedAt": "2026-12-20T10:45-05:00",
- "gp": 11,
- "gf": 34,
- "ga": 43,
- "pim": 30,
+ "generatedAt": "2026-12-20T13:09-05:00",
+ "gp": 12,
+ "gf": 35,
+ "ga": 45,
+ "pim": 32,
  "ppg": 6,
- "ppo": 13,
+ "ppo": 15,
  "oppPpg": 4,
- "oppPpo": 14,
+ "oppPpo": 15,
  "w": 4,
- "l": 6,
+ "l": 7,
  "t": 1,
  "periods": [
   {
@@ -23,19 +23,19 @@
   },
   {
    "period": "2",
-   "gf": 12,
+   "gf": 13,
    "ga": 16
   },
   {
    "period": "3",
    "gf": 14,
-   "ga": 19
+   "ga": 21
   }
  ],
  "splits": {
   "firstFor": {
    "w": 2,
-   "l": 2,
+   "l": 3,
    "t": 0
   },
   "firstAgainst": {
@@ -45,7 +45,7 @@
   },
   "leadAfter2": {
    "w": 2,
-   "l": 1,
+   "l": 2,
    "t": 0
   },
   "tiedAfter2": {
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-21",
-   "home": false,
-   "opponent": "HARFANGS SADP/BDF",
-   "gf": 2,
-   "ga": 3,
-   "result": "D"
-  },
   {
    "date": "2026-12-12",
    "home": false,
@@ -99,12 +91,20 @@
    "gf": 2,
    "ga": 4,
    "result": "D"
+  },
+  {
+   "date": "2026-12-20",
+   "home": false,
+   "opponent": "PANTHERES 3 LAC DEUX-MONTAGNES",
+   "gf": 1,
+   "ga": 2,
+   "result": "D"
   }
  ],
  "infractions": [
   [
    "Faire trébucher",
-   8
+   9
   ],
   [
    "Coup de bâton",
@@ -127,55 +127,55 @@
   {
    "name": "NOAH L.",
    "number": 63,
-   "gp": 11,
+   "gp": 12,
    "g": 11,
    "a": 3,
    "pts": 14
   },
   {
+   "name": "ISAAC S.",
+   "number": 74,
+   "gp": 12,
+   "g": 8,
+   "a": 1,
+   "pts": 9
+  },
+  {
    "name": "BRANDON M.",
    "number": 60,
-   "gp": 11,
+   "gp": 12,
    "g": 6,
    "a": 3,
    "pts": 9
   },
   {
-   "name": "ISAAC S.",
-   "number": 74,
-   "gp": 11,
-   "g": 7,
-   "a": 1,
-   "pts": 8
-  },
-  {
    "name": "JULIEN B.",
    "number": 10,
-   "gp": 11,
+   "gp": 12,
    "g": 4,
    "a": 4,
    "pts": 8
   },
   {
+   "name": "ARNAUD C.",
+   "number": 12,
+   "gp": 12,
+   "g": 2,
+   "a": 4,
+   "pts": 6
+  },
+  {
    "name": "MAYSON M.",
    "number": 96,
-   "gp": 11,
+   "gp": 12,
    "g": 3,
    "a": 2,
    "pts": 5
   },
   {
-   "name": "ARNAUD C.",
-   "number": 12,
-   "gp": 11,
-   "g": 2,
-   "a": 3,
-   "pts": 5
-  },
-  {
    "name": "NOAM B.",
    "number": 80,
-   "gp": 10,
+   "gp": 11,
    "g": 1,
    "a": 4,
    "pts": 5
@@ -183,7 +183,7 @@
   {
    "name": "CHARLIE A.",
    "number": 24,
-   "gp": 11,
+   "gp": 12,
    "g": 0,
    "a": 3,
    "pts": 3
@@ -191,7 +191,7 @@
   {
    "name": "TRYSTAN A.",
    "number": 77,
-   "gp": 9,
+   "gp": 10,
    "g": 0,
    "a": 3,
    "pts": 3
@@ -221,12 +221,12 @@
   {
    "name": "JACKSON G.",
    "number": 29,
-   "gp": 1,
+   "gp": 2,
    "w": 0,
-   "l": 1,
+   "l": 2,
    "t": 0,
-   "ga": 4,
-   "gaa": 4.0
+   "ga": 6,
+   "gaa": 3.0
   }
  ]
 };

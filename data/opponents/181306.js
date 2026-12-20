@@ -3,33 +3,33 @@
  "id": 181306,
  "name": "MOUSQUETAIRES 1 ST-HYACINTHE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
- "generatedAt": "2026-12-20T10:45-05:00",
- "gp": 14,
+ "generatedAt": "2026-12-20T13:09-05:00",
+ "gp": 15,
  "gf": 55,
- "ga": 30,
- "pim": 54,
+ "ga": 35,
+ "pim": 58,
  "ppg": 13,
- "ppo": 41,
+ "ppo": 44,
  "oppPpg": 5,
- "oppPpo": 25,
+ "oppPpo": 26,
  "w": 9,
- "l": 4,
+ "l": 5,
  "t": 1,
  "periods": [
   {
    "period": "1",
    "gf": 15,
-   "ga": 6
+   "ga": 7
   },
   {
    "period": "2",
    "gf": 22,
-   "ga": 14
+   "ga": 17
   },
   {
    "period": "3",
    "gf": 18,
-   "ga": 10
+   "ga": 11
   }
  ],
  "splits": {
@@ -40,7 +40,7 @@
   },
   "firstAgainst": {
    "w": 1,
-   "l": 2,
+   "l": 3,
    "t": 0
   },
   "leadAfter2": {
@@ -55,19 +55,11 @@
   },
   "trailAfter2": {
    "w": 0,
-   "l": 3,
+   "l": 4,
    "t": 0
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-22",
-   "home": true,
-   "opponent": "MOUSQUETAIRES 2 ST-HYACINTHE",
-   "gf": 1,
-   "ga": 3,
-   "result": "D"
-  },
   {
    "date": "2026-11-28",
    "home": false,
@@ -99,6 +91,14 @@
    "gf": 2,
    "ga": 2,
    "result": "N"
+  },
+  {
+   "date": "2026-12-20",
+   "home": true,
+   "opponent": "MARINIERS SOREL-TRACY",
+   "gf": 0,
+   "ga": 5,
+   "result": "D"
   }
  ],
  "infractions": [
@@ -108,14 +108,14 @@
   ],
   [
    "Accrocher",
-   6
-  ],
-  [
-   "Donner un double échec",
-   3
+   7
   ],
   [
    "Rudesse",
+   4
+  ],
+  [
+   "Donner un double échec",
    3
   ],
   [
@@ -127,7 +127,7 @@
   {
    "name": "LIAM C.",
    "number": 16,
-   "gp": 14,
+   "gp": 15,
    "g": 6,
    "a": 11,
    "pts": 17
@@ -143,7 +143,7 @@
   {
    "name": "LIONEL G.",
    "number": 17,
-   "gp": 14,
+   "gp": 15,
    "g": 9,
    "a": 6,
    "pts": 15
@@ -159,7 +159,7 @@
   {
    "name": "ÉLOI M.",
    "number": 15,
-   "gp": 14,
+   "gp": 15,
    "g": 8,
    "a": 6,
    "pts": 14
@@ -167,7 +167,7 @@
   {
    "name": "LOGAN C.",
    "number": 23,
-   "gp": 14,
+   "gp": 15,
    "g": 6,
    "a": 3,
    "pts": 9
@@ -175,7 +175,7 @@
   {
    "name": "JULES D.",
    "number": 13,
-   "gp": 14,
+   "gp": 15,
    "g": 0,
    "a": 9,
    "pts": 9
@@ -183,7 +183,7 @@
   {
    "name": "WILLIAM D.",
    "number": 11,
-   "gp": 14,
+   "gp": 15,
    "g": 6,
    "a": 1,
    "pts": 7
@@ -191,7 +191,7 @@
   {
    "name": "ÉLI B.",
    "number": 20,
-   "gp": 14,
+   "gp": 15,
    "g": 2,
    "a": 3,
    "pts": 5
@@ -199,7 +199,7 @@
   {
    "name": "EVA B.",
    "number": 18,
-   "gp": 14,
+   "gp": 15,
    "g": 1,
    "a": 4,
    "pts": 5
@@ -219,12 +219,12 @@
   {
    "name": "LOU-GABRIEL T.",
    "number": 1,
-   "gp": 6,
+   "gp": 7,
    "w": 5,
-   "l": 1,
+   "l": 2,
    "t": 0,
-   "ga": 12,
-   "gaa": 2.0
+   "ga": 17,
+   "gaa": 2.43
   }
  ]
 };

@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-20T10:45-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-20T13:09-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-20T10:45-05:00",
+ "generatedAt": "2026-12-20T13:09-05:00",
  "source": "https://www.ahmv.net/fr/teams/182223",
  "team": {
   "id": 182223,
@@ -98,17 +98,17 @@ window.TEAM_DATA = {
      "time": "08:12",
      "ours": true,
      "scorer": "LOUKA EDWARD H.",
-     "scorerId": 5,
+     "scorerId": 6,
      "number": 47,
      "assists": [
       {
        "name": "LOUIS P.",
-       "id": 6,
+       "id": 7,
        "number": 48
       },
       {
        "name": "CHARLIE B.",
-       "id": 4,
+       "id": 5,
        "number": 45
       }
      ],
@@ -121,17 +121,17 @@ window.TEAM_DATA = {
      "time": "02:04",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [
       {
        "name": "LÉO D.",
-       "id": 11,
+       "id": 12,
        "number": 61
       },
       {
        "name": "ELLIOT B.",
-       "id": 10,
+       "id": 11,
        "number": 59
       }
      ],
@@ -144,17 +144,17 @@ window.TEAM_DATA = {
      "time": "07:45",
      "ours": true,
      "scorer": "MAYSON R.",
-     "scorerId": 9,
+     "scorerId": 10,
      "number": 58,
      "assists": [
       {
        "name": "LOUKA EDWARD H.",
-       "id": 5,
+       "id": 6,
        "number": 47
       },
       {
        "name": "HUGO B.",
-       "id": 12,
+       "id": 13,
        "number": 62
       }
      ],
@@ -167,17 +167,17 @@ window.TEAM_DATA = {
      "time": "05:09",
      "ours": true,
      "scorer": "MAYSON R.",
-     "scorerId": 9,
+     "scorerId": 10,
      "number": 58,
      "assists": [
       {
        "name": "CHARLIE B.",
-       "id": 4,
+       "id": 5,
        "number": 45
       },
       {
        "name": "LOUKA EDWARD H.",
-       "id": 5,
+       "id": 6,
        "number": 47
       }
      ],
@@ -190,7 +190,7 @@ window.TEAM_DATA = {
      "time": "04:50",
      "ours": false,
      "scorer": "PHILIPPE M.",
-     "scorerId": 14,
+     "scorerId": 15,
      "number": 52,
      "assists": [],
      "pp": false,
@@ -202,17 +202,17 @@ window.TEAM_DATA = {
      "time": "02:03",
      "ours": true,
      "scorer": "MAYSON R.",
-     "scorerId": 9,
+     "scorerId": 10,
      "number": 58,
      "assists": [
       {
        "name": "IZAC N.",
-       "id": 7,
+       "id": 8,
        "number": 52
       },
       {
        "name": "ELLIOT B.",
-       "id": 10,
+       "id": 11,
        "number": 59
       }
      ],
@@ -223,14 +223,14 @@ window.TEAM_DATA = {
    ],
    "penalties": [],
    "lineup": [
-    4,
     5,
     6,
     7,
-    9,
+    8,
     10,
     11,
     12,
+    13,
     3,
     1
    ],
@@ -266,7 +266,7 @@ window.TEAM_DATA = {
      "time": "04:23",
      "ours": false,
      "scorer": "NOAH L.",
-     "scorerId": 15,
+     "scorerId": 16,
      "number": 43,
      "assists": [],
      "pp": false,
@@ -278,7 +278,7 @@ window.TEAM_DATA = {
      "time": "00:28",
      "ours": false,
      "scorer": "MAXIM R.",
-     "scorerId": 16,
+     "scorerId": 17,
      "number": 97,
      "assists": [],
      "pp": false,
@@ -290,7 +290,7 @@ window.TEAM_DATA = {
      "time": "06:57",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 85,
      "assists": [],
      "pp": false,
@@ -302,7 +302,7 @@ window.TEAM_DATA = {
      "time": "03:55",
      "ours": true,
      "scorer": "LÉO D.",
-     "scorerId": 11,
+     "scorerId": 12,
      "number": 61,
      "assists": [],
      "pp": false,
@@ -314,12 +314,12 @@ window.TEAM_DATA = {
      "time": "08:32",
      "ours": false,
      "scorer": "CHARLOTTE S.",
-     "scorerId": 17,
+     "scorerId": 18,
      "number": 88,
      "assists": [
       {
        "name": "ELOY R.",
-       "id": 18,
+       "id": 19,
        "number": 16
       }
      ],
@@ -332,7 +332,7 @@ window.TEAM_DATA = {
      "time": "07:13",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [],
      "pp": false,
@@ -346,7 +346,7 @@ window.TEAM_DATA = {
      "time": "02:00",
      "ours": false,
      "player": "LÉONIE D.",
-     "playerId": 19,
+     "playerId": 20,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     },
@@ -355,21 +355,21 @@ window.TEAM_DATA = {
      "time": "03:42",
      "ours": true,
      "player": "IZAC N.",
-     "playerId": 7,
+     "playerId": 8,
      "infraction": "Accrocher",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
     5,
     6,
     7,
-    9,
+    8,
     10,
     11,
     12,
     13,
+    14,
     3
    ],
    "goalieId": 3
@@ -404,7 +404,7 @@ window.TEAM_DATA = {
      "time": "07:58",
      "ours": false,
      "scorer": "ELLIOT B.",
-     "scorerId": 20,
+     "scorerId": 21,
      "number": 15,
      "assists": [],
      "pp": false,
@@ -416,17 +416,17 @@ window.TEAM_DATA = {
      "time": "03:13",
      "ours": false,
      "scorer": "ELLIOT B.",
-     "scorerId": 20,
+     "scorerId": 21,
      "number": 15,
      "assists": [
       {
        "name": "ADAM M.",
-       "id": 21,
+       "id": 22,
        "number": 25
       },
       {
        "name": "TRISTAN A.",
-       "id": 22,
+       "id": 23,
        "number": 23
       }
      ],
@@ -439,17 +439,17 @@ window.TEAM_DATA = {
      "time": "02:51",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 64,
      "assists": [
       {
        "name": "ELLIOT B.",
-       "id": 10,
+       "id": 11,
        "number": 59
       },
       {
        "name": "LOUKA EDWARD H.",
-       "id": 5,
+       "id": 6,
        "number": 47
       }
      ],
@@ -462,17 +462,17 @@ window.TEAM_DATA = {
      "time": "01:45",
      "ours": true,
      "scorer": "CHARLIE B.",
-     "scorerId": 4,
+     "scorerId": 5,
      "number": 45,
      "assists": [
       {
        "name": "HUGO B.",
-       "id": 12,
+       "id": 13,
        "number": 62
       },
       {
        "name": "MAYSON R.",
-       "id": 9,
+       "id": 10,
        "number": 68
       }
      ],
@@ -487,7 +487,7 @@ window.TEAM_DATA = {
      "time": "02:00",
      "ours": true,
      "player": "LOUKA EDWARD H.",
-     "playerId": 5,
+     "playerId": 6,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     },
@@ -496,7 +496,7 @@ window.TEAM_DATA = {
      "time": "08:04",
      "ours": true,
      "player": "LOUIS P.",
-     "playerId": 6,
+     "playerId": 7,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     },
@@ -505,7 +505,7 @@ window.TEAM_DATA = {
      "time": "03:17",
      "ours": false,
      "player": "ADAM M.",
-     "playerId": 21,
+     "playerId": 22,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     },
@@ -514,21 +514,21 @@ window.TEAM_DATA = {
      "time": "05:12",
      "ours": false,
      "player": "MAVRICK C.",
-     "playerId": 23,
+     "playerId": 24,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
     5,
     6,
     7,
     8,
-    10,
-    12,
-    13,
     9,
+    11,
+    13,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -563,12 +563,12 @@ window.TEAM_DATA = {
      "time": "07:44",
      "ours": false,
      "scorer": "ZACKARY M.",
-     "scorerId": 24,
+     "scorerId": 25,
      "number": 45,
      "assists": [
       {
        "name": "LOU T.",
-       "id": 25,
+       "id": 26,
        "number": 15
       }
      ],
@@ -581,7 +581,7 @@ window.TEAM_DATA = {
      "time": "07:22",
      "ours": false,
      "scorer": "LOGAN B.",
-     "scorerId": 26,
+     "scorerId": 27,
      "number": 50,
      "assists": [],
      "pp": false,
@@ -593,7 +593,7 @@ window.TEAM_DATA = {
      "time": "08:50",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [],
      "pp": false,
@@ -605,17 +605,17 @@ window.TEAM_DATA = {
      "time": "08:40",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 64,
      "assists": [
       {
        "name": "LÉO D.",
-       "id": 11,
+       "id": 12,
        "number": 61
       },
       {
        "name": "HUGO B.",
-       "id": 12,
+       "id": 13,
        "number": 62
       }
      ],
@@ -628,12 +628,12 @@ window.TEAM_DATA = {
      "time": "08:10",
      "ours": false,
      "scorer": "ALEXIS F.",
-     "scorerId": 27,
+     "scorerId": 28,
      "number": 13,
      "assists": [
       {
        "name": "BENJAMIN L.",
-       "id": 28,
+       "id": 29,
        "number": 90
       }
      ],
@@ -646,17 +646,17 @@ window.TEAM_DATA = {
      "time": "04:41",
      "ours": true,
      "scorer": "LOUKA EDWARD H.",
-     "scorerId": 5,
+     "scorerId": 6,
      "number": 47,
      "assists": [
       {
        "name": "LOUIS P.",
-       "id": 6,
+       "id": 7,
        "number": 48
       },
       {
        "name": "MAYSON R.",
-       "id": 9,
+       "id": 10,
        "number": 68
       }
      ],
@@ -669,12 +669,12 @@ window.TEAM_DATA = {
      "time": "06:28",
      "ours": false,
      "scorer": "ZACKARY M.",
-     "scorerId": 24,
+     "scorerId": 25,
      "number": 45,
      "assists": [
       {
        "name": "ROSALIE D.",
-       "id": 29,
+       "id": 30,
        "number": 37
       }
      ],
@@ -685,16 +685,16 @@ window.TEAM_DATA = {
    ],
    "penalties": [],
    "lineup": [
-    4,
     5,
     6,
     7,
     8,
-    10,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -729,12 +729,12 @@ window.TEAM_DATA = {
      "time": "04:30",
      "ours": true,
      "scorer": "LÉO D.",
-     "scorerId": 11,
+     "scorerId": 12,
      "number": 61,
      "assists": [
       {
        "name": "MAYSON R.",
-       "id": 9,
+       "id": 10,
        "number": 68
       }
      ],
@@ -747,12 +747,12 @@ window.TEAM_DATA = {
      "time": "08:00",
      "ours": false,
      "scorer": "SAMUEL L.",
-     "scorerId": 30,
+     "scorerId": 31,
      "number": 68,
      "assists": [
       {
        "name": "RAPHAEL F.",
-       "id": 31,
+       "id": 32,
        "number": 66
       }
      ],
@@ -765,12 +765,12 @@ window.TEAM_DATA = {
      "time": "03:14",
      "ours": false,
      "scorer": "WILLIAM M.",
-     "scorerId": 32,
+     "scorerId": 33,
      "number": 61,
      "assists": [
       {
        "name": "NATHAN M.",
-       "id": 33,
+       "id": 34,
        "number": 71
       }
      ],
@@ -785,21 +785,21 @@ window.TEAM_DATA = {
      "time": "00:37",
      "ours": true,
      "player": "ELLIOT B.",
-     "playerId": 10,
+     "playerId": 11,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
-    6,
+    5,
     7,
     8,
-    10,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -834,7 +834,7 @@ window.TEAM_DATA = {
      "time": "09:12",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [],
      "pp": false,
@@ -846,7 +846,7 @@ window.TEAM_DATA = {
      "time": "07:15",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [],
      "pp": false,
@@ -858,12 +858,12 @@ window.TEAM_DATA = {
      "time": "05:41",
      "ours": false,
      "scorer": "ANTHONY B.",
-     "scorerId": 34,
+     "scorerId": 35,
      "number": 85,
      "assists": [
       {
        "name": "JAX P.",
-       "id": 35,
+       "id": 36,
        "number": 65
       }
      ],
@@ -876,7 +876,7 @@ window.TEAM_DATA = {
      "time": "01:40",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [],
      "pp": false,
@@ -886,16 +886,16 @@ window.TEAM_DATA = {
    ],
    "penalties": [],
    "lineup": [
-    4,
     5,
     6,
     7,
     8,
-    10,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -930,7 +930,7 @@ window.TEAM_DATA = {
      "time": "04:17",
      "ours": true,
      "scorer": "MAYSON R.",
-     "scorerId": 9,
+     "scorerId": 10,
      "number": 58,
      "assists": [],
      "pp": false,
@@ -942,12 +942,12 @@ window.TEAM_DATA = {
      "time": "06:18",
      "ours": true,
      "scorer": "LÉO D.",
-     "scorerId": 11,
+     "scorerId": 12,
      "number": 61,
      "assists": [
       {
        "name": "MAYSON R.",
-       "id": 9,
+       "id": 10,
        "number": 58
       }
      ],
@@ -960,12 +960,12 @@ window.TEAM_DATA = {
      "time": "04:53",
      "ours": true,
      "scorer": "CHARLIE B.",
-     "scorerId": 4,
+     "scorerId": 5,
      "number": 45,
      "assists": [
       {
        "name": "LOUIS P.",
-       "id": 6,
+       "id": 7,
        "number": 48
       }
      ],
@@ -980,7 +980,7 @@ window.TEAM_DATA = {
      "time": "03:24",
      "ours": true,
      "player": "LOUIS P.",
-     "playerId": 6,
+     "playerId": 7,
      "infraction": "Obstruction",
      "duration": "Mineure"
     },
@@ -989,20 +989,20 @@ window.TEAM_DATA = {
      "time": "08:20",
      "ours": false,
      "player": "JOSHUA V.",
-     "playerId": 36,
+     "playerId": 37,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
-    6,
-    8,
+    5,
+    7,
     9,
     10,
     11,
     12,
     13,
+    14,
     3,
     2
    ],
@@ -1038,7 +1038,7 @@ window.TEAM_DATA = {
      "time": "06:45",
      "ours": false,
      "scorer": "ÉTIENNE B.",
-     "scorerId": 37,
+     "scorerId": 38,
      "number": 49,
      "assists": [],
      "pp": false,
@@ -1050,12 +1050,12 @@ window.TEAM_DATA = {
      "time": "04:56",
      "ours": false,
      "scorer": "ZACK L.",
-     "scorerId": 38,
+     "scorerId": 39,
      "number": 52,
      "assists": [
       {
        "name": "DANYLO D.",
-       "id": 39,
+       "id": 40,
        "number": 59
       }
      ],
@@ -1068,7 +1068,7 @@ window.TEAM_DATA = {
      "time": "01:53",
      "ours": true,
      "scorer": "ELLIOT B.",
-     "scorerId": 10,
+     "scorerId": 11,
      "number": 59,
      "assists": [],
      "pp": false,
@@ -1080,17 +1080,17 @@ window.TEAM_DATA = {
      "time": "08:54",
      "ours": false,
      "scorer": "ZACK L.",
-     "scorerId": 38,
+     "scorerId": 39,
      "number": 52,
      "assists": [
       {
        "name": "LEO F.",
-       "id": 40,
+       "id": 41,
        "number": 48
       },
       {
        "name": "CALEB C.",
-       "id": 41,
+       "id": 42,
        "number": 56
       }
      ],
@@ -1103,17 +1103,17 @@ window.TEAM_DATA = {
      "time": "06:11",
      "ours": true,
      "scorer": "LÉO D.",
-     "scorerId": 11,
+     "scorerId": 12,
      "number": 61,
      "assists": [
       {
        "name": "LOUKA EDWARD H.",
-       "id": 5,
+       "id": 6,
        "number": 47
       },
       {
        "name": "AXEL P.",
-       "id": 13,
+       "id": 14,
        "number": 64
       }
      ],
@@ -1126,12 +1126,12 @@ window.TEAM_DATA = {
      "time": "04:39",
      "ours": false,
      "scorer": "ALYA B.",
-     "scorerId": 42,
+     "scorerId": 43,
      "number": 54,
      "assists": [
       {
        "name": "ÉTIENNE B.",
-       "id": 37,
+       "id": 38,
        "number": 49
       }
      ],
@@ -1146,22 +1146,22 @@ window.TEAM_DATA = {
      "time": "05:49",
      "ours": true,
      "player": "IZAC N.",
-     "playerId": 7,
+     "playerId": 8,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
     5,
     6,
     7,
     8,
-    10,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -1196,17 +1196,17 @@ window.TEAM_DATA = {
      "time": "07:31",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 64,
      "assists": [
       {
        "name": "HUGO B.",
-       "id": 12,
+       "id": 13,
        "number": 62
       },
       {
        "name": "LOUKA EDWARD H.",
-       "id": 5,
+       "id": 6,
        "number": 47
       }
      ],
@@ -1219,12 +1219,12 @@ window.TEAM_DATA = {
      "time": "09:43",
      "ours": true,
      "scorer": "CHARLIE B.",
-     "scorerId": 4,
+     "scorerId": 5,
      "number": 45,
      "assists": [
       {
        "name": "HUGO B.",
-       "id": 12,
+       "id": 13,
        "number": 62
       }
      ],
@@ -1237,12 +1237,12 @@ window.TEAM_DATA = {
      "time": "09:05",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 64,
      "assists": [
       {
        "name": "ELLIOT B.",
-       "id": 10,
+       "id": 11,
        "number": 59
       }
      ],
@@ -1255,12 +1255,12 @@ window.TEAM_DATA = {
      "time": "06:18",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 64,
      "assists": [
       {
        "name": "ARNAUD D.",
-       "id": 8,
+       "id": 9,
        "number": 55
       }
      ],
@@ -1273,12 +1273,12 @@ window.TEAM_DATA = {
      "time": "05:25",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 64,
      "assists": [
       {
        "name": "CHARLIE B.",
-       "id": 4,
+       "id": 5,
        "number": 45
       }
      ],
@@ -1291,12 +1291,12 @@ window.TEAM_DATA = {
      "time": "00:47",
      "ours": true,
      "scorer": "HUGO B.",
-     "scorerId": 12,
+     "scorerId": 13,
      "number": 62,
      "assists": [
       {
        "name": "LOUKA EDWARD H.",
-       "id": 5,
+       "id": 6,
        "number": 47
       }
      ],
@@ -1309,7 +1309,7 @@ window.TEAM_DATA = {
      "time": "00:32",
      "ours": false,
      "scorer": "OLIVIER S.",
-     "scorerId": 43,
+     "scorerId": 44,
      "number": 23,
      "assists": [],
      "pp": false,
@@ -1321,17 +1321,17 @@ window.TEAM_DATA = {
      "time": "05:25",
      "ours": true,
      "scorer": "HUGO B.",
-     "scorerId": 12,
+     "scorerId": 13,
      "number": 62,
      "assists": [
       {
        "name": "LOUKA EDWARD H.",
-       "id": 5,
+       "id": 6,
        "number": 47
       },
       {
        "name": "CHARLIE B.",
-       "id": 4,
+       "id": 5,
        "number": 45
       }
      ],
@@ -1344,7 +1344,7 @@ window.TEAM_DATA = {
      "time": "05:16",
      "ours": true,
      "scorer": "LÉO D.",
-     "scorerId": 11,
+     "scorerId": 12,
      "number": 61,
      "assists": [],
      "pp": false,
@@ -1356,12 +1356,12 @@ window.TEAM_DATA = {
      "time": "04:30",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [
       {
        "name": "LÉO D.",
-       "id": 11,
+       "id": 12,
        "number": 61
       }
      ],
@@ -1374,12 +1374,12 @@ window.TEAM_DATA = {
      "time": "02:30",
      "ours": true,
      "scorer": "LOUKA EDWARD H.",
-     "scorerId": 5,
+     "scorerId": 6,
      "number": 47,
      "assists": [
       {
        "name": "AXEL P.",
-       "id": 13,
+       "id": 14,
        "number": 64
       }
      ],
@@ -1394,7 +1394,7 @@ window.TEAM_DATA = {
      "time": "08:25",
      "ours": true,
      "player": "CHARLIE B.",
-     "playerId": 4,
+     "playerId": 5,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     },
@@ -1403,21 +1403,21 @@ window.TEAM_DATA = {
      "time": "02:37",
      "ours": false,
      "player": "BENJAMIN N.",
-     "playerId": 44,
+     "playerId": 45,
      "infraction": "Donner un double échec",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
     5,
     6,
-    8,
-    10,
+    7,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -1452,12 +1452,12 @@ window.TEAM_DATA = {
      "time": "09:24",
      "ours": false,
      "scorer": "OLIVIER A.",
-     "scorerId": 45,
+     "scorerId": 46,
      "number": 62,
      "assists": [
       {
        "name": "EMMA D.",
-       "id": 46,
+       "id": 47,
        "number": 66
       }
      ],
@@ -1470,12 +1470,12 @@ window.TEAM_DATA = {
      "time": "07:42",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [
       {
        "name": "LÉO D.",
-       "id": 11,
+       "id": 12,
        "number": 61
       }
      ],
@@ -1488,12 +1488,12 @@ window.TEAM_DATA = {
      "time": "06:52",
      "ours": true,
      "scorer": "HUGO B.",
-     "scorerId": 12,
+     "scorerId": 13,
      "number": 62,
      "assists": [
       {
        "name": "AXEL P.",
-       "id": 13,
+       "id": 14,
        "number": 64
       }
      ],
@@ -1506,12 +1506,12 @@ window.TEAM_DATA = {
      "time": "04:26",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [
       {
        "name": "LOUKA EDWARD H.",
-       "id": 5,
+       "id": 6,
        "number": 47
       }
      ],
@@ -1524,7 +1524,7 @@ window.TEAM_DATA = {
      "time": "00:23",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 64,
      "assists": [],
      "pp": false,
@@ -1536,12 +1536,12 @@ window.TEAM_DATA = {
      "time": "05:00",
      "ours": true,
      "scorer": "HUGO B.",
-     "scorerId": 12,
+     "scorerId": 13,
      "number": 62,
      "assists": [
       {
        "name": "LOUIS P.",
-       "id": 6,
+       "id": 7,
        "number": 48
       }
      ],
@@ -1554,7 +1554,7 @@ window.TEAM_DATA = {
      "time": "04:41",
      "ours": false,
      "scorer": "CLÉMENT H.",
-     "scorerId": 47,
+     "scorerId": 48,
      "number": 47,
      "assists": [],
      "pp": false,
@@ -1566,7 +1566,7 @@ window.TEAM_DATA = {
      "time": "02:26",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 64,
      "assists": [],
      "pp": false,
@@ -1578,7 +1578,7 @@ window.TEAM_DATA = {
      "time": "09:41",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [],
      "pp": false,
@@ -1590,7 +1590,7 @@ window.TEAM_DATA = {
      "time": "00:15",
      "ours": true,
      "scorer": "ELLIOT B.",
-     "scorerId": 10,
+     "scorerId": 11,
      "number": 59,
      "assists": [],
      "pp": false,
@@ -1604,7 +1604,7 @@ window.TEAM_DATA = {
      "time": "07:31",
      "ours": true,
      "player": "ELLIOT B.",
-     "playerId": 10,
+     "playerId": 11,
      "infraction": "Donner un double échec",
      "duration": "Mineure"
     },
@@ -1613,21 +1613,21 @@ window.TEAM_DATA = {
      "time": "06:40",
      "ours": false,
      "player": "CLÉMENT H.",
-     "playerId": 47,
+     "playerId": 48,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
     5,
     6,
-    8,
-    10,
+    7,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -1662,12 +1662,12 @@ window.TEAM_DATA = {
      "time": "00:15",
      "ours": true,
      "scorer": "LÉO D.",
-     "scorerId": 11,
+     "scorerId": 12,
      "number": 61,
      "assists": [
       {
        "name": "LOUKA EDWARD H.",
-       "id": 5,
+       "id": 6,
        "number": 47
       }
      ],
@@ -1680,7 +1680,7 @@ window.TEAM_DATA = {
      "time": "06:07",
      "ours": true,
      "scorer": "LOUKA EDWARD H.",
-     "scorerId": 5,
+     "scorerId": 6,
      "number": 47,
      "assists": [],
      "pp": false,
@@ -1692,12 +1692,12 @@ window.TEAM_DATA = {
      "time": "03:31",
      "ours": false,
      "scorer": "ZACK H.",
-     "scorerId": 48,
+     "scorerId": 49,
      "number": 22,
      "assists": [
       {
        "name": "XAVIER D.",
-       "id": 49,
+       "id": 50,
        "number": 33
       }
      ],
@@ -1710,12 +1710,12 @@ window.TEAM_DATA = {
      "time": "00:11",
      "ours": true,
      "scorer": "MAYSON R.",
-     "scorerId": 9,
+     "scorerId": 10,
      "number": 68,
      "assists": [
       {
        "name": "LOUKA EDWARD H.",
-       "id": 5,
+       "id": 6,
        "number": 47
       }
      ],
@@ -1730,7 +1730,7 @@ window.TEAM_DATA = {
      "time": "08:02",
      "ours": false,
      "player": "XAVIER D.",
-     "playerId": 49,
+     "playerId": 50,
      "infraction": "Accrocher",
      "duration": "Mineure"
     },
@@ -1739,22 +1739,22 @@ window.TEAM_DATA = {
      "time": "10:11",
      "ours": true,
      "player": "LÉO D.",
-     "playerId": 11,
+     "playerId": 12,
      "infraction": "Darder",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
     5,
     6,
     7,
     8,
-    10,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -1789,12 +1789,12 @@ window.TEAM_DATA = {
      "time": "08:06",
      "ours": false,
      "scorer": "THOMAS B.",
-     "scorerId": 50,
+     "scorerId": 51,
      "number": 99,
      "assists": [
       {
        "name": "GABRIEL G.",
-       "id": 51,
+       "id": 52,
        "number": 15
       }
      ],
@@ -1807,12 +1807,12 @@ window.TEAM_DATA = {
      "time": "03:31",
      "ours": false,
      "scorer": "NATHAN S.",
-     "scorerId": 52,
+     "scorerId": 53,
      "number": 77,
      "assists": [
       {
        "name": "MILAN S.",
-       "id": 53,
+       "id": 54,
        "number": 87
       }
      ],
@@ -1825,7 +1825,7 @@ window.TEAM_DATA = {
      "time": "07:17",
      "ours": true,
      "scorer": "ARNAUD D.",
-     "scorerId": 8,
+     "scorerId": 9,
      "number": 55,
      "assists": [],
      "pp": false,
@@ -1837,7 +1837,7 @@ window.TEAM_DATA = {
      "time": "04:08",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [],
      "pp": false,
@@ -1849,7 +1849,7 @@ window.TEAM_DATA = {
      "time": "02:22",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 64,
      "assists": [],
      "pp": false,
@@ -1863,7 +1863,7 @@ window.TEAM_DATA = {
      "time": "06:51",
      "ours": false,
      "player": "RAPHAEL C.",
-     "playerId": 54,
+     "playerId": 55,
      "infraction": "Coup de bâton",
      "duration": "Mineure"
     },
@@ -1872,7 +1872,7 @@ window.TEAM_DATA = {
      "time": "05:18",
      "ours": true,
      "player": "CHARLIE B.",
-     "playerId": 4,
+     "playerId": 5,
      "infraction": "Obstruction",
      "duration": "Mineure"
     },
@@ -1881,7 +1881,7 @@ window.TEAM_DATA = {
      "time": "01:53",
      "ours": false,
      "player": "ANTHONY P.",
-     "playerId": 55,
+     "playerId": 56,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     },
@@ -1890,22 +1890,22 @@ window.TEAM_DATA = {
      "time": "00:51",
      "ours": true,
      "player": "CHARLIE B.",
-     "playerId": 4,
+     "playerId": 5,
      "infraction": "Trop de joueurs sur la patinoire",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
     5,
     6,
     7,
     8,
-    10,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -1940,7 +1940,7 @@ window.TEAM_DATA = {
      "time": "08:27",
      "ours": false,
      "scorer": "ELIOTT B.",
-     "scorerId": 56,
+     "scorerId": 57,
      "number": 97,
      "assists": [],
      "pp": false,
@@ -1952,7 +1952,7 @@ window.TEAM_DATA = {
      "time": "07:47",
      "ours": false,
      "scorer": "TYLER C.",
-     "scorerId": 57,
+     "scorerId": 58,
      "number": 11,
      "assists": [],
      "pp": false,
@@ -1964,7 +1964,7 @@ window.TEAM_DATA = {
      "time": "05:10",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [],
      "pp": false,
@@ -1976,7 +1976,7 @@ window.TEAM_DATA = {
      "time": "01:22",
      "ours": false,
      "scorer": "JAX L.",
-     "scorerId": 58,
+     "scorerId": 59,
      "number": 9,
      "assists": [],
      "pp": false,
@@ -1988,7 +1988,7 @@ window.TEAM_DATA = {
      "time": "11:41",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [],
      "pp": false,
@@ -2000,17 +2000,17 @@ window.TEAM_DATA = {
      "time": "11:28",
      "ours": false,
      "scorer": "HENDRICK S.",
-     "scorerId": 59,
+     "scorerId": 60,
      "number": 99,
      "assists": [
       {
        "name": "JAX L.",
-       "id": 58,
+       "id": 59,
        "number": 9
       },
       {
        "name": "ETHAN B.",
-       "id": 60,
+       "id": 61,
        "number": 88
       }
      ],
@@ -2023,7 +2023,7 @@ window.TEAM_DATA = {
      "time": "06:36",
      "ours": false,
      "scorer": "CHARLES-EMILE F.",
-     "scorerId": 61,
+     "scorerId": 62,
      "number": 8,
      "assists": [],
      "pp": false,
@@ -2035,12 +2035,12 @@ window.TEAM_DATA = {
      "time": "03:00",
      "ours": true,
      "scorer": "MAYSON R.",
-     "scorerId": 9,
+     "scorerId": 10,
      "number": 68,
      "assists": [
       {
        "name": "LÉO D.",
-       "id": 11,
+       "id": 12,
        "number": 61
       }
      ],
@@ -2053,12 +2053,12 @@ window.TEAM_DATA = {
      "time": "02:38",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [
       {
        "name": "LÉO D.",
-       "id": 11,
+       "id": 12,
        "number": 61
       }
      ],
@@ -2073,7 +2073,7 @@ window.TEAM_DATA = {
      "time": "04:19",
      "ours": false,
      "player": "TYLER C.",
-     "playerId": 57,
+     "playerId": 58,
      "infraction": "Donner un double échec",
      "duration": "Mineure"
     },
@@ -2082,22 +2082,22 @@ window.TEAM_DATA = {
      "time": "05:16",
      "ours": false,
      "player": "MAYSON B.",
-     "playerId": 62,
+     "playerId": 63,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
     5,
     6,
     7,
     8,
-    10,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -2132,7 +2132,7 @@ window.TEAM_DATA = {
      "time": "06:08",
      "ours": false,
      "scorer": "NATHAN J.",
-     "scorerId": 63,
+     "scorerId": 64,
      "number": 17,
      "assists": [],
      "pp": false,
@@ -2144,7 +2144,7 @@ window.TEAM_DATA = {
      "time": "00:04",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 64,
      "assists": [],
      "pp": false,
@@ -2156,7 +2156,7 @@ window.TEAM_DATA = {
      "time": "00:59",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [],
      "pp": false,
@@ -2168,7 +2168,7 @@ window.TEAM_DATA = {
      "time": "07:52",
      "ours": true,
      "scorer": "LOUKA EDWARD H.",
-     "scorerId": 5,
+     "scorerId": 6,
      "number": 47,
      "assists": [],
      "pp": false,
@@ -2180,7 +2180,7 @@ window.TEAM_DATA = {
      "time": "06:32",
      "ours": false,
      "scorer": "ELLIOT B.",
-     "scorerId": 20,
+     "scorerId": 21,
      "number": 15,
      "assists": [],
      "pp": false,
@@ -2192,12 +2192,12 @@ window.TEAM_DATA = {
      "time": "06:05",
      "ours": true,
      "scorer": "ELLIOT B.",
-     "scorerId": 10,
+     "scorerId": 11,
      "number": 59,
      "assists": [
       {
        "name": "LOUKA EDWARD H.",
-       "id": 5,
+       "id": 6,
        "number": 47
       }
      ],
@@ -2210,12 +2210,12 @@ window.TEAM_DATA = {
      "time": "05:28",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [
       {
        "name": "MAYSON R.",
-       "id": 9,
+       "id": 10,
        "number": 68
       }
      ],
@@ -2230,7 +2230,7 @@ window.TEAM_DATA = {
      "time": "06:52",
      "ours": true,
      "player": "HUGO B.",
-     "playerId": 12,
+     "playerId": 13,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     },
@@ -2239,21 +2239,21 @@ window.TEAM_DATA = {
      "time": "00:30",
      "ours": false,
      "player": "NATHAN J.",
-     "playerId": 63,
+     "playerId": 64,
      "infraction": "Obstruction",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
     5,
     6,
-    8,
-    10,
+    7,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -2288,12 +2288,12 @@ window.TEAM_DATA = {
      "time": "00:29",
      "ours": true,
      "scorer": "LÉO D.",
-     "scorerId": 11,
+     "scorerId": 12,
      "number": 61,
      "assists": [
       {
        "name": "LOUIS P.",
-       "id": 6,
+       "id": 7,
        "number": 48
       }
      ],
@@ -2306,12 +2306,12 @@ window.TEAM_DATA = {
      "time": "06:40",
      "ours": false,
      "scorer": "JUSTIN P.",
-     "scorerId": 64,
+     "scorerId": 65,
      "number": 90,
      "assists": [
       {
        "name": "CHARLES B.",
-       "id": 65,
+       "id": 66,
        "number": 64
       }
      ],
@@ -2324,12 +2324,12 @@ window.TEAM_DATA = {
      "time": "04:08",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 64,
      "assists": [
       {
        "name": "LÉO D.",
-       "id": 11,
+       "id": 12,
        "number": 61
       }
      ],
@@ -2342,12 +2342,12 @@ window.TEAM_DATA = {
      "time": "01:14",
      "ours": false,
      "scorer": "JACOB M.",
-     "scorerId": 66,
+     "scorerId": 67,
      "number": 61,
      "assists": [
       {
        "name": "JUSTIN P.",
-       "id": 64,
+       "id": 65,
        "number": 90
       }
      ],
@@ -2360,7 +2360,7 @@ window.TEAM_DATA = {
      "time": "00:30",
      "ours": true,
      "scorer": "MAYSON R.",
-     "scorerId": 9,
+     "scorerId": 10,
      "number": 68,
      "assists": [],
      "pp": true,
@@ -2372,17 +2372,17 @@ window.TEAM_DATA = {
      "time": "09:12",
      "ours": true,
      "scorer": "LÉO D.",
-     "scorerId": 11,
+     "scorerId": 12,
      "number": 61,
      "assists": [
       {
        "name": "ARNAUD D.",
-       "id": 8,
+       "id": 9,
        "number": 55
       },
       {
        "name": "LOUIS P.",
-       "id": 6,
+       "id": 7,
        "number": 48
       }
      ],
@@ -2395,12 +2395,12 @@ window.TEAM_DATA = {
      "time": "06:22",
      "ours": false,
      "scorer": "EVAN T.",
-     "scorerId": 67,
+     "scorerId": 68,
      "number": 13,
      "assists": [
       {
        "name": "MARC-EDOUARD T.",
-       "id": 68,
+       "id": 69,
        "number": 19
       }
      ],
@@ -2415,7 +2415,7 @@ window.TEAM_DATA = {
      "time": "03:20",
      "ours": true,
      "player": "LOUIS P.",
-     "playerId": 6,
+     "playerId": 7,
      "infraction": "Obstruction",
      "duration": "Mineure"
     },
@@ -2424,7 +2424,7 @@ window.TEAM_DATA = {
      "time": "05:20",
      "ours": false,
      "player": "JOSH P.",
-     "playerId": 69,
+     "playerId": 70,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     },
@@ -2433,7 +2433,7 @@ window.TEAM_DATA = {
      "time": "00:46",
      "ours": false,
      "player": "JOSH P.",
-     "playerId": 69,
+     "playerId": 70,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     },
@@ -2442,7 +2442,7 @@ window.TEAM_DATA = {
      "time": "05:35",
      "ours": false,
      "player": "JAMES-JULIUS C.",
-     "playerId": 70,
+     "playerId": 71,
      "infraction": "Mise en échec corporelle",
      "duration": "Mineure"
     },
@@ -2451,22 +2451,22 @@ window.TEAM_DATA = {
      "time": "04:05",
      "ours": false,
      "player": "ZACK C.",
-     "playerId": 71,
+     "playerId": 72,
      "infraction": "Retenir",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
     5,
     6,
     7,
     8,
-    10,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -2501,17 +2501,17 @@ window.TEAM_DATA = {
      "time": "04:21",
      "ours": true,
      "scorer": "AXEL P.",
-     "scorerId": 13,
+     "scorerId": 14,
      "number": 64,
      "assists": [
       {
        "name": "LÉO D.",
-       "id": 11,
+       "id": 12,
        "number": 61
       },
       {
        "name": "LOUIS P.",
-       "id": 6,
+       "id": 7,
        "number": 48
       }
      ],
@@ -2524,12 +2524,12 @@ window.TEAM_DATA = {
      "time": "09:39",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [
       {
        "name": "AXEL P.",
-       "id": 13,
+       "id": 14,
        "number": 64
       }
      ],
@@ -2542,12 +2542,12 @@ window.TEAM_DATA = {
      "time": "00:55",
      "ours": false,
      "scorer": "VICTOR B.",
-     "scorerId": 72,
+     "scorerId": 73,
      "number": 49,
      "assists": [
       {
        "name": "RAPHAEL G.",
-       "id": 73,
+       "id": 74,
        "number": 59
       }
      ],
@@ -2560,17 +2560,17 @@ window.TEAM_DATA = {
      "time": "06:06",
      "ours": true,
      "scorer": "LÉO D.",
-     "scorerId": 11,
+     "scorerId": 12,
      "number": 61,
      "assists": [
       {
        "name": "AXEL P.",
-       "id": 13,
+       "id": 14,
        "number": 64
       },
       {
        "name": "CHARLIE B.",
-       "id": 4,
+       "id": 5,
        "number": 45
       }
      ],
@@ -2585,7 +2585,7 @@ window.TEAM_DATA = {
      "time": "04:54",
      "ours": false,
      "player": "TAYLOR L.",
-     "playerId": 74,
+     "playerId": 75,
      "infraction": "Mise en échec corporelle",
      "duration": "Mineure"
     },
@@ -2594,7 +2594,7 @@ window.TEAM_DATA = {
      "time": "02:31",
      "ours": true,
      "player": "LOUKA EDWARD H.",
-     "playerId": 5,
+     "playerId": 6,
      "infraction": "Coup de bâton",
      "duration": "Mineure"
     },
@@ -2603,22 +2603,22 @@ window.TEAM_DATA = {
      "time": "01:26",
      "ours": false,
      "player": "TAYLOR L.",
-     "playerId": 74,
+     "playerId": 75,
      "infraction": "Accrocher",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    4,
     5,
     6,
     7,
     8,
-    10,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -2653,7 +2653,7 @@ window.TEAM_DATA = {
      "time": "08:01",
      "ours": false,
      "scorer": "RAPHAEL R.",
-     "scorerId": 75,
+     "scorerId": 76,
      "number": 27,
      "assists": [],
      "pp": false,
@@ -2665,12 +2665,12 @@ window.TEAM_DATA = {
      "time": "04:43",
      "ours": true,
      "scorer": "LOUIS P.",
-     "scorerId": 6,
+     "scorerId": 7,
      "number": 48,
      "assists": [
       {
        "name": "ELLIOT B.",
-       "id": 10,
+       "id": 11,
        "number": 59
       }
      ],
@@ -2685,7 +2685,7 @@ window.TEAM_DATA = {
      "time": "07:03",
      "ours": true,
      "player": "ARNAUD D.",
-     "playerId": 8,
+     "playerId": 9,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     },
@@ -2694,7 +2694,7 @@ window.TEAM_DATA = {
      "time": "08:29",
      "ours": true,
      "player": "LOUKA EDWARD H.",
-     "playerId": 5,
+     "playerId": 6,
      "infraction": "Donner de la bande",
      "duration": "Mineure"
     },
@@ -2703,7 +2703,7 @@ window.TEAM_DATA = {
      "time": "07:02",
      "ours": false,
      "player": "RAPHAEL R.",
-     "playerId": 75,
+     "playerId": 76,
      "infraction": "Trop de joueurs sur la patinoire",
      "duration": "Mineure"
     },
@@ -2712,21 +2712,21 @@ window.TEAM_DATA = {
      "time": "03:25",
      "ours": false,
      "player": "ARTHUR T.",
-     "playerId": 76,
+     "playerId": 77,
      "infraction": "Faire trébucher",
      "duration": "Mineure"
     }
    ],
    "lineup": [
-    5,
     6,
     7,
     8,
-    10,
+    9,
     11,
     12,
     13,
-    9,
+    14,
+    10,
     3
    ],
    "goalieId": 3
@@ -2745,7 +2745,176 @@ window.TEAM_DATA = {
    "scheduleType": "Saison",
    "venue": "Colisée Cardin (Glace 1) – Sorel-Tracy",
    "status": "Active",
-   "played": false
+   "played": true,
+   "goalsFor": 1,
+   "goalsAgainst": 7,
+   "result": "D",
+   "winLossType": "regulation",
+   "pim": 0,
+   "ppg": 0,
+   "ppo": 2,
+   "oppPpg": 0,
+   "oppPpo": 0,
+   "goals": [
+    {
+     "period": "1",
+     "time": "06:50",
+     "ours": false,
+     "scorer": "ROBIN S.",
+     "scorerId": 78,
+     "number": 93,
+     "assists": [
+      {
+       "name": "ÉMILE C.",
+       "id": 79,
+       "number": 47
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "1",
+     "time": "04:54",
+     "ours": false,
+     "scorer": "NOLAN G.",
+     "scorerId": 80,
+     "number": 98,
+     "assists": [],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "09:14",
+     "ours": false,
+     "scorer": "ÉMILE C.",
+     "scorerId": 79,
+     "number": 47,
+     "assists": [],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "06:37",
+     "ours": false,
+     "scorer": "ÉMILE C.",
+     "scorerId": 79,
+     "number": 47,
+     "assists": [],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "03:54",
+     "ours": false,
+     "scorer": "LOGAN C.",
+     "scorerId": 81,
+     "number": 53,
+     "assists": [
+      {
+       "name": "LÉONARD B.",
+       "id": 82,
+       "number": 69
+      },
+      {
+       "name": "NOLAN G.",
+       "id": 80,
+       "number": 98
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "01:18",
+     "ours": false,
+     "scorer": "NOLAN G.",
+     "scorerId": 80,
+     "number": 98,
+     "assists": [],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "3",
+     "time": "03:08",
+     "ours": true,
+     "scorer": "AXEL P.",
+     "scorerId": 14,
+     "number": 64,
+     "assists": [
+      {
+       "name": "MILAN D.",
+       "id": 4,
+       "number": 44
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "3",
+     "time": "02:20",
+     "ours": false,
+     "scorer": "LOGAN C.",
+     "scorerId": 81,
+     "number": 53,
+     "assists": [
+      {
+       "name": "MAVRICK G.",
+       "id": 83,
+       "number": 81
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    }
+   ],
+   "penalties": [
+    {
+     "period": "2",
+     "time": "02:30",
+     "ours": false,
+     "player": "LOGAN C.",
+     "playerId": 81,
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "08:09",
+     "ours": false,
+     "player": "THÉO J.",
+     "playerId": 84,
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
+    }
+   ],
+   "lineup": [
+    7,
+    9,
+    11,
+    12,
+    13,
+    14,
+    3,
+    1,
+    2,
+    4
+   ],
+   "goalieId": 3
   },
   {
    "id": 1041159,
@@ -2960,6 +3129,17 @@ window.TEAM_DATA = {
   },
   {
    "id": 4,
+   "name": "MILAN D.",
+   "number": 44,
+   "positions": [
+    "F"
+   ],
+   "affiliate": true,
+   "captain": false,
+   "alternate": false
+  },
+  {
+   "id": 5,
    "name": "CHARLIE B.",
    "number": 45,
    "positions": [
@@ -2970,7 +3150,7 @@ window.TEAM_DATA = {
    "alternate": false
   },
   {
-   "id": 5,
+   "id": 6,
    "name": "LOUKA EDWARD H.",
    "number": 47,
    "positions": [
@@ -2981,7 +3161,7 @@ window.TEAM_DATA = {
    "alternate": false
   },
   {
-   "id": 6,
+   "id": 7,
    "name": "LOUIS P.",
    "number": 48,
    "positions": [
@@ -2992,7 +3172,7 @@ window.TEAM_DATA = {
    "alternate": false
   },
   {
-   "id": 7,
+   "id": 8,
    "name": "IZAC N.",
    "number": 52,
    "positions": [
@@ -3003,7 +3183,7 @@ window.TEAM_DATA = {
    "alternate": false
   },
   {
-   "id": 8,
+   "id": 9,
    "name": "ARNAUD D.",
    "number": 55,
    "positions": [
@@ -3014,7 +3194,7 @@ window.TEAM_DATA = {
    "alternate": false
   },
   {
-   "id": 9,
+   "id": 10,
    "name": "MAYSON R.",
    "number": 58,
    "positions": [
@@ -3026,7 +3206,7 @@ window.TEAM_DATA = {
    "alternate": false
   },
   {
-   "id": 10,
+   "id": 11,
    "name": "ELLIOT B.",
    "number": 59,
    "positions": [
@@ -3037,7 +3217,7 @@ window.TEAM_DATA = {
    "alternate": false
   },
   {
-   "id": 11,
+   "id": 12,
    "name": "LÉO D.",
    "number": 61,
    "positions": [
@@ -3048,7 +3228,7 @@ window.TEAM_DATA = {
    "alternate": false
   },
   {
-   "id": 12,
+   "id": 13,
    "name": "HUGO B.",
    "number": 62,
    "positions": [
@@ -3060,7 +3240,7 @@ window.TEAM_DATA = {
    "alternate": false
   },
   {
-   "id": 13,
+   "id": 14,
    "name": "AXEL P.",
    "number": 85,
    "positions": [
@@ -3572,24 +3752,45 @@ window.TEAM_DATA = {
      "teamId": 182229,
      "team": "RAPIDES 2 CHAMBLY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
+     "gp": 4,
+     "w": 1,
+     "l": 1,
+     "t": 2,
+     "pts": 8,
+     "gf": 11,
+     "ga": 11,
+     "diff": 0,
+     "pim": 2,
+     "ppPct": 0,
+     "pkPct": 100,
+     "ppFraction": "0/5",
+     "pkFraction": "1/1",
+     "sportsmanship": 4,
+     "pointsPct": 0.667
+    },
+    {
+     "rank": 2,
+     "teamId": 182223,
+     "team": "BLITZ 1 VARENNES",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
      "gp": 3,
      "w": 1,
      "l": 1,
      "t": 1,
      "pts": 6,
-     "gf": 9,
-     "ga": 9,
-     "diff": 0,
-     "pim": 2,
+     "gf": 7,
+     "ga": 10,
+     "diff": -3,
+     "pim": 6,
      "ppPct": 0,
      "pkPct": 100,
-     "ppFraction": "0/3",
-     "pkFraction": "1/1",
+     "ppFraction": "0/5",
+     "pkFraction": "3/3",
      "sportsmanship": 3,
      "pointsPct": 0.667
     },
     {
-     "rank": 2,
+     "rank": 3,
      "teamId": 182230,
      "team": "RAPIDES 1 CHAMBLY",
      "logo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
@@ -3610,28 +3811,28 @@ window.TEAM_DATA = {
      "pointsPct": 0.833
     },
     {
-     "rank": 3,
-     "teamId": 182223,
-     "team": "BLITZ 1 VARENNES",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
+     "rank": 4,
+     "teamId": 182255,
+     "team": "MARINIERS 1 SOREL-TRACY",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
      "gp": 2,
      "w": 1,
      "l": 0,
      "t": 1,
      "pts": 5,
-     "gf": 6,
+     "gf": 9,
      "ga": 3,
-     "diff": 3,
+     "diff": 6,
      "pim": 6,
      "ppPct": 0,
      "pkPct": 100,
-     "ppFraction": "0/3",
+     "ppFraction": "0/0",
      "pkFraction": "3/3",
      "sportsmanship": 2,
      "pointsPct": 0.833
     },
     {
-     "rank": 4,
+     "rank": 5,
      "teamId": 182213,
      "team": "PRÉDATEURS 1 VALLÉE RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1ef21c90-2d9d-63e2-acad-02278fe9e5d9/logos/1ef21c90-2d83-617c-ae09-02278fe9e5d9.jpeg",
@@ -3652,7 +3853,28 @@ window.TEAM_DATA = {
      "pointsPct": 0.667
     },
     {
-     "rank": 5,
+     "rank": 6,
+     "teamId": 182219,
+     "team": "MOUSQUETAIRES 1 ST-HYACINTHE",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
+     "gp": 2,
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pts": 4,
+     "gf": 7,
+     "ga": 7,
+     "diff": 0,
+     "pim": 4,
+     "ppPct": 0,
+     "pkPct": 100,
+     "ppFraction": "0/1",
+     "pkFraction": "2/2",
+     "sportsmanship": 2,
+     "pointsPct": 0.667
+    },
+    {
+     "rank": 7,
      "teamId": 182211,
      "team": "SEIGNEURS 1 BOUCHERVILLE",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-8946-6f18-a81f-06ba8f7ba4e0/logos/1ebc017d-45ea-649a-a263-06213da53fb2.png",
@@ -3673,7 +3895,28 @@ window.TEAM_DATA = {
      "pointsPct": 0.667
     },
     {
-     "rank": 6,
+     "rank": 8,
+     "teamId": 182210,
+     "team": "SEIGNEURS 2 BOUCHERVILLE",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-8946-6f18-a81f-06ba8f7ba4e0/logos/1ebc017d-45ea-649a-a263-06213da53fb2.png",
+     "gp": 3,
+     "w": 0,
+     "l": 2,
+     "t": 1,
+     "pts": 4,
+     "gf": 3,
+     "ga": 9,
+     "diff": -6,
+     "pim": 14,
+     "ppPct": 0,
+     "pkPct": 85.71,
+     "ppFraction": "0/3",
+     "pkFraction": "6/7",
+     "sportsmanship": 3,
+     "pointsPct": 0.444
+    },
+    {
+     "rank": 9,
      "teamId": 189806,
      "team": "RAPIDES 3 CHAMBLY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
@@ -3694,28 +3937,28 @@ window.TEAM_DATA = {
      "pointsPct": 1
     },
     {
-     "rank": 7,
+     "rank": 10,
      "teamId": 182217,
      "team": "BLITZ 2 VARENNES",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
-     "l": 0,
+     "l": 1,
      "t": 1,
-     "pts": 2,
-     "gf": 1,
-     "ga": 1,
-     "diff": 0,
-     "pim": 2,
+     "pts": 3,
+     "gf": 3,
+     "ga": 6,
+     "diff": -3,
+     "pim": 4,
      "ppPct": 0,
      "pkPct": 100,
-     "ppFraction": "0/1",
-     "pkFraction": "1/1",
-     "sportsmanship": 1,
-     "pointsPct": 0.667
+     "ppFraction": "0/2",
+     "pkFraction": "2/2",
+     "sportsmanship": 2,
+     "pointsPct": 0.5
     },
     {
-     "rank": 7,
+     "rank": 11,
      "teamId": 215759,
      "team": "PRÉDATEURS 4 VALLÉE RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f1a23fd-dfd7-6e94-b2bf-06262b6b783d/logos/small/1f1a2401-c0a3-60b0-9da5-06359e8128b5.png",
@@ -3734,69 +3977,6 @@ window.TEAM_DATA = {
      "pkFraction": "1/1",
      "sportsmanship": 1,
      "pointsPct": 0.667
-    },
-    {
-     "rank": 9,
-     "teamId": 182255,
-     "team": "MARINIERS 1 SOREL-TRACY",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
-     "gp": 1,
-     "w": 0,
-     "l": 0,
-     "t": 1,
-     "pts": 2,
-     "gf": 2,
-     "ga": 2,
-     "diff": 0,
-     "pim": 2,
-     "ppPct": 0,
-     "pkPct": 100,
-     "ppFraction": "0/0",
-     "pkFraction": "1/1",
-     "sportsmanship": 1,
-     "pointsPct": 0.667
-    },
-    {
-     "rank": 10,
-     "teamId": 182210,
-     "team": "SEIGNEURS 2 BOUCHERVILLE",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-8946-6f18-a81f-06ba8f7ba4e0/logos/1ebc017d-45ea-649a-a263-06213da53fb2.png",
-     "gp": 2,
-     "w": 0,
-     "l": 2,
-     "t": 0,
-     "pts": 2,
-     "gf": 1,
-     "ga": 7,
-     "diff": -6,
-     "pim": 10,
-     "ppPct": 0,
-     "pkPct": 80,
-     "ppFraction": "0/3",
-     "pkFraction": "4/5",
-     "sportsmanship": 2,
-     "pointsPct": 0.333
-    },
-    {
-     "rank": 11,
-     "teamId": 182219,
-     "team": "MOUSQUETAIRES 1 ST-HYACINTHE",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
-     "gp": 1,
-     "w": 0,
-     "l": 1,
-     "t": 0,
-     "pts": 1,
-     "gf": 2,
-     "ga": 5,
-     "diff": -3,
-     "pim": 2,
-     "ppPct": 0,
-     "pkPct": 100,
-     "ppFraction": "0/0",
-     "pkFraction": "1/1",
-     "sportsmanship": 1,
-     "pointsPct": 0.333
     },
     {
      "rank": 12,
@@ -3830,7 +4010,6 @@ window.TEAM_DATA = {
   182217,
   182225,
   182230,
-  182255,
   182309,
   189806,
   212517,
