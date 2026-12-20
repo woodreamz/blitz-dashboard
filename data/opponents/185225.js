@@ -3,16 +3,16 @@
  "id": 185225,
  "name": "SELECTS 2 COLLEGE FRANCAIS",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1f076c47-5099-647e-b719-02338d534395/logos/small/1f077961-9b77-6df2-9eac-0207247345f5.jpg",
- "generatedAt": "2026-12-20T13:09-05:00",
- "gp": 14,
- "gf": 41,
- "ga": 68,
- "pim": 115,
+ "generatedAt": "2026-12-20T15:38-05:00",
+ "gp": 15,
+ "gf": 45,
+ "ga": 70,
+ "pim": 119,
  "ppg": 11,
  "ppo": 49,
- "oppPpg": 12,
+ "oppPpg": 13,
  "oppPpo": 38,
- "w": 4,
+ "w": 5,
  "l": 9,
  "t": 1,
  "periods": [
@@ -23,12 +23,12 @@
   },
   {
    "period": "2",
-   "gf": 14,
-   "ga": 24
+   "gf": 15,
+   "ga": 26
   },
   {
    "period": "3",
-   "gf": 15,
+   "gf": 18,
    "ga": 27
   }
  ],
@@ -39,7 +39,7 @@
    "t": 0
   },
   "firstAgainst": {
-   "w": 0,
+   "w": 1,
    "l": 8,
    "t": 1
   },
@@ -54,20 +54,12 @@
    "t": 0
   },
   "trailAfter2": {
-   "w": 0,
+   "w": 1,
    "l": 9,
    "t": 1
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-21",
-   "home": false,
-   "opponent": "GRIFFON 3 RICHELIEU",
-   "gf": 2,
-   "ga": 4,
-   "result": "D"
-  },
   {
    "date": "2026-11-29",
    "home": true,
@@ -99,12 +91,20 @@
    "gf": 2,
    "ga": 7,
    "result": "D"
+  },
+  {
+   "date": "2026-12-20",
+   "home": true,
+   "opponent": "FORTS 2 CHAMBLY",
+   "gf": 4,
+   "ga": 2,
+   "result": "V"
   }
  ],
  "infractions": [
   [
    "Faire trébucher",
-   16
+   17
   ],
   [
    "Rudesse",
@@ -127,15 +127,15 @@
   {
    "name": "DAVEN B.",
    "number": 93,
-   "gp": 14,
-   "g": 8,
+   "gp": 15,
+   "g": 9,
    "a": 4,
-   "pts": 12
+   "pts": 13
   },
   {
    "name": "DENIS K.",
    "number": 83,
-   "gp": 14,
+   "gp": 15,
    "g": 8,
    "a": 3,
    "pts": 11
@@ -143,7 +143,7 @@
   {
    "name": "LEO V.",
    "number": 77,
-   "gp": 14,
+   "gp": 15,
    "g": 5,
    "a": 5,
    "pts": 10
@@ -151,15 +151,15 @@
   {
    "name": "ANTON M.",
    "number": 87,
-   "gp": 14,
-   "g": 3,
+   "gp": 15,
+   "g": 4,
    "a": 5,
-   "pts": 8
+   "pts": 9
   },
   {
    "name": "HUBERT V.",
    "number": 88,
-   "gp": 14,
+   "gp": 15,
    "g": 2,
    "a": 6,
    "pts": 8
@@ -175,15 +175,15 @@
   {
    "name": "DAMIEN B.",
    "number": 78,
-   "gp": 14,
+   "gp": 15,
    "g": 2,
-   "a": 3,
-   "pts": 5
+   "a": 5,
+   "pts": 7
   },
   {
    "name": "JORDAN L.",
    "number": 92,
-   "gp": 14,
+   "gp": 15,
    "g": 2,
    "a": 3,
    "pts": 5
@@ -191,7 +191,7 @@
   {
    "name": "LEO B.",
    "number": 82,
-   "gp": 14,
+   "gp": 15,
    "g": 1,
    "a": 4,
    "pts": 5
@@ -199,7 +199,7 @@
   {
    "name": "OLIVIER G.",
    "number": 91,
-   "gp": 14,
+   "gp": 15,
    "g": 4,
    "a": 0,
    "pts": 4
@@ -207,22 +207,22 @@
  ],
  "goalies": [
   {
+   "name": "DAYMON-JAKOB C.",
+   "number": 50,
+   "gp": 8,
+   "w": 3,
+   "l": 5,
+   "t": 0,
+   "ga": 36,
+   "gaa": 4.5
+  },
+  {
    "name": "EDOUARD C.",
    "number": 90,
    "gp": 7,
    "w": 2,
    "l": 4,
    "t": 1,
-   "ga": 34,
-   "gaa": 4.86
-  },
-  {
-   "name": "DAYMON-JAKOB C.",
-   "number": 50,
-   "gp": 7,
-   "w": 2,
-   "l": 5,
-   "t": 0,
    "ga": 34,
    "gaa": 4.86
   }

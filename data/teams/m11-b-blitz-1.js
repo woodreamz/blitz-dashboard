@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-20T13:09-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-20T15:38-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-20T13:09-05:00",
+ "generatedAt": "2026-12-20T15:38-05:00",
  "source": "https://www.ahmv.net/fr/teams/182223",
  "team": {
   "id": 182223,
@@ -3833,6 +3833,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 5,
+     "teamId": 182211,
+     "team": "SEIGNEURS 1 BOUCHERVILLE",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-8946-6f18-a81f-06ba8f7ba4e0/logos/1ebc017d-45ea-649a-a263-06213da53fb2.png",
+     "gp": 3,
+     "w": 0,
+     "l": 1,
+     "t": 2,
+     "pts": 5,
+     "gf": 3,
+     "ga": 4,
+     "diff": -1,
+     "pim": 12,
+     "ppPct": 0,
+     "pkPct": 100,
+     "ppFraction": "0/5",
+     "pkFraction": "6/6",
+     "sportsmanship": 3,
+     "pointsPct": 0.556
+    },
+    {
+     "rank": 6,
      "teamId": 182213,
      "team": "PRÉDATEURS 1 VALLÉE RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1ef21c90-2d9d-63e2-acad-02278fe9e5d9/logos/1ef21c90-2d83-617c-ae09-02278fe9e5d9.jpeg",
@@ -3853,7 +3874,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.667
     },
     {
-     "rank": 6,
+     "rank": 7,
      "teamId": 182219,
      "team": "MOUSQUETAIRES 1 ST-HYACINTHE",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
@@ -3870,27 +3891,6 @@ window.TEAM_DATA = {
      "pkPct": 100,
      "ppFraction": "0/1",
      "pkFraction": "2/2",
-     "sportsmanship": 2,
-     "pointsPct": 0.667
-    },
-    {
-     "rank": 7,
-     "teamId": 182211,
-     "team": "SEIGNEURS 1 BOUCHERVILLE",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-8946-6f18-a81f-06ba8f7ba4e0/logos/1ebc017d-45ea-649a-a263-06213da53fb2.png",
-     "gp": 2,
-     "w": 0,
-     "l": 0,
-     "t": 2,
-     "pts": 4,
-     "gf": 2,
-     "ga": 2,
-     "diff": 0,
-     "pim": 10,
-     "ppPct": 0,
-     "pkPct": 100,
-     "ppFraction": "0/4",
-     "pkFraction": "5/5",
      "sportsmanship": 2,
      "pointsPct": 0.667
     },
@@ -3938,6 +3938,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 10,
+     "teamId": 182225,
+     "team": "ÉPERVIERS ST-BRUNO",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0420cf-2773-614c-be0d-06ec3eeea2d1/logos/1f0420cf-2760-6588-a13f-06ec3eeea2d1.png",
+     "gp": 1,
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pts": 3,
+     "gf": 2,
+     "ga": 1,
+     "diff": 1,
+     "pim": 2,
+     "ppPct": 0,
+     "pkPct": 100,
+     "ppFraction": "0/1",
+     "pkFraction": "1/1",
+     "sportsmanship": 1,
+     "pointsPct": 1
+    },
+    {
+     "rank": 11,
      "teamId": 182217,
      "team": "BLITZ 2 VARENNES",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
@@ -3958,7 +3979,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.5
     },
     {
-     "rank": 11,
+     "rank": 12,
      "teamId": 215759,
      "team": "PRÉDATEURS 4 VALLÉE RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f1a23fd-dfd7-6e94-b2bf-06262b6b783d/logos/small/1f1a2401-c0a3-60b0-9da5-06359e8128b5.png",
@@ -3977,27 +3998,6 @@ window.TEAM_DATA = {
      "pkFraction": "1/1",
      "sportsmanship": 1,
      "pointsPct": 0.667
-    },
-    {
-     "rank": 12,
-     "teamId": 182225,
-     "team": "ÉPERVIERS ST-BRUNO",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0420cf-2773-614c-be0d-06ec3eeea2d1/logos/1f0420cf-2760-6588-a13f-06ec3eeea2d1.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "pim": 0,
-     "ppPct": 0,
-     "pkPct": 0,
-     "ppFraction": "0/0",
-     "pkFraction": "0/0",
-     "sportsmanship": null,
-     "pointsPct": 0
     }
    ]
   }

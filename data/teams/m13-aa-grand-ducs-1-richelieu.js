@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-20T13:09-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-20T15:38-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-20T13:09-05:00",
+ "generatedAt": "2026-12-20T15:38-05:00",
  "source": "https://www.ahmv.net/fr/teams/181419",
  "team": {
   "id": 181419,
@@ -5999,6 +5999,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 4,
+     "teamId": 181437,
+     "team": "SELECTS 1 COLLEGE FRANCAIS",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0422d4-6170-6c44-bbe5-0627b38ad1df/logos/1f0422d4-615a-61d8-a405-0627b38ad1df.jpg",
+     "gp": 17,
+     "w": 11,
+     "l": 6,
+     "t": 0,
+     "pts": 40,
+     "gf": 81,
+     "ga": 56,
+     "diff": 25,
+     "pim": 162,
+     "ppPct": 13.46,
+     "pkPct": 81.25,
+     "ppFraction": "7/52",
+     "pkFraction": "39/48",
+     "sportsmanship": 16,
+     "pointsPct": 0.784
+    },
+    {
+     "rank": 5,
      "teamId": 214225,
      "team": "MARINIERS SOREL-TRACY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacb-3b5d-61f0-a736-06ba8f7ba4e0/logos/small/1f077a57-2a2e-6db6-aba5-02338d534395.png",
@@ -6019,7 +6040,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.702
     },
     {
-     "rank": 5,
+     "rank": 6,
      "teamId": 181428,
      "team": "PATRIOTES RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f15dee9-bab8-6440-82dc-0602a60cf5a7/logos/small/1f15eb14-7b09-636c-b563-06ea9bff85b5.png",
@@ -6040,7 +6061,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.867
     },
     {
-     "rank": 6,
+     "rank": 7,
      "teamId": 211257,
      "team": "GRIFFON 2 RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ededd63-b899-6196-835e-06bba40fa00c/logos/1ededd63-b8b6-6728-95ff-06bba40fa00c.jpg",
@@ -6061,7 +6082,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.765
     },
     {
-     "rank": 7,
+     "rank": 8,
      "teamId": 181427,
      "team": "GRIFFON 1 RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1ed22d0b-7e9e-63de-ae9e-0203e3f8a0f8/logos/1ed22d0b-7ecc-6b8a-bc7d-0203e3f8a0f8.png",
@@ -6082,7 +6103,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.822
     },
     {
-     "rank": 8,
+     "rank": 9,
      "teamId": 181419,
      "team": "GRAND DUCS 1 RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0422d4-620e-6746-9a34-0627b38ad1df/logos/1f0422d4-61f8-6f2c-88e7-0627b38ad1df.jpg",
@@ -6103,46 +6124,25 @@ window.TEAM_DATA = {
      "pointsPct": 0.771
     },
     {
-     "rank": 9,
-     "teamId": 181437,
-     "team": "SELECTS 1 COLLEGE FRANCAIS",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0422d4-6170-6c44-bbe5-0627b38ad1df/logos/1f0422d4-615a-61d8-a405-0627b38ad1df.jpg",
-     "gp": 16,
-     "w": 10,
-     "l": 6,
-     "t": 0,
-     "pts": 37,
-     "gf": 76,
-     "ga": 54,
-     "diff": 22,
-     "pim": 148,
-     "ppPct": 9.62,
-     "pkPct": 81.25,
-     "ppFraction": "5/52",
-     "pkFraction": "39/48",
-     "sportsmanship": 15,
-     "pointsPct": 0.771
-    },
-    {
      "rank": 10,
      "teamId": 211258,
      "team": "GRIFFON 3 RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ededd63-b899-6196-835e-06bba40fa00c/logos/1ededd63-b8b6-6728-95ff-06bba40fa00c.jpg",
-     "gp": 15,
+     "gp": 16,
      "w": 10,
-     "l": 5,
+     "l": 6,
      "t": 0,
-     "pts": 35,
-     "gf": 63,
-     "ga": 42,
-     "diff": 21,
-     "pim": 122,
-     "ppPct": 21.21,
+     "pts": 36,
+     "gf": 65,
+     "ga": 47,
+     "diff": 18,
+     "pim": 134,
+     "ppPct": 27.27,
      "pkPct": 86,
-     "ppFraction": "7/33",
+     "ppFraction": "9/33",
      "pkFraction": "43/50",
-     "sportsmanship": 15,
-     "pointsPct": 0.778
+     "sportsmanship": 16,
+     "pointsPct": 0.75
     },
     {
      "rank": 11,
@@ -6167,6 +6167,27 @@ window.TEAM_DATA = {
     },
     {
      "rank": 12,
+     "teamId": 185225,
+     "team": "SELECTS 2 COLLEGE FRANCAIS",
+     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1f076c47-5099-647e-b719-02338d534395/logos/small/1f077961-9b77-6df2-9eac-0207247345f5.jpg",
+     "gp": 15,
+     "w": 5,
+     "l": 9,
+     "t": 1,
+     "pts": 25,
+     "gf": 45,
+     "ga": 70,
+     "diff": -25,
+     "pim": 119,
+     "ppPct": 22.45,
+     "pkPct": 78.95,
+     "ppFraction": "11/49",
+     "pkFraction": "30/38",
+     "sportsmanship": 14,
+     "pointsPct": 0.556
+    },
+    {
+     "rank": 13,
      "teamId": 212801,
      "team": "ÉLITES ST-LAURENT",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f194cf9-9e79-6cee-8116-06749dcb47fd/logos/small/1f194d18-3f35-634a-ad5d-0208ea6a2381.png",
@@ -6187,7 +6208,7 @@ window.TEAM_DATA = {
      "pointsPct": 0.521
     },
     {
-     "rank": 13,
+     "rank": 14,
      "teamId": 181425,
      "team": "ÉTOILES ST-LAURENT",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ed3f61a-8396-607e-a3d4-023f0ebd5734/logos/1ed3f61a-83ba-61fe-83b2-023f0ebd5734.png",
@@ -6206,27 +6227,6 @@ window.TEAM_DATA = {
      "pkFraction": "60/73",
      "sportsmanship": 13,
      "pointsPct": 0.479
-    },
-    {
-     "rank": 14,
-     "teamId": 185225,
-     "team": "SELECTS 2 COLLEGE FRANCAIS",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1f076c47-5099-647e-b719-02338d534395/logos/small/1f077961-9b77-6df2-9eac-0207247345f5.jpg",
-     "gp": 14,
-     "w": 4,
-     "l": 9,
-     "t": 1,
-     "pts": 22,
-     "gf": 41,
-     "ga": 68,
-     "diff": -27,
-     "pim": 115,
-     "ppPct": 22.45,
-     "pkPct": 78.95,
-     "ppFraction": "11/49",
-     "pkFraction": "30/38",
-     "sportsmanship": 13,
-     "pointsPct": 0.524
     },
     {
      "rank": 15,
@@ -6275,21 +6275,21 @@ window.TEAM_DATA = {
      "teamId": 189818,
      "team": "FORTS 2 CHAMBLY",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1f076c84-35e9-6fec-a61a-0207247345f5/logos/small/1f078828-2019-6f40-a2a5-0207247345f5.png",
-     "gp": 16,
+     "gp": 17,
      "w": 1,
-     "l": 15,
+     "l": 16,
      "t": 0,
-     "pts": 18,
-     "gf": 26,
-     "ga": 100,
-     "diff": -74,
-     "pim": 98,
-     "ppPct": 12.5,
+     "pts": 19,
+     "gf": 28,
+     "ga": 104,
+     "diff": -76,
+     "pim": 100,
+     "ppPct": 15,
      "pkPct": 86.05,
-     "ppFraction": "5/40",
+     "ppFraction": "6/40",
      "pkFraction": "37/43",
-     "sportsmanship": 16,
-     "pointsPct": 0.375
+     "sportsmanship": 17,
+     "pointsPct": 0.373
     }
    ]
   }

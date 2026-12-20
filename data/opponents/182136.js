@@ -3,38 +3,38 @@
  "id": 182136,
  "name": "MONARQUES",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb7ee68-2cca-6a72-adb9-06ba8f7ba4e0/logos/small/1f1bd332-e7cb-6e94-9a3c-06ffe29c4c37.jpg",
- "generatedAt": "2026-12-20T13:09-05:00",
- "gp": 12,
- "gf": 34,
- "ga": 28,
- "pim": 14,
+ "generatedAt": "2026-12-20T15:38-05:00",
+ "gp": 13,
+ "gf": 37,
+ "ga": 30,
+ "pim": 18,
  "ppg": 0,
  "ppo": 4,
  "oppPpg": 0,
  "oppPpo": 2,
- "w": 6,
+ "w": 7,
  "l": 6,
  "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 12,
+   "gf": 13,
    "ga": 6
   },
   {
    "period": "2",
-   "gf": 13,
-   "ga": 13
+   "gf": 15,
+   "ga": 14
   },
   {
    "period": "3",
    "gf": 9,
-   "ga": 8
+   "ga": 9
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 6,
+   "w": 7,
    "l": 2,
    "t": 0
   },
@@ -44,7 +44,7 @@
    "t": 0
   },
   "leadAfter2": {
-   "w": 5,
+   "w": 6,
    "l": 0,
    "t": 0
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-29",
-   "home": true,
-   "opponent": "NATIONAL SAGUENAY",
-   "gf": 2,
-   "ga": 1,
-   "result": "V"
-  },
   {
    "date": "2026-12-05",
    "home": true,
@@ -99,6 +91,14 @@
    "gf": 2,
    "ga": 5,
    "result": "D"
+  },
+  {
+   "date": "2026-12-20",
+   "home": true,
+   "opponent": "NATIONAL SAGUENAY",
+   "gf": 3,
+   "ga": 2,
+   "result": "V"
   }
  ],
  "infractions": [
@@ -107,19 +107,19 @@
    3
   ],
   [
+   "Faire trébucher",
+   2
+  ],
+  [
+   "Accrocher",
+   1
+  ],
+  [
    "Coup de bâton",
    1
   ],
   [
-   "Faire trébucher",
-   1
-  ],
-  [
    "Obstruction",
-   1
-  ],
-  [
-   "Rudesse",
    1
   ]
  ],
@@ -127,66 +127,66 @@
   {
    "name": "JACOB R.",
    "number": 18,
-   "gp": 12,
+   "gp": 13,
    "g": 10,
    "a": 4,
    "pts": 14
   },
   {
+   "name": "ÉLIOT B.",
+   "number": 11,
+   "gp": 13,
+   "g": 7,
+   "a": 4,
+   "pts": 11
+  },
+  {
+   "name": "AXEL GIOVANI A.",
+   "number": 47,
+   "gp": 13,
+   "g": 6,
+   "a": 4,
+   "pts": 10
+  },
+  {
    "name": "SAMUEL L.",
    "number": 10,
-   "gp": 12,
+   "gp": 13,
    "g": 5,
    "a": 5,
    "pts": 10
   },
   {
-   "name": "AXEL GIOVANI A.",
-   "number": 47,
-   "gp": 12,
-   "g": 6,
-   "a": 3,
-   "pts": 9
-  },
-  {
-   "name": "ÉLIOT B.",
-   "number": 11,
-   "gp": 12,
-   "g": 6,
-   "a": 3,
-   "pts": 9
-  },
-  {
    "name": "LEXIE B.",
    "number": 19,
-   "gp": 11,
+   "gp": 12,
+   "g": 4,
+   "a": 2,
+   "pts": 6
+  },
+  {
+   "name": "JIMMY B.",
+   "number": 9,
+   "gp": 13,
    "g": 3,
    "a": 1,
    "pts": 4
   },
   {
-   "name": "ARIELLE B.",
-   "number": 12,
+   "name": "EDOUARD A.",
+   "number": 4,
    "gp": 12,
-   "g": 0,
-   "a": 4,
+   "g": 1,
+   "a": 3,
    "pts": 4
   },
   {
-   "name": "JIMMY B.",
-   "number": 9,
-   "gp": 12,
-   "g": 2,
-   "a": 1,
-   "pts": 3
-  },
-  {
-   "name": "EDOUARD A.",
-   "number": 4,
-   "gp": 11,
-   "g": 1,
-   "a": 2,
-   "pts": 3
+   "name": "ARIELLE B.",
+   "number": 12,
+   "gp": 13,
+   "g": 0,
+   "a": 4,
+   "pts": 4
   },
   {
    "name": "OLLI T.",
@@ -199,7 +199,7 @@
   {
    "name": "WYATT S.",
    "number": 73,
-   "gp": 12,
+   "gp": 13,
    "g": 1,
    "a": 0,
    "pts": 1
@@ -209,12 +209,12 @@
   {
    "name": "MAXIME B.",
    "number": 29,
-   "gp": 11,
-   "w": 5,
+   "gp": 12,
+   "w": 6,
    "l": 6,
    "t": 0,
-   "ga": 27,
-   "gaa": 2.45
+   "ga": 29,
+   "gaa": 2.42
   },
   {
    "name": "ALEXIS B.",

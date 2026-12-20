@@ -3,16 +3,16 @@
  "id": 181311,
  "name": "MOUSQUETAIRES 2 ST-HYACINTHE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
- "generatedAt": "2026-12-20T13:09-05:00",
- "gp": 14,
- "gf": 50,
- "ga": 13,
- "pim": 72,
+ "generatedAt": "2026-12-20T15:38-05:00",
+ "gp": 15,
+ "gf": 52,
+ "ga": 14,
+ "pim": 74,
  "ppg": 13,
- "ppo": 27,
+ "ppo": 28,
  "oppPpg": 3,
- "oppPpo": 23,
- "w": 13,
+ "oppPpo": 24,
+ "w": 14,
  "l": 0,
  "t": 1,
  "periods": [
@@ -23,18 +23,18 @@
   },
   {
    "period": "2",
-   "gf": 17,
+   "gf": 18,
    "ga": 4
   },
   {
    "period": "3",
-   "gf": 12,
-   "ga": 4
+   "gf": 13,
+   "ga": 5
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 12,
+   "w": 13,
    "l": 0,
    "t": 1
   },
@@ -44,7 +44,7 @@
    "t": 0
   },
   "leadAfter2": {
-   "w": 11,
+   "w": 12,
    "l": 0,
    "t": 1
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-22",
-   "home": false,
-   "opponent": "MOUSQUETAIRES 1 ST-HYACINTHE",
-   "gf": 3,
-   "ga": 1,
-   "result": "V"
-  },
   {
    "date": "2026-12-05",
    "home": false,
@@ -99,12 +91,20 @@
    "gf": 5,
    "ga": 0,
    "result": "V"
+  },
+  {
+   "date": "2026-12-20",
+   "home": true,
+   "opponent": "AIGLES ST-BRUNO",
+   "gf": 2,
+   "ga": 1,
+   "result": "V"
   }
  ],
  "infractions": [
   [
    "Faire trébucher",
-   9
+   10
   ],
   [
    "Contact avec la tête",
@@ -127,15 +127,15 @@
   {
    "name": "ELIOTT F.",
    "number": 22,
-   "gp": 14,
-   "g": 12,
+   "gp": 15,
+   "g": 13,
    "a": 5,
-   "pts": 17
+   "pts": 18
   },
   {
    "name": "HUGO L.",
    "number": 13,
-   "gp": 14,
+   "gp": 15,
    "g": 5,
    "a": 9,
    "pts": 14
@@ -143,7 +143,7 @@
   {
    "name": "LOGAN G.",
    "number": 14,
-   "gp": 12,
+   "gp": 13,
    "g": 5,
    "a": 5,
    "pts": 10
@@ -151,7 +151,7 @@
   {
    "name": "MAXYM L.",
    "number": 10,
-   "gp": 14,
+   "gp": 15,
    "g": 4,
    "a": 6,
    "pts": 10
@@ -159,33 +159,41 @@
   {
    "name": "VIKTOR C.",
    "number": 17,
-   "gp": 14,
-   "g": 6,
+   "gp": 15,
+   "g": 7,
    "a": 2,
-   "pts": 8
+   "pts": 9
   },
   {
    "name": "ZACK D.",
    "number": 21,
-   "gp": 13,
+   "gp": 14,
    "g": 5,
-   "a": 3,
-   "pts": 8
+   "a": 4,
+   "pts": 9
+  },
+  {
+   "name": "YURI V.",
+   "number": 16,
+   "gp": 15,
+   "g": 1,
+   "a": 8,
+   "pts": 9
   },
   {
    "name": "ALEXI L.",
    "number": 18,
-   "gp": 14,
+   "gp": 15,
    "g": 3,
    "a": 5,
    "pts": 8
   },
   {
-   "name": "YURI V.",
-   "number": 16,
-   "gp": 14,
-   "g": 1,
-   "a": 7,
+   "name": "EMILE J.",
+   "number": 15,
+   "gp": 11,
+   "g": 3,
+   "a": 5,
    "pts": 8
   },
   {
@@ -194,14 +202,6 @@
    "gp": 14,
    "g": 4,
    "a": 3,
-   "pts": 7
-  },
-  {
-   "name": "EMILE J.",
-   "number": 15,
-   "gp": 10,
-   "g": 3,
-   "a": 4,
    "pts": 7
   }
  ],
@@ -219,12 +219,12 @@
   {
    "name": "LOGAN L.",
    "number": 1,
-   "gp": 6,
-   "w": 6,
+   "gp": 7,
+   "w": 7,
    "l": 0,
    "t": 0,
-   "ga": 8,
-   "gaa": 1.33
+   "ga": 9,
+   "gaa": 1.29
   }
  ]
 };

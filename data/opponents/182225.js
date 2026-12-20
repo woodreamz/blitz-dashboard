@@ -3,38 +3,38 @@
  "id": 182225,
  "name": "ÉPERVIERS ST-BRUNO",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0420cf-2773-614c-be0d-06ec3eeea2d1/logos/1f0420cf-2760-6588-a13f-06ec3eeea2d1.png",
- "generatedAt": "2026-12-20T13:09-05:00",
- "gp": 12,
- "gf": 37,
- "ga": 12,
- "pim": 22,
+ "generatedAt": "2026-12-20T15:38-05:00",
+ "gp": 13,
+ "gf": 39,
+ "ga": 13,
+ "pim": 24,
  "ppg": 2,
- "ppo": 12,
+ "ppo": 13,
  "oppPpg": 0,
- "oppPpo": 11,
- "w": 10,
+ "oppPpo": 12,
+ "w": 11,
  "l": 2,
  "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 13,
+   "gf": 14,
    "ga": 6
   },
   {
    "period": "2",
    "gf": 15,
-   "ga": 2
+   "ga": 3
   },
   {
    "period": "3",
-   "gf": 9,
+   "gf": 10,
    "ga": 4
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 8,
+   "w": 9,
    "l": 0,
    "t": 0
   },
@@ -49,7 +49,7 @@
    "t": 0
   },
   "tiedAfter2": {
-   "w": 2,
+   "w": 3,
    "l": 1,
    "t": 0
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-08",
-   "home": false,
-   "opponent": "MOUSQUETAIRES 1 ST-HYACINTHE",
-   "gf": 7,
-   "ga": 1,
-   "result": "V"
-  },
   {
    "date": "2026-11-21",
    "home": true,
@@ -99,12 +91,20 @@
    "gf": 3,
    "ga": 1,
    "result": "V"
+  },
+  {
+   "date": "2026-12-20",
+   "home": false,
+   "opponent": "SEIGNEURS 1 BOUCHERVILLE",
+   "gf": 2,
+   "ga": 1,
+   "result": "V"
   }
  ],
  "infractions": [
   [
    "Faire trébucher",
-   6
+   7
   ],
   [
    "Accrocher",
@@ -127,15 +127,15 @@
   {
    "name": "CHRISTOPHE S.",
    "number": 67,
-   "gp": 12,
-   "g": 6,
+   "gp": 13,
+   "g": 7,
    "a": 6,
-   "pts": 12
+   "pts": 13
   },
   {
    "name": "ARTHUR H.",
    "number": 62,
-   "gp": 12,
+   "gp": 13,
    "g": 6,
    "a": 4,
    "pts": 10
@@ -143,7 +143,7 @@
   {
    "name": "WILLIAM M.",
    "number": 61,
-   "gp": 11,
+   "gp": 12,
    "g": 6,
    "a": 4,
    "pts": 10
@@ -151,10 +151,10 @@
   {
    "name": "ZAYAN M.",
    "number": 64,
-   "gp": 11,
+   "gp": 12,
    "g": 5,
-   "a": 3,
-   "pts": 8
+   "a": 4,
+   "pts": 9
   },
   {
    "name": "AIDEN F.",
@@ -165,25 +165,25 @@
    "pts": 7
   },
   {
+   "name": "LINCOLN A.",
+   "number": 69,
+   "gp": 13,
+   "g": 3,
+   "a": 3,
+   "pts": 6
+  },
+  {
    "name": "RAPHAEL F.",
    "number": 66,
-   "gp": 11,
+   "gp": 12,
    "g": 3,
    "a": 2,
    "pts": 5
   },
   {
-   "name": "LINCOLN A.",
-   "number": 69,
-   "gp": 12,
-   "g": 2,
-   "a": 3,
-   "pts": 5
-  },
-  {
    "name": "NATHAN M.",
-   "number": 71,
-   "gp": 12,
+   "number": 70,
+   "gp": 13,
    "g": 1,
    "a": 4,
    "pts": 5
@@ -191,7 +191,7 @@
   {
    "name": "THOMAS G.",
    "number": 63,
-   "gp": 12,
+   "gp": 13,
    "g": 1,
    "a": 2,
    "pts": 3
@@ -199,7 +199,7 @@
   {
    "name": "SAMUEL L.",
    "number": 68,
-   "gp": 12,
+   "gp": 13,
    "g": 2,
    "a": 0,
    "pts": 2
@@ -209,12 +209,12 @@
   {
    "name": "AIDEN F.",
    "number": 60,
-   "gp": 9,
-   "w": 7,
+   "gp": 10,
+   "w": 8,
    "l": 2,
    "t": 0,
-   "ga": 10,
-   "gaa": 1.11
+   "ga": 11,
+   "gaa": 1.1
   },
   {
    "name": "MATIAS T.",
