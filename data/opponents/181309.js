@@ -3,17 +3,17 @@
  "id": 181309,
  "name": "AIGLES ST-BRUNO",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0422d2-c3e2-6a1e-9762-06ec3eeea2d1/logos/1f0422d2-c3cc-6d72-9d33-06ec3eeea2d1.png",
- "generatedAt": "2026-12-19T15:25-05:00",
- "gp": 13,
- "gf": 49,
- "ga": 15,
- "pim": 98,
+ "generatedAt": "2026-12-20T10:45-05:00",
+ "gp": 14,
+ "gf": 50,
+ "ga": 17,
+ "pim": 100,
  "ppg": 2,
- "ppo": 18,
+ "ppo": 19,
  "oppPpg": 3,
- "oppPpo": 41,
+ "oppPpo": 42,
  "w": 10,
- "l": 3,
+ "l": 4,
  "t": 0,
  "periods": [
   {
@@ -24,12 +24,12 @@
   {
    "period": "2",
    "gf": 21,
-   "ga": 6
+   "ga": 7
   },
   {
    "period": "3",
-   "gf": 17,
-   "ga": 3
+   "gf": 18,
+   "ga": 4
   }
  ],
  "splits": {
@@ -40,7 +40,7 @@
   },
   "firstAgainst": {
    "w": 1,
-   "l": 2,
+   "l": 3,
    "t": 0
   },
   "leadAfter2": {
@@ -55,19 +55,11 @@
   },
   "trailAfter2": {
    "w": 1,
-   "l": 2,
+   "l": 3,
    "t": 0
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-20",
-   "home": true,
-   "opponent": "CASTORS ROUVILLE",
-   "gf": 5,
-   "ga": 3,
-   "result": "V"
-  },
   {
    "date": "2026-11-21",
    "home": true,
@@ -99,6 +91,14 @@
    "gf": 3,
    "ga": 1,
    "result": "V"
+  },
+  {
+   "date": "2026-12-19",
+   "home": false,
+   "opponent": "MARINIERS SOREL-TRACY",
+   "gf": 1,
+   "ga": 2,
+   "result": "D"
   }
  ],
  "infractions": [
@@ -115,11 +115,11 @@
    5
   ],
   [
-   "Abus verbal envers les officiels, conduite antisportive et inconduite",
-   3
+   "Mise en échec corporelle",
+   4
   ],
   [
-   "Mise en échec corporelle",
+   "Abus verbal envers les officiels, conduite antisportive et inconduite",
    3
   ]
  ],
@@ -127,7 +127,7 @@
   {
    "name": "THOMAS B.",
    "number": 95,
-   "gp": 12,
+   "gp": 13,
    "g": 7,
    "a": 7,
    "pts": 14
@@ -135,47 +135,47 @@
   {
    "name": "JACOB L.",
    "number": 87,
-   "gp": 13,
+   "gp": 14,
    "g": 6,
-   "a": 7,
-   "pts": 13
+   "a": 8,
+   "pts": 14
   },
   {
    "name": "VICTOR G.",
    "number": 83,
-   "gp": 13,
+   "gp": 14,
    "g": 6,
    "a": 6,
    "pts": 12
   },
   {
+   "name": "WILLIAM P.",
+   "number": 89,
+   "gp": 14,
+   "g": 9,
+   "a": 2,
+   "pts": 11
+  },
+  {
    "name": "EMILIO T.",
    "number": 86,
-   "gp": 12,
+   "gp": 13,
    "g": 6,
    "a": 5,
    "pts": 11
   },
   {
-   "name": "WILLIAM P.",
-   "number": 89,
-   "gp": 13,
-   "g": 8,
-   "a": 2,
-   "pts": 10
-  },
-  {
    "name": "ANAÈVE F.",
    "number": 93,
-   "gp": 13,
+   "gp": 14,
    "g": 2,
-   "a": 8,
-   "pts": 10
+   "a": 9,
+   "pts": 11
   },
   {
    "name": "CHARLES-OLIVIER O.",
    "number": 63,
-   "gp": 8,
+   "gp": 9,
    "g": 6,
    "a": 3,
    "pts": 9
@@ -183,7 +183,7 @@
   {
    "name": "WILLIAM M.",
    "number": 88,
-   "gp": 10,
+   "gp": 11,
    "g": 2,
    "a": 4,
    "pts": 6
@@ -191,7 +191,7 @@
   {
    "name": "ZACHARY M.",
    "number": 94,
-   "gp": 13,
+   "gp": 14,
    "g": 3,
    "a": 1,
    "pts": 4
@@ -199,7 +199,7 @@
   {
    "name": "EDMOND K.",
    "number": 91,
-   "gp": 13,
+   "gp": 14,
    "g": 2,
    "a": 1,
    "pts": 3
@@ -209,12 +209,12 @@
   {
    "name": "MAÉLIE S.",
    "number": 80,
-   "gp": 13,
+   "gp": 14,
    "w": 10,
-   "l": 3,
+   "l": 4,
    "t": 0,
-   "ga": 15,
-   "gaa": 1.15
+   "ga": 17,
+   "gaa": 1.21
   }
  ]
 };

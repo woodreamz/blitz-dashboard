@@ -3,18 +3,18 @@
  "id": 212517,
  "name": "JETS 2 ST-HUBERT",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacc-c6d4-6d4a-8546-06ba8f7ba4e0/logos/1ebc017d-2d02-6f40-be6b-02d407c77c5a.jpg",
- "generatedAt": "2026-12-19T15:25-05:00",
- "gp": 15,
- "gf": 45,
- "ga": 22,
- "pim": 22,
+ "generatedAt": "2026-12-20T10:45-05:00",
+ "gp": 16,
+ "gf": 48,
+ "ga": 25,
+ "pim": 26,
  "ppg": 4,
  "ppo": 13,
  "oppPpg": 1,
- "oppPpo": 8,
+ "oppPpo": 10,
  "w": 10,
  "l": 2,
- "t": 3,
+ "t": 4,
  "periods": [
   {
    "period": "1",
@@ -23,13 +23,13 @@
   },
   {
    "period": "2",
-   "gf": 14,
-   "ga": 6
+   "gf": 15,
+   "ga": 8
   },
   {
    "period": "3",
-   "gf": 16,
-   "ga": 8
+   "gf": 18,
+   "ga": 9
   }
  ],
  "splits": {
@@ -41,7 +41,7 @@
   "firstAgainst": {
    "w": 2,
    "l": 1,
-   "t": 1
+   "t": 2
   },
   "leadAfter2": {
    "w": 8,
@@ -56,18 +56,10 @@
   "trailAfter2": {
    "w": 0,
    "l": 2,
-   "t": 0
+   "t": 1
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-29",
-   "home": false,
-   "opponent": "RED WINGS 2 ST-LAMBERT",
-   "gf": 5,
-   "ga": 0,
-   "result": "V"
-  },
   {
    "date": "2026-12-05",
    "home": false,
@@ -99,12 +91,20 @@
    "gf": 3,
    "ga": 1,
    "result": "V"
+  },
+  {
+   "date": "2026-12-19",
+   "home": true,
+   "opponent": "DRAGONS 2 ST-RÉMI",
+   "gf": 3,
+   "ga": 3,
+   "result": "N"
   }
  ],
  "infractions": [
   [
    "Faire trébucher",
-   8
+   10
   ],
   [
    "Accrocher",
@@ -123,23 +123,23 @@
   {
    "name": "ZACHARY L.",
    "number": 53,
-   "gp": 15,
+   "gp": 16,
    "g": 14,
-   "a": 1,
-   "pts": 15
+   "a": 2,
+   "pts": 16
   },
   {
    "name": "EZEKIEL C.",
    "number": 50,
-   "gp": 13,
-   "g": 10,
+   "gp": 14,
+   "g": 11,
    "a": 3,
-   "pts": 13
+   "pts": 14
   },
   {
    "name": "REMI C.",
    "number": 63,
-   "gp": 14,
+   "gp": 15,
    "g": 6,
    "a": 4,
    "pts": 10
@@ -155,62 +155,62 @@
   {
    "name": "SONNY P.",
    "number": 51,
-   "gp": 13,
+   "gp": 14,
    "g": 4,
    "a": 2,
    "pts": 6
   },
   {
+   "name": "CHARLES L.",
+   "number": 48,
+   "gp": 14,
+   "g": 3,
+   "a": 3,
+   "pts": 6
+  },
+  {
+   "name": "ALEXIS B.",
+   "number": 13,
+   "gp": 15,
+   "g": 1,
+   "a": 5,
+   "pts": 6
+  },
+  {
    "name": "MOHAMMED-RAYAN B.",
    "number": 88,
-   "gp": 12,
+   "gp": 13,
    "g": 3,
    "a": 2,
    "pts": 5
   },
   {
-   "name": "CHARLES L.",
-   "number": 48,
-   "gp": 13,
+   "name": "HENRI L.",
+   "number": 20,
+   "gp": 15,
    "g": 2,
    "a": 3,
    "pts": 5
   },
   {
-   "name": "ALEXIS B.",
-   "number": 13,
-   "gp": 14,
-   "g": 1,
-   "a": 4,
-   "pts": 5
-  },
-  {
    "name": "MATHIS L.",
    "number": 57,
-   "gp": 14,
+   "gp": 15,
    "g": 2,
    "a": 2,
    "pts": 4
-  },
-  {
-   "name": "HENRI L.",
-   "number": 20,
-   "gp": 14,
-   "g": 1,
-   "a": 2,
-   "pts": 3
   }
  ],
  "goalies": [
   {
    "name": "ANATOLY S.",
    "number": 30,
-   "gp": 15,
+   "gp": 16,
    "w": 10,
    "l": 2,
-   "t": 3,
-   "ga": 22,
-   "gaa": 1.47
+   "t": 4,
+   "ga": 25,
+   "gaa": 1.56
   }
  ]
 };

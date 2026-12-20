@@ -3,38 +3,38 @@
  "id": 181437,
  "name": "SELECTS 1 COLLEGE FRANCAIS",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0422d4-6170-6c44-bbe5-0627b38ad1df/logos/1f0422d4-615a-61d8-a405-0627b38ad1df.jpg",
- "generatedAt": "2026-12-19T15:25-05:00",
- "gp": 15,
- "gf": 69,
- "ga": 52,
- "pim": 144,
- "ppg": 4,
- "ppo": 49,
- "oppPpg": 8,
- "oppPpo": 46,
- "w": 9,
+ "generatedAt": "2026-12-20T10:45-05:00",
+ "gp": 16,
+ "gf": 76,
+ "ga": 54,
+ "pim": 148,
+ "ppg": 5,
+ "ppo": 52,
+ "oppPpg": 9,
+ "oppPpo": 48,
+ "w": 10,
  "l": 6,
  "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 22,
+   "gf": 24,
    "ga": 14
   },
   {
    "period": "2",
-   "gf": 23,
-   "ga": 16
+   "gf": 25,
+   "ga": 18
   },
   {
    "period": "3",
-   "gf": 24,
+   "gf": 27,
    "ga": 20
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 7,
+   "w": 8,
    "l": 3,
    "t": 0
   },
@@ -44,7 +44,7 @@
    "t": 0
   },
   "leadAfter2": {
-   "w": 8,
+   "w": 9,
    "l": 1,
    "t": 0
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-08",
-   "home": false,
-   "opponent": "ÉTOILES ST-LAURENT",
-   "gf": 4,
-   "ga": 1,
-   "result": "V"
-  },
   {
    "date": "2026-11-21",
    "home": false,
@@ -99,15 +91,27 @@
    "gf": 4,
    "ga": 7,
    "result": "D"
+  },
+  {
+   "date": "2026-12-19",
+   "home": false,
+   "opponent": "SELECTS 2 COLLEGE FRANCAIS",
+   "gf": 7,
+   "ga": 2,
+   "result": "V"
   }
  ],
  "infractions": [
   [
    "Faire trébucher",
-   11
+   12
   ],
   [
    "Abus verbal envers les officiels, conduite antisportive et inconduite",
+   6
+  ],
+  [
+   "Accrocher",
    6
   ],
   [
@@ -117,104 +121,100 @@
   [
    "Coup de bâton",
    6
-  ],
-  [
-   "Mise en échec corporelle",
-   6
   ]
  ],
  "scorers": [
   {
    "name": "ÉLIOT B.",
    "number": 26,
-   "gp": 15,
+   "gp": 16,
+   "g": 16,
+   "a": 8,
+   "pts": 24
+  },
+  {
+   "name": "ARNAUD G.",
+   "number": 32,
+   "gp": 16,
    "g": 12,
    "a": 8,
    "pts": 20
   },
   {
-   "name": "ARNAUD G.",
-   "number": 32,
-   "gp": 15,
-   "g": 12,
-   "a": 6,
+   "name": "ISMAËL-AMIR D.",
+   "number": 41,
+   "gp": 16,
+   "g": 10,
+   "a": 8,
    "pts": 18
   },
   {
-   "name": "ISMAËL-AMIR D.",
-   "number": 41,
+   "name": "EDMOND L.",
+   "number": 25,
    "gp": 15,
-   "g": 9,
-   "a": 5,
-   "pts": 14
+   "g": 7,
+   "a": 6,
+   "pts": 13
   },
   {
    "name": "JULIETTE D.",
    "number": 38,
-   "gp": 15,
+   "gp": 16,
    "g": 6,
    "a": 7,
    "pts": 13
   },
   {
-   "name": "EDMOND L.",
-   "number": 25,
-   "gp": 14,
-   "g": 6,
-   "a": 5,
-   "pts": 11
+   "name": "JÉRÉMY D.",
+   "number": 34,
+   "gp": 16,
+   "g": 9,
+   "a": 1,
+   "pts": 10
   },
   {
    "name": "YOHAN B.",
    "number": 36,
-   "gp": 15,
+   "gp": 16,
    "g": 5,
    "a": 4,
    "pts": 9
   },
   {
-   "name": "JÉRÉMY D.",
-   "number": 34,
-   "gp": 15,
-   "g": 8,
-   "a": 0,
+   "name": "JACOB L.",
+   "number": 22,
+   "gp": 16,
+   "g": 1,
+   "a": 8,
+   "pts": 9
+  },
+  {
+   "name": "THOMAS A.",
+   "number": 29,
+   "gp": 16,
+   "g": 4,
+   "a": 4,
    "pts": 8
   },
   {
    "name": "THOMAS D.",
    "number": 24,
-   "gp": 15,
+   "gp": 16,
    "g": 3,
    "a": 5,
    "pts": 8
-  },
-  {
-   "name": "THOMAS A.",
-   "number": 29,
-   "gp": 15,
-   "g": 4,
-   "a": 3,
-   "pts": 7
-  },
-  {
-   "name": "JACOB L.",
-   "number": 22,
-   "gp": 15,
-   "g": 1,
-   "a": 6,
-   "pts": 7
   }
  ],
  "goalies": [
   {
    "name": "ANTOINE D.",
    "number": 40,
-   "gp": 15,
-   "w": 9,
+   "gp": 16,
+   "w": 10,
    "l": 6,
    "t": 0,
-   "ga": 52,
-   "gaa": 3.47
+   "ga": 54,
+   "gaa": 3.38
   }
  ]
 };

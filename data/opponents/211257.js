@@ -3,27 +3,27 @@
  "id": 211257,
  "name": "GRIFFON 2 RICHELIEU",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ededd63-b899-6196-835e-06bba40fa00c/logos/1ededd63-b8b6-6728-95ff-06bba40fa00c.jpg",
- "generatedAt": "2026-12-19T15:25-05:00",
- "gp": 16,
- "gf": 80,
- "ga": 49,
- "pim": 134,
- "ppg": 11,
- "ppo": 56,
+ "generatedAt": "2026-12-20T10:45-05:00",
+ "gp": 17,
+ "gf": 83,
+ "ga": 50,
+ "pim": 154,
+ "ppg": 13,
+ "ppo": 64,
  "oppPpg": 9,
- "oppPpo": 53,
- "w": 9,
+ "oppPpo": 61,
+ "w": 10,
  "l": 6,
  "t": 1,
  "periods": [
   {
    "period": "1",
-   "gf": 21,
-   "ga": 20
+   "gf": 22,
+   "ga": 21
   },
   {
    "period": "2",
-   "gf": 27,
+   "gf": 29,
    "ga": 10
   },
   {
@@ -39,12 +39,12 @@
    "t": 1
   },
   "firstAgainst": {
-   "w": 2,
+   "w": 3,
    "l": 4,
    "t": 0
   },
   "leadAfter2": {
-   "w": 9,
+   "w": 10,
    "l": 1,
    "t": 1
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-15",
-   "home": true,
-   "opponent": "FORTS 2 CHAMBLY",
-   "gf": 10,
-   "ga": 0,
-   "result": "V"
-  },
   {
    "date": "2026-11-21",
    "home": true,
@@ -99,27 +91,35 @@
    "gf": 4,
    "ga": 1,
    "result": "V"
+  },
+  {
+   "date": "2026-12-19",
+   "home": false,
+   "opponent": "ÉTOILES ST-LAURENT",
+   "gf": 3,
+   "ga": 1,
+   "result": "V"
   }
  ],
  "infractions": [
   [
    "Faire trébucher",
-   21
+   23
   ],
   [
    "Mise en échec corporelle",
-   9
+   11
   ],
   [
    "Rudesse",
-   8
+   10
   ],
   [
-   "Coup de bâton",
+   "Accrocher",
    5
   ],
   [
-   "Obstruction",
+   "Coup de bâton",
    5
   ]
  ],
@@ -127,39 +127,39 @@
   {
    "name": "NATHAN C.",
    "number": 83,
-   "gp": 15,
-   "g": 21,
+   "gp": 16,
+   "g": 22,
    "a": 5,
-   "pts": 26
+   "pts": 27
+  },
+  {
+   "name": "OLIVIER H.",
+   "number": 91,
+   "gp": 17,
+   "g": 6,
+   "a": 12,
+   "pts": 18
   },
   {
    "name": "JOSEPH R.",
    "number": 77,
-   "gp": 16,
+   "gp": 17,
    "g": 7,
    "a": 10,
    "pts": 17
   },
   {
-   "name": "OLIVIER H.",
-   "number": 91,
-   "gp": 16,
-   "g": 6,
-   "a": 11,
-   "pts": 17
-  },
-  {
    "name": "BENJAMIN G.",
    "number": 71,
-   "gp": 15,
-   "g": 10,
+   "gp": 16,
+   "g": 11,
    "a": 5,
-   "pts": 15
+   "pts": 16
   },
   {
    "name": "ELOI F.",
    "number": 81,
-   "gp": 16,
+   "gp": 17,
    "g": 8,
    "a": 4,
    "pts": 12
@@ -167,15 +167,23 @@
   {
    "name": "EDOUARD D.",
    "number": 45,
-   "gp": 15,
+   "gp": 16,
    "g": 6,
+   "a": 5,
+   "pts": 11
+  },
+  {
+   "name": "VICTOR B.",
+   "number": 93,
+   "gp": 17,
+   "g": 5,
    "a": 4,
-   "pts": 10
+   "pts": 9
   },
   {
    "name": "ARNAUD B.",
    "number": 73,
-   "gp": 15,
+   "gp": 16,
    "g": 5,
    "a": 3,
    "pts": 8
@@ -189,17 +197,9 @@
    "pts": 8
   },
   {
-   "name": "VICTOR B.",
-   "number": 93,
-   "gp": 16,
-   "g": 4,
-   "a": 4,
-   "pts": 8
-  },
-  {
    "name": "LIAM L.",
    "number": 12,
-   "gp": 16,
+   "gp": 17,
    "g": 1,
    "a": 7,
    "pts": 8
@@ -219,12 +219,12 @@
   {
    "name": "ALEXYS D.",
    "number": 1,
-   "gp": 7,
-   "w": 5,
+   "gp": 8,
+   "w": 6,
    "l": 2,
    "t": 0,
-   "ga": 13,
-   "gaa": 1.86
+   "ga": 14,
+   "gaa": 1.75
   }
  ]
 };

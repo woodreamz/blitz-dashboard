@@ -3,38 +3,38 @@
  "id": 181434,
  "name": "GLADIATEURS ROUSSILLON",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f15dee9-baa5-6f2a-90c8-0602a60cf5a7/logos/small/1f19641d-933a-6014-8979-0208ea6a2381.png",
- "generatedAt": "2026-12-19T15:25-05:00",
- "gp": 15,
- "gf": 20,
- "ga": 71,
- "pim": 148,
+ "generatedAt": "2026-12-20T10:45-05:00",
+ "gp": 16,
+ "gf": 31,
+ "ga": 73,
+ "pim": 150,
  "ppg": 7,
- "ppo": 50,
+ "ppo": 51,
  "oppPpg": 15,
- "oppPpo": 49,
- "w": 2,
+ "oppPpo": 50,
+ "w": 3,
  "l": 13,
  "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 6,
+   "gf": 9,
    "ga": 23
   },
   {
    "period": "2",
-   "gf": 4,
-   "ga": 24
+   "gf": 8,
+   "ga": 25
   },
   {
    "period": "3",
-   "gf": 10,
-   "ga": 24
+   "gf": 14,
+   "ga": 25
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 1,
+   "w": 2,
    "l": 3,
    "t": 0
   },
@@ -44,7 +44,7 @@
    "t": 0
   },
   "leadAfter2": {
-   "w": 1,
+   "w": 2,
    "l": 1,
    "t": 0
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-28",
-   "home": true,
-   "opponent": "PATRIOTES RICHELIEU",
-   "gf": 2,
-   "ga": 6,
-   "result": "D"
-  },
   {
    "date": "2026-11-29",
    "home": true,
@@ -99,12 +91,20 @@
    "gf": 1,
    "ga": 4,
    "result": "D"
+  },
+  {
+   "date": "2026-12-19",
+   "home": false,
+   "opponent": "FORTS 2 CHAMBLY",
+   "gf": 11,
+   "ga": 2,
+   "result": "V"
   }
  ],
  "infractions": [
   [
    "Rudesse",
-   16
+   17
   ],
   [
    "Faire trébucher",
@@ -127,79 +127,79 @@
   {
    "name": "EVAN G.",
    "number": 97,
+   "gp": 16,
+   "g": 6,
+   "a": 3,
+   "pts": 9
+  },
+  {
+   "name": "LOUIS B.",
+   "number": 49,
    "gp": 15,
-   "g": 4,
-   "a": 2,
-   "pts": 6
+   "g": 5,
+   "a": 4,
+   "pts": 9
+  },
+  {
+   "name": "LUDOVIC C.",
+   "number": 24,
+   "gp": 16,
+   "g": 3,
+   "a": 5,
+   "pts": 8
   },
   {
    "name": "DAVID C.",
    "number": 71,
+   "gp": 16,
+   "g": 2,
+   "a": 6,
+   "pts": 8
+  },
+  {
+   "name": "ALEXIS G.",
+   "number": 53,
+   "gp": 16,
+   "g": 3,
+   "a": 2,
+   "pts": 5
+  },
+  {
+   "name": "DYLAN N.",
+   "number": 13,
    "gp": 15,
    "g": 2,
    "a": 3,
    "pts": 5
   },
   {
-   "name": "ALEXIS G.",
-   "number": 53,
-   "gp": 15,
+   "name": "NOAH B.",
+   "number": 19,
+   "gp": 16,
    "g": 2,
-   "a": 2,
-   "pts": 4
-  },
-  {
-   "name": "DYLAN N.",
-   "number": 13,
-   "gp": 14,
-   "g": 1,
    "a": 3,
-   "pts": 4
+   "pts": 5
   },
   {
    "name": "EVAN D.",
    "number": 7,
-   "gp": 15,
-   "g": 3,
+   "gp": 16,
+   "g": 4,
    "a": 0,
-   "pts": 3
-  },
-  {
-   "name": "LUDOVIC C.",
-   "number": 24,
-   "gp": 15,
-   "g": 3,
-   "a": 0,
-   "pts": 3
-  },
-  {
-   "name": "LOUIS B.",
-   "number": 49,
-   "gp": 14,
-   "g": 2,
-   "a": 1,
-   "pts": 3
+   "pts": 4
   },
   {
    "name": "MARVYN-JORDAN M.",
    "number": 76,
-   "gp": 14,
-   "g": 2,
-   "a": 1,
-   "pts": 3
-  },
-  {
-   "name": "NOAH B.",
-   "number": 19,
    "gp": 15,
-   "g": 0,
-   "a": 3,
-   "pts": 3
+   "g": 3,
+   "a": 1,
+   "pts": 4
   },
   {
    "name": "JUSTIN B.",
    "number": 95,
-   "gp": 15,
+   "gp": 16,
    "g": 1,
    "a": 1,
    "pts": 2
@@ -209,12 +209,12 @@
   {
    "name": "DANIEL C.",
    "number": 1,
-   "gp": 14,
-   "w": 2,
+   "gp": 15,
+   "w": 3,
    "l": 12,
    "t": 0,
-   "ga": 65,
-   "gaa": 4.64
+   "ga": 67,
+   "gaa": 4.47
   },
   {
    "name": "NATHAN B.",

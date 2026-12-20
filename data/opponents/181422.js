@@ -3,38 +3,38 @@
  "id": 181422,
  "name": "MOUSQUETAIRES ST-HYACINTHE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
- "generatedAt": "2026-12-19T15:25-05:00",
- "gp": 17,
- "gf": 66,
- "ga": 28,
- "pim": 147,
- "ppg": 15,
- "ppo": 45,
+ "generatedAt": "2026-12-20T10:45-05:00",
+ "gp": 18,
+ "gf": 76,
+ "ga": 29,
+ "pim": 151,
+ "ppg": 16,
+ "ppo": 48,
  "oppPpg": 5,
- "oppPpo": 58,
- "w": 13,
+ "oppPpo": 59,
+ "w": 14,
  "l": 4,
  "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 21,
+   "gf": 25,
    "ga": 8
   },
   {
    "period": "2",
-   "gf": 18,
+   "gf": 21,
    "ga": 9
   },
   {
    "period": "3",
-   "gf": 25,
-   "ga": 10
+   "gf": 28,
+   "ga": 11
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 8,
+   "w": 9,
    "l": 0,
    "t": 0
   },
@@ -44,7 +44,7 @@
    "t": 0
   },
   "leadAfter2": {
-   "w": 9,
+   "w": 10,
    "l": 0,
    "t": 0
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-29",
-   "home": false,
-   "opponent": "FORTS 2 CHAMBLY",
-   "gf": 3,
-   "ga": 2,
-   "result": "V"
-  },
   {
    "date": "2026-12-05",
    "home": false,
@@ -99,6 +91,14 @@
    "gf": 5,
    "ga": 4,
    "result": "V"
+  },
+  {
+   "date": "2026-12-19",
+   "home": false,
+   "opponent": "FORTS 1 CHAMBLY",
+   "gf": 10,
+   "ga": 1,
+   "result": "V"
   }
  ],
  "infractions": [
@@ -111,11 +111,11 @@
    11
   ],
   [
-   "Donner un double échec",
-   8
+   "Obstruction",
+   9
   ],
   [
-   "Obstruction",
+   "Donner un double échec",
    8
   ],
   [
@@ -127,42 +127,42 @@
   {
    "name": "NATHAN H.",
    "number": 55,
-   "gp": 17,
-   "g": 10,
-   "a": 6,
-   "pts": 16
-  },
-  {
-   "name": "ELI V.",
-   "number": 41,
-   "gp": 17,
+   "gp": 18,
    "g": 11,
-   "a": 4,
-   "pts": 15
-  },
-  {
-   "name": "JEREMY H.",
-   "number": 43,
-   "gp": 15,
-   "g": 7,
    "a": 7,
-   "pts": 14
+   "pts": 18
   },
   {
    "name": "ELLIOTT C.",
    "number": 37,
+   "gp": 17,
+   "g": 4,
+   "a": 14,
+   "pts": 18
+  },
+  {
+   "name": "ELI V.",
+   "number": 41,
+   "gp": 18,
+   "g": 12,
+   "a": 5,
+   "pts": 17
+  },
+  {
+   "name": "JEREMY H.",
+   "number": 43,
    "gp": 16,
-   "g": 2,
-   "a": 12,
-   "pts": 14
+   "g": 9,
+   "a": 7,
+   "pts": 16
   },
   {
    "name": "ELLIOT B.",
    "number": 28,
-   "gp": 16,
-   "g": 7,
-   "a": 4,
-   "pts": 11
+   "gp": 17,
+   "g": 8,
+   "a": 5,
+   "pts": 13
   },
   {
    "name": "MYLAN A.",
@@ -191,18 +191,18 @@
   {
    "name": "ALEXIS P.",
    "number": 35,
-   "gp": 17,
-   "g": 4,
-   "a": 3,
-   "pts": 7
+   "gp": 18,
+   "g": 6,
+   "a": 4,
+   "pts": 10
   },
   {
    "name": "EDOUARD L.",
    "number": 49,
-   "gp": 17,
-   "g": 3,
-   "a": 3,
-   "pts": 6
+   "gp": 18,
+   "g": 4,
+   "a": 4,
+   "pts": 8
   }
  ],
  "goalies": [
@@ -219,12 +219,12 @@
   {
    "name": "MAXIM M.",
    "number": 29,
-   "gp": 8,
-   "w": 6,
+   "gp": 9,
+   "w": 7,
    "l": 2,
    "t": 0,
-   "ga": 14,
-   "gaa": 1.75
+   "ga": 15,
+   "gaa": 1.67
   }
  ]
 };

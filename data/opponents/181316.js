@@ -3,22 +3,22 @@
  "id": 181316,
  "name": "REMPARTS CHAMBLY",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
- "generatedAt": "2026-12-19T15:25-05:00",
- "gp": 14,
- "gf": 36,
+ "generatedAt": "2026-12-20T10:45-05:00",
+ "gp": 15,
+ "gf": 38,
  "ga": 37,
- "pim": 112,
+ "pim": 118,
  "ppg": 6,
  "ppo": 22,
  "oppPpg": 8,
  "oppPpo": 35,
- "w": 7,
+ "w": 8,
  "l": 7,
  "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 14,
+   "gf": 15,
    "ga": 11
   },
   {
@@ -28,13 +28,13 @@
   },
   {
    "period": "3",
-   "gf": 11,
+   "gf": 12,
    "ga": 14
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 6,
+   "w": 7,
    "l": 2,
    "t": 0
   },
@@ -44,7 +44,7 @@
    "t": 0
   },
   "leadAfter2": {
-   "w": 5,
+   "w": 6,
    "l": 1,
    "t": 0
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-22",
-   "home": false,
-   "opponent": "PRÉDATEURS 2 VALLÉE RICHELIEU",
-   "gf": 8,
-   "ga": 2,
-   "result": "V"
-  },
   {
    "date": "2026-11-27",
    "home": false,
@@ -99,16 +91,28 @@
    "gf": 4,
    "ga": 2,
    "result": "V"
+  },
+  {
+   "date": "2026-12-19",
+   "home": true,
+   "opponent": "PRÉDATEURS 3 VALLÉE RICHELIEU",
+   "gf": 2,
+   "ga": 0,
+   "result": "V"
   }
  ],
  "infractions": [
+  [
+   "Faire trébucher",
+   9
+  ],
   [
    "Rudesse",
    9
   ],
   [
-   "Faire trébucher",
-   8
+   "Coup de bâton",
+   6
   ],
   [
    "Mise en échec corporelle",
@@ -117,25 +121,21 @@
   [
    "Contact avec la tête",
    5
-  ],
-  [
-   "Coup de bâton",
-   5
   ]
  ],
  "scorers": [
   {
    "name": "NATHAN S.",
    "number": 76,
-   "gp": 11,
-   "g": 7,
+   "gp": 12,
+   "g": 8,
    "a": 2,
-   "pts": 9
+   "pts": 10
   },
   {
    "name": "MANY P.",
    "number": 90,
-   "gp": 14,
+   "gp": 15,
    "g": 5,
    "a": 4,
    "pts": 9
@@ -143,10 +143,10 @@
   {
    "name": "OLIVIER R.",
    "number": 45,
-   "gp": 13,
+   "gp": 14,
    "g": 6,
-   "a": 1,
-   "pts": 7
+   "a": 2,
+   "pts": 8
   },
   {
    "name": "MARCUS B.",
@@ -159,7 +159,7 @@
   {
    "name": "ENZO R.",
    "number": 52,
-   "gp": 14,
+   "gp": 15,
    "g": 4,
    "a": 2,
    "pts": 6
@@ -167,7 +167,7 @@
   {
    "name": "RAPHAEL D.",
    "number": 73,
-   "gp": 13,
+   "gp": 14,
    "g": 2,
    "a": 3,
    "pts": 5
@@ -175,7 +175,7 @@
   {
    "name": "TOM B.",
    "number": 4,
-   "gp": 14,
+   "gp": 15,
    "g": 2,
    "a": 3,
    "pts": 5
@@ -191,7 +191,7 @@
   {
    "name": "JACOB R.",
    "number": 75,
-   "gp": 14,
+   "gp": 15,
    "g": 1,
    "a": 2,
    "pts": 3
@@ -199,7 +199,7 @@
   {
    "name": "LOUIS S.",
    "number": 16,
-   "gp": 10,
+   "gp": 11,
    "g": 0,
    "a": 3,
    "pts": 3
@@ -209,12 +209,12 @@
   {
    "name": "CHARLES D.",
    "number": 31,
-   "gp": 7,
-   "w": 4,
+   "gp": 8,
+   "w": 5,
    "l": 3,
    "t": 0,
    "ga": 17,
-   "gaa": 2.43
+   "gaa": 2.12
   },
   {
    "name": "JUSTIN C.",

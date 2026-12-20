@@ -3,23 +3,23 @@
  "id": 211439,
  "name": "PRÉDATEURS 3 VALLÉE RICHELIEU",
  "logo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
- "generatedAt": "2026-12-19T15:25-05:00",
- "gp": 15,
+ "generatedAt": "2026-12-20T10:45-05:00",
+ "gp": 16,
  "gf": 42,
- "ga": 31,
- "pim": 82,
+ "ga": 33,
+ "pim": 88,
  "ppg": 4,
  "ppo": 35,
  "oppPpg": 5,
  "oppPpo": 39,
  "w": 7,
- "l": 6,
+ "l": 7,
  "t": 2,
  "periods": [
   {
    "period": "1",
    "gf": 8,
-   "ga": 12
+   "ga": 13
   },
   {
    "period": "2",
@@ -29,7 +29,7 @@
   {
    "period": "3",
    "gf": 14,
-   "ga": 6
+   "ga": 7
   }
  ],
  "splits": {
@@ -40,7 +40,7 @@
   },
   "firstAgainst": {
    "w": 0,
-   "l": 6,
+   "l": 7,
    "t": 2
   },
   "leadAfter2": {
@@ -55,19 +55,11 @@
   },
   "trailAfter2": {
    "w": 0,
-   "l": 6,
+   "l": 7,
    "t": 2
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-27",
-   "home": true,
-   "opponent": "REMPARTS CHAMBLY",
-   "gf": 2,
-   "ga": 0,
-   "result": "V"
-  },
   {
    "date": "2026-12-06",
    "home": false,
@@ -99,16 +91,24 @@
    "gf": 2,
    "ga": 2,
    "result": "N"
+  },
+  {
+   "date": "2026-12-19",
+   "home": false,
+   "opponent": "REMPARTS CHAMBLY",
+   "gf": 0,
+   "ga": 2,
+   "result": "D"
   }
  ],
  "infractions": [
   [
    "Faire trébucher",
-   8
+   9
   ],
   [
    "Donner un double échec",
-   6
+   7
   ],
   [
    "Mise en échec corporelle",
@@ -127,7 +127,7 @@
   {
    "name": "JUSTIN G.",
    "number": 12,
-   "gp": 15,
+   "gp": 16,
    "g": 5,
    "a": 9,
    "pts": 14
@@ -135,7 +135,7 @@
   {
    "name": "FRANÇOIS-XAVIER S.",
    "number": 10,
-   "gp": 15,
+   "gp": 16,
    "g": 9,
    "a": 2,
    "pts": 11
@@ -143,7 +143,7 @@
   {
    "name": "LOUIS M.",
    "number": 80,
-   "gp": 15,
+   "gp": 16,
    "g": 7,
    "a": 2,
    "pts": 9
@@ -159,7 +159,7 @@
   {
    "name": "SAMUEL F.",
    "number": 32,
-   "gp": 14,
+   "gp": 15,
    "g": 3,
    "a": 4,
    "pts": 7
@@ -167,7 +167,7 @@
   {
    "name": "ARNAUD D.",
    "number": 94,
-   "gp": 15,
+   "gp": 16,
    "g": 2,
    "a": 5,
    "pts": 7
@@ -191,7 +191,7 @@
   {
    "name": "ANTOINE D.",
    "number": 64,
-   "gp": 14,
+   "gp": 15,
    "g": 1,
    "a": 3,
    "pts": 4
@@ -199,7 +199,7 @@
   {
    "name": "HENRI S.",
    "number": 68,
-   "gp": 14,
+   "gp": 15,
    "g": 1,
    "a": 2,
    "pts": 3
@@ -209,12 +209,12 @@
   {
    "name": "LOIK A.",
    "number": 30,
-   "gp": 15,
+   "gp": 16,
    "w": 7,
-   "l": 6,
+   "l": 7,
    "t": 2,
-   "ga": 31,
-   "gaa": 2.07
+   "ga": 33,
+   "gaa": 2.06
   }
  ]
 };
