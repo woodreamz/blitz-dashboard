@@ -3,38 +3,38 @@
  "id": 181422,
  "name": "MOUSQUETAIRES ST-HYACINTHE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-bc07-671e-833c-06ba8f7ba4e0/logos/small/1f1d163a-22fa-6bf0-87db-02ffdb2b9e5d.png",
- "generatedAt": "2026-12-20T15:38-05:00",
- "gp": 18,
- "gf": 76,
- "ga": 29,
- "pim": 151,
- "ppg": 16,
+ "generatedAt": "2026-12-21T14:53-05:00",
+ "gp": 19,
+ "gf": 80,
+ "ga": 31,
+ "pim": 159,
+ "ppg": 17,
  "ppo": 48,
- "oppPpg": 5,
+ "oppPpg": 6,
  "oppPpo": 59,
- "w": 14,
+ "w": 15,
  "l": 4,
  "t": 0,
  "periods": [
   {
    "period": "1",
-   "gf": 25,
-   "ga": 8
+   "gf": 26,
+   "ga": 9
   },
   {
    "period": "2",
-   "gf": 21,
+   "gf": 23,
    "ga": 9
   },
   {
    "period": "3",
-   "gf": 28,
-   "ga": 11
+   "gf": 29,
+   "ga": 12
   }
  ],
  "splits": {
   "firstFor": {
-   "w": 9,
+   "w": 10,
    "l": 0,
    "t": 0
   },
@@ -44,7 +44,7 @@
    "t": 0
   },
   "leadAfter2": {
-   "w": 10,
+   "w": 11,
    "l": 0,
    "t": 0
   },
@@ -60,14 +60,6 @@
   }
  },
  "lastGames": [
-  {
-   "date": "2026-12-05",
-   "home": false,
-   "opponent": "ÉTOILES ST-LAURENT",
-   "gf": 2,
-   "ga": 0,
-   "result": "V"
-  },
   {
    "date": "2026-12-06",
    "home": true,
@@ -99,12 +91,20 @@
    "gf": 10,
    "ga": 1,
    "result": "V"
+  },
+  {
+   "date": "2026-12-20",
+   "home": true,
+   "opponent": "ÉTOILES ST-LAURENT",
+   "gf": 4,
+   "ga": 2,
+   "result": "V"
   }
  ],
  "infractions": [
   [
    "Faire trébucher",
-   15
+   16
   ],
   [
    "Rudesse",
@@ -125,44 +125,52 @@
  ],
  "scorers": [
   {
+   "name": "ELI V.",
+   "number": 41,
+   "gp": 19,
+   "g": 13,
+   "a": 7,
+   "pts": 20
+  },
+  {
    "name": "NATHAN H.",
    "number": 55,
-   "gp": 18,
-   "g": 11,
-   "a": 7,
-   "pts": 18
+   "gp": 19,
+   "g": 12,
+   "a": 8,
+   "pts": 20
   },
   {
    "name": "ELLIOTT C.",
    "number": 37,
-   "gp": 17,
-   "g": 4,
-   "a": 14,
-   "pts": 18
-  },
-  {
-   "name": "ELI V.",
-   "number": 41,
    "gp": 18,
-   "g": 12,
-   "a": 5,
-   "pts": 17
+   "g": 5,
+   "a": 14,
+   "pts": 19
   },
   {
    "name": "JEREMY H.",
    "number": 43,
-   "gp": 16,
+   "gp": 17,
    "g": 9,
-   "a": 7,
-   "pts": 16
+   "a": 9,
+   "pts": 18
   },
   {
    "name": "ELLIOT B.",
    "number": 28,
-   "gp": 17,
+   "gp": 18,
    "g": 8,
-   "a": 5,
-   "pts": 13
+   "a": 6,
+   "pts": 14
+  },
+  {
+   "name": "ALEXIS P.",
+   "number": 35,
+   "gp": 19,
+   "g": 7,
+   "a": 4,
+   "pts": 11
   },
   {
    "name": "MYLAN A.",
@@ -189,17 +197,9 @@
    "pts": 10
   },
   {
-   "name": "ALEXIS P.",
-   "number": 35,
-   "gp": 18,
-   "g": 6,
-   "a": 4,
-   "pts": 10
-  },
-  {
    "name": "EDOUARD L.",
    "number": 49,
-   "gp": 18,
+   "gp": 19,
    "g": 4,
    "a": 4,
    "pts": 8
@@ -209,12 +209,12 @@
   {
    "name": "EDOUARD A.",
    "number": 32,
-   "gp": 9,
-   "w": 7,
+   "gp": 10,
+   "w": 8,
    "l": 2,
    "t": 0,
-   "ga": 14,
-   "gaa": 1.56
+   "ga": 16,
+   "gaa": 1.6
   },
   {
    "name": "MAXIM M.",

@@ -3,32 +3,32 @@
  "id": 214189,
  "name": "GRIZZLY STE-JULE",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad1-fc58-6d0e-9936-06ba8f7ba4e0/logos/1ebc017d-4486-6c84-a0a6-020ca418dc48.png",
- "generatedAt": "2026-12-20T15:38-05:00",
- "gp": 15,
- "gf": 55,
- "ga": 49,
- "pim": 142,
+ "generatedAt": "2026-12-21T14:53-05:00",
+ "gp": 16,
+ "gf": 57,
+ "ga": 52,
+ "pim": 156,
  "ppg": 9,
- "ppo": 57,
- "oppPpg": 9,
- "oppPpo": 63,
+ "ppo": 61,
+ "oppPpg": 10,
+ "oppPpo": 68,
  "w": 7,
- "l": 8,
+ "l": 9,
  "t": 0,
  "periods": [
   {
    "period": "1",
    "gf": 17,
-   "ga": 14
+   "ga": 15
   },
   {
    "period": "2",
    "gf": 16,
-   "ga": 13
+   "ga": 14
   },
   {
    "period": "3",
-   "gf": 21,
+   "gf": 23,
    "ga": 21
   }
  ],
@@ -40,7 +40,7 @@
   },
   "firstAgainst": {
    "w": 1,
-   "l": 6,
+   "l": 7,
    "t": 0
   },
   "leadAfter2": {
@@ -55,19 +55,11 @@
   },
   "trailAfter2": {
    "w": 0,
-   "l": 6,
+   "l": 7,
    "t": 0
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-22",
-   "home": true,
-   "opponent": "MARINIERS SOREL-TRACY",
-   "gf": 1,
-   "ga": 5,
-   "result": "D"
-  },
   {
    "date": "2026-11-27",
    "home": true,
@@ -99,12 +91,20 @@
    "gf": 2,
    "ga": 3,
    "result": "D"
+  },
+  {
+   "date": "2026-12-20",
+   "home": true,
+   "opponent": "BULLDOGS BROSSARD/LA PRAIRIE",
+   "gf": 2,
+   "ga": 3,
+   "result": "D"
   }
  ],
  "infractions": [
   [
    "Faire trébucher",
-   19
+   22
   ],
   [
    "Contact avec la tête",
@@ -112,14 +112,14 @@
   ],
   [
    "Mise en échec corporelle",
+   9
+  ],
+  [
+   "Rudesse",
    8
   ],
   [
    "Accrocher",
-   7
-  ],
-  [
-   "Rudesse",
    7
   ]
  ],
@@ -127,7 +127,7 @@
   {
    "name": "SAMUEL C.",
    "number": 70,
-   "gp": 14,
+   "gp": 15,
    "g": 9,
    "a": 7,
    "pts": 16
@@ -135,23 +135,23 @@
   {
    "name": "LÉONARD R.",
    "number": 44,
-   "gp": 15,
+   "gp": 16,
    "g": 9,
-   "a": 5,
-   "pts": 14
-  },
-  {
-   "name": "ALEXY T.",
-   "number": 47,
-   "gp": 15,
-   "g": 6,
-   "a": 3,
-   "pts": 9
+   "a": 6,
+   "pts": 15
   },
   {
    "name": "LOUKA S.",
    "number": 71,
-   "gp": 14,
+   "gp": 15,
+   "g": 8,
+   "a": 3,
+   "pts": 11
+  },
+  {
+   "name": "ALEXY T.",
+   "number": 47,
+   "gp": 16,
    "g": 6,
    "a": 3,
    "pts": 9
@@ -159,7 +159,7 @@
   {
    "name": "GABRIEL C.",
    "number": 43,
-   "gp": 15,
+   "gp": 16,
    "g": 4,
    "a": 5,
    "pts": 9
@@ -167,7 +167,7 @@
   {
    "name": "SAMUEL B.",
    "number": 59,
-   "gp": 15,
+   "gp": 16,
    "g": 4,
    "a": 4,
    "pts": 8
@@ -175,7 +175,7 @@
   {
    "name": "NOAH T.",
    "number": 56,
-   "gp": 15,
+   "gp": 16,
    "g": 6,
    "a": 1,
    "pts": 7
@@ -183,7 +183,7 @@
   {
    "name": "RAPHAEL P.",
    "number": 46,
-   "gp": 15,
+   "gp": 16,
    "g": 2,
    "a": 3,
    "pts": 5
@@ -191,17 +191,17 @@
   {
    "name": "EMILE D.",
    "number": 76,
-   "gp": 15,
+   "gp": 16,
    "g": 1,
    "a": 4,
    "pts": 5
   },
   {
-   "name": "JACOB M.",
-   "number": 54,
-   "gp": 15,
-   "g": 1,
-   "a": 2,
+   "name": "LOGAN T.",
+   "number": 77,
+   "gp": 16,
+   "g": 2,
+   "a": 1,
    "pts": 3
   }
  ],
@@ -219,12 +219,12 @@
   {
    "name": "GABRIEL H.",
    "number": 41,
-   "gp": 7,
+   "gp": 8,
    "w": 4,
-   "l": 3,
+   "l": 4,
    "t": 0,
-   "ga": 22,
-   "gaa": 3.14
+   "ga": 25,
+   "gaa": 3.12
   }
  ]
 };

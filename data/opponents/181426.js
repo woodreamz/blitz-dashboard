@@ -3,33 +3,33 @@
  "id": 181426,
  "name": "FORTS 1 CHAMBLY",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1edf10c1-cd9b-67d8-af29-02526a10bd56/logos/1edf10c1-cd85-658c-abf3-02526a10bd56.jpg",
- "generatedAt": "2026-12-20T15:38-05:00",
- "gp": 18,
- "gf": 34,
- "ga": 135,
- "pim": 142,
+ "generatedAt": "2026-12-21T14:53-05:00",
+ "gp": 19,
+ "gf": 36,
+ "ga": 144,
+ "pim": 148,
  "ppg": 5,
- "ppo": 54,
- "oppPpg": 16,
- "oppPpo": 62,
+ "ppo": 57,
+ "oppPpg": 18,
+ "oppPpo": 65,
  "w": 0,
- "l": 17,
+ "l": 18,
  "t": 1,
  "periods": [
   {
    "period": "1",
-   "gf": 10,
-   "ga": 43
+   "gf": 11,
+   "ga": 45
   },
   {
    "period": "2",
-   "gf": 12,
-   "ga": 41
+   "gf": 13,
+   "ga": 44
   },
   {
    "period": "3",
    "gf": 12,
-   "ga": 50
+   "ga": 54
   }
  ],
  "splits": {
@@ -40,7 +40,7 @@
   },
   "firstAgainst": {
    "w": 0,
-   "l": 14,
+   "l": 15,
    "t": 0
   },
   "leadAfter2": {
@@ -55,19 +55,11 @@
   },
   "trailAfter2": {
    "w": 0,
-   "l": 15,
+   "l": 16,
    "t": 0
   }
  },
  "lastGames": [
-  {
-   "date": "2026-12-05",
-   "home": true,
-   "opponent": "BULLDOGS BROSSARD/LA PRAIRIE",
-   "gf": 0,
-   "ga": 3,
-   "result": "D"
-  },
   {
    "date": "2026-12-06",
    "home": true,
@@ -99,6 +91,14 @@
    "gf": 1,
    "ga": 10,
    "result": "D"
+  },
+  {
+   "date": "2026-12-20",
+   "home": false,
+   "opponent": "GRAND DUCS 1 RICHELIEU",
+   "gf": 2,
+   "ga": 9,
+   "result": "D"
   }
  ],
  "infractions": [
@@ -127,23 +127,23 @@
   {
    "name": "NATHAN G.",
    "number": 34,
-   "gp": 18,
-   "g": 16,
+   "gp": 19,
+   "g": 17,
    "a": 3,
-   "pts": 19
+   "pts": 20
   },
   {
    "name": "OLIVIER C.",
    "number": 86,
-   "gp": 18,
-   "g": 5,
-   "a": 5,
-   "pts": 10
+   "gp": 19,
+   "g": 6,
+   "a": 6,
+   "pts": 12
   },
   {
    "name": "VICTOR H.",
    "number": 58,
-   "gp": 18,
+   "gp": 19,
    "g": 3,
    "a": 4,
    "pts": 7
@@ -151,7 +151,7 @@
   {
    "name": "MILAN J.",
    "number": 87,
-   "gp": 18,
+   "gp": 19,
    "g": 3,
    "a": 3,
    "pts": 6
@@ -159,7 +159,7 @@
   {
    "name": "THOMAS B.",
    "number": 71,
-   "gp": 18,
+   "gp": 19,
    "g": 3,
    "a": 2,
    "pts": 5
@@ -167,15 +167,23 @@
   {
    "name": "WILLIAM D.",
    "number": 62,
-   "gp": 18,
+   "gp": 19,
    "g": 1,
    "a": 3,
    "pts": 4
   },
   {
+   "name": "NOAH M.",
+   "number": 18,
+   "gp": 19,
+   "g": 0,
+   "a": 3,
+   "pts": 3
+  },
+  {
    "name": "BLAKE B.",
    "number": 15,
-   "gp": 17,
+   "gp": 18,
    "g": 1,
    "a": 1,
    "pts": 2
@@ -183,7 +191,7 @@
   {
    "name": "LOUIS L.",
    "number": 46,
-   "gp": 18,
+   "gp": 19,
    "g": 1,
    "a": 1,
    "pts": 2
@@ -191,15 +199,7 @@
   {
    "name": "ELOIK G.",
    "number": 13,
-   "gp": 18,
-   "g": 0,
-   "a": 2,
-   "pts": 2
-  },
-  {
-   "name": "NOAH M.",
-   "number": 18,
-   "gp": 18,
+   "gp": 19,
    "g": 0,
    "a": 2,
    "pts": 2
@@ -219,12 +219,12 @@
   {
    "name": "LEONARD S.",
    "number": 33,
-   "gp": 7,
+   "gp": 8,
    "w": 0,
-   "l": 7,
+   "l": 8,
    "t": 0,
-   "ga": 54,
-   "gaa": 7.71
+   "ga": 63,
+   "gaa": 7.88
   }
  ]
 };
