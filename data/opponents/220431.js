@@ -3,7 +3,7 @@
  "id": 220431,
  "name": "LYNX 2 ST-CONSTANT",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dace-dfe1-6fac-bc1a-06ba8f7ba4e0/logos/1ebc017d-32e4-65a8-86ff-020ca418dc48.jpg",
- "generatedAt": "2026-12-22T01:54-05:00",
+ "generatedAt": "2026-12-22T12:38-05:00",
  "gp": 15,
  "gf": 31,
  "ga": 36,
