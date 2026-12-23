@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-22T12:38-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-23T12:29-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-22T12:38-05:00",
+ "generatedAt": "2026-12-23T12:29-05:00",
  "source": "https://www.ahmv.net/fr/teams/181419",
  "team": {
   "id": 181419,
@@ -5894,7 +5894,354 @@ window.TEAM_DATA = {
    "scheduleType": "Saison",
    "venue": "Sportplex de l'Énergie (Glace 1) – Varennes",
    "status": "Active",
-   "played": false
+   "played": true,
+   "goalsFor": 4,
+   "goalsAgainst": 6,
+   "result": "D",
+   "winLossType": "regulation",
+   "pim": 34,
+   "ppg": 1,
+   "ppo": 4,
+   "oppPpg": 1,
+   "oppPpo": 5,
+   "goals": [
+    {
+     "period": "1",
+     "time": "12:59",
+     "ours": false,
+     "scorer": "DENIS K.",
+     "scorerId": 143,
+     "number": 83,
+     "assists": [
+      {
+       "name": "DAVEN B.",
+       "id": 58,
+       "number": 93
+      },
+      {
+       "name": "HUBERT V.",
+       "id": 57,
+       "number": 88
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "1",
+     "time": "12:33",
+     "ours": false,
+     "scorer": "LEO V.",
+     "scorerId": 56,
+     "number": 77,
+     "assists": [
+      {
+       "name": "LEO B.",
+       "id": 59,
+       "number": 82
+      }
+     ],
+     "pp": true,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "1",
+     "time": "10:25",
+     "ours": true,
+     "scorer": "VICTOR B.",
+     "scorerId": 9,
+     "number": 94,
+     "assists": [
+      {
+       "name": "WILLIAM S.",
+       "id": 2,
+       "number": 84
+      }
+     ],
+     "pp": false,
+     "sh": true,
+     "en": false
+    },
+    {
+     "period": "1",
+     "time": "05:09",
+     "ours": true,
+     "scorer": "JAYDEN P.",
+     "scorerId": 18,
+     "number": 22,
+     "assists": [
+      {
+       "name": "JEREMY F.",
+       "id": 5,
+       "number": 85
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "1",
+     "time": "01:31",
+     "ours": false,
+     "scorer": "HUBERT V.",
+     "scorerId": 57,
+     "number": 88,
+     "assists": [
+      {
+       "name": "ANTON M.",
+       "id": 144,
+       "number": 87
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "2",
+     "time": "11:25",
+     "ours": true,
+     "scorer": "JAYDEN P.",
+     "scorerId": 18,
+     "number": 22,
+     "assists": [
+      {
+       "name": "LIAM C.",
+       "id": 1,
+       "number": 82
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "3",
+     "time": "09:34",
+     "ours": false,
+     "scorer": "DENIS K.",
+     "scorerId": 143,
+     "number": 83,
+     "assists": [
+      {
+       "name": "LOIC L.",
+       "id": 145,
+       "number": 76
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "3",
+     "time": "05:18",
+     "ours": false,
+     "scorer": "OLIVIER G.",
+     "scorerId": 61,
+     "number": 91,
+     "assists": [
+      {
+       "name": "DAMIEN B.",
+       "id": 62,
+       "number": 78
+      }
+     ],
+     "pp": false,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "3",
+     "time": "03:31",
+     "ours": true,
+     "scorer": "WILLIAM S.",
+     "scorerId": 2,
+     "number": 84,
+     "assists": [
+      {
+       "name": "CHARLIE K.",
+       "id": 3,
+       "number": 71
+      }
+     ],
+     "pp": true,
+     "sh": false,
+     "en": false
+    },
+    {
+     "period": "3",
+     "time": "02:30",
+     "ours": false,
+     "scorer": "DAMIEN B.",
+     "scorerId": 62,
+     "number": 78,
+     "assists": [],
+     "pp": false,
+     "sh": false,
+     "en": false
+    }
+   ],
+   "penalties": [
+    {
+     "period": "1",
+     "time": "12:42",
+     "ours": true,
+     "player": "VICTOR B.",
+     "playerId": 9,
+     "infraction": "Accrocher",
+     "duration": "Mineure"
+    },
+    {
+     "period": "1",
+     "time": "11:13",
+     "ours": true,
+     "player": "JAYDEN P.",
+     "playerId": 18,
+     "infraction": "Accrocher",
+     "duration": "Mineure"
+    },
+    {
+     "period": "1",
+     "time": "08:49",
+     "ours": false,
+     "player": "OLIVIER G.",
+     "playerId": 61,
+     "infraction": "Coup de bâton",
+     "duration": "Mineure"
+    },
+    {
+     "period": "1",
+     "time": "04:12",
+     "ours": false,
+     "player": "LEO B.",
+     "playerId": 59,
+     "infraction": "Mise en échec corporelle",
+     "duration": "Mineure"
+    },
+    {
+     "period": "2",
+     "time": "10:54",
+     "ours": true,
+     "player": "JAYDEN P.",
+     "playerId": 18,
+     "infraction": "Obstruction",
+     "duration": "Mineure"
+    },
+    {
+     "period": "2",
+     "time": "07:25",
+     "ours": true,
+     "player": "JEAN-FRANCOIS E.",
+     "playerId": 146,
+     "infraction": "Abus verbal envers les officiels, conduite antisportive et inconduite",
+     "duration": "Extrême inconduite"
+    },
+    {
+     "period": "2",
+     "time": "07:25",
+     "ours": true,
+     "player": "SIMON F.",
+     "playerId": 147,
+     "infraction": "Abus verbal envers les officiels, conduite antisportive et inconduite",
+     "duration": "Extrême inconduite"
+    },
+    {
+     "period": "2",
+     "time": "07:25",
+     "ours": true,
+     "player": "JAYDEN P.",
+     "playerId": 18,
+     "infraction": "Plonger et exagérer",
+     "duration": "Mineure"
+    },
+    {
+     "period": "2",
+     "time": "06:13",
+     "ours": false,
+     "player": "ANTON M.",
+     "playerId": 144,
+     "infraction": "Faire trébucher",
+     "duration": "Tir de pénalité"
+    },
+    {
+     "period": "2",
+     "time": "02:58",
+     "ours": true,
+     "player": "CHARLIE K.",
+     "playerId": 3,
+     "infraction": "Faire trébucher",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "11:44",
+     "ours": false,
+     "player": "HUBERT V.",
+     "playerId": 57,
+     "infraction": "Accrocher",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "04:52",
+     "ours": false,
+     "player": "LORYK L.",
+     "playerId": 148,
+     "infraction": "Accrocher",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "02:30",
+     "ours": false,
+     "player": "EMILE G.",
+     "playerId": 149,
+     "infraction": "Rudesse",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "02:30",
+     "ours": true,
+     "player": "WILLIAM S.",
+     "playerId": 2,
+     "infraction": "Rudesse",
+     "duration": "Mineure"
+    },
+    {
+     "period": "3",
+     "time": "00:00",
+     "ours": true,
+     "player": "CHARLIE K.",
+     "playerId": 3,
+     "infraction": "Rudesse",
+     "duration": "Mineure"
+    }
+   ],
+   "lineup": [
+    18,
+    7,
+    19,
+    14,
+    3,
+    4,
+    1,
+    2,
+    5,
+    15,
+    17,
+    9,
+    10,
+    8,
+    12,
+    13,
+    16
+   ],
+   "goalieId": 12
   },
   {
    "id": 926733,
@@ -6326,21 +6673,21 @@ window.TEAM_DATA = {
      "teamId": 181419,
      "team": "GRAND DUCS 1 RICHELIEU",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f0422d4-620e-6746-9a34-0627b38ad1df/logos/1f0422d4-61f8-6f2c-88e7-0627b38ad1df.jpg",
-     "gp": 17,
+     "gp": 18,
      "w": 12,
-     "l": 5,
+     "l": 6,
      "t": 0,
      "pts": 40,
-     "gf": 88,
-     "ga": 55,
-     "diff": 33,
-     "pim": 144,
-     "ppPct": 20.34,
-     "pkPct": 91.3,
-     "ppFraction": "12/59",
-     "pkFraction": "42/46",
+     "gf": 92,
+     "ga": 61,
+     "diff": 31,
+     "pim": 178,
+     "ppPct": 20.63,
+     "pkPct": 90.2,
+     "ppFraction": "13/63",
+     "pkFraction": "46/51",
      "sportsmanship": 16,
-     "pointsPct": 0.784
+     "pointsPct": 0.741
     },
     {
      "rank": 5,
@@ -6494,21 +6841,21 @@ window.TEAM_DATA = {
      "teamId": 185225,
      "team": "SELECTS 2 COLLEGE FRANCAIS",
      "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1f076c47-5099-647e-b719-02338d534395/logos/small/1f077961-9b77-6df2-9eac-0207247345f5.jpg",
-     "gp": 15,
-     "w": 5,
+     "gp": 16,
+     "w": 6,
      "l": 9,
      "t": 1,
-     "pts": 25,
-     "gf": 45,
-     "ga": 70,
-     "diff": -25,
-     "pim": 119,
-     "ppPct": 22.45,
-     "pkPct": 78.95,
-     "ppFraction": "11/49",
-     "pkFraction": "30/38",
-     "sportsmanship": 14,
-     "pointsPct": 0.556
+     "pts": 28,
+     "gf": 51,
+     "ga": 74,
+     "diff": -23,
+     "pim": 129,
+     "ppPct": 22.22,
+     "pkPct": 78.57,
+     "ppFraction": "12/54",
+     "pkFraction": "33/42",
+     "sportsmanship": 15,
+     "pointsPct": 0.583
     },
     {
      "rank": 13,
@@ -6625,7 +6972,6 @@ window.TEAM_DATA = {
   181428,
   181434,
   181437,
-  185225,
   211257,
   213358,
   214189

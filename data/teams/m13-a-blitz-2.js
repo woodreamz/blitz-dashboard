@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-22T12:38-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-23T12:29-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-22T12:38-05:00",
+ "generatedAt": "2026-12-23T12:29-05:00",
  "source": "https://www.ahmv.net/fr/teams/212042",
  "team": {
   "id": 212042,
@@ -2539,7 +2539,7 @@ window.TEAM_DATA = {
    "home": true,
    "opponent": "WEST END - U13A1",
    "opponentId": 232580,
-   "opponentLogo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ebb916c-ff91-6f64-966d-06b479aede1a/logos/1ebc0180-5ac1-6bf4-b684-06213da53fb2.png",
+   "opponentLogo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/organizations/1ebb916c-ff91-6f64-966d-06b479aede1a/logos/1ebc0180-5ac1-6bf4-b684-06213da53fb2.png",
    "scheduleId": 204103,
    "scheduleName": "U13 HOUSE A",
    "scheduleType": "Tournoi",

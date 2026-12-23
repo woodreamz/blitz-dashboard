@@ -3,23 +3,23 @@
  "id": 220431,
  "name": "LYNX 2 ST-CONSTANT",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dace-dfe1-6fac-bc1a-06ba8f7ba4e0/logos/1ebc017d-32e4-65a8-86ff-020ca418dc48.jpg",
- "generatedAt": "2026-12-22T12:38-05:00",
- "gp": 15,
+ "generatedAt": "2026-12-23T12:29-05:00",
+ "gp": 16,
  "gf": 31,
- "ga": 36,
- "pim": 64,
+ "ga": 37,
+ "pim": 70,
  "ppg": 5,
- "ppo": 22,
+ "ppo": 23,
  "oppPpg": 3,
- "oppPpo": 15,
+ "oppPpo": 17,
  "w": 4,
- "l": 7,
+ "l": 8,
  "t": 4,
  "periods": [
   {
    "period": "1",
    "gf": 10,
-   "ga": 15
+   "ga": 16
   },
   {
    "period": "2",
@@ -40,7 +40,7 @@
   },
   "firstAgainst": {
    "w": 1,
-   "l": 7,
+   "l": 8,
    "t": 1
   },
   "leadAfter2": {
@@ -55,19 +55,11 @@
   },
   "trailAfter2": {
    "w": 0,
-   "l": 6,
+   "l": 7,
    "t": 0
   }
  },
  "lastGames": [
-  {
-   "date": "2026-11-29",
-   "home": true,
-   "opponent": "FLAMMES  BROSSARD",
-   "gf": 1,
-   "ga": 2,
-   "result": "D"
-  },
   {
    "date": "2026-12-01",
    "home": false,
@@ -99,6 +91,14 @@
    "gf": 2,
    "ga": 3,
    "result": "D"
+  },
+  {
+   "date": "2026-12-22",
+   "home": false,
+   "opponent": "MUSTANGS NAPIERVILLE",
+   "gf": 0,
+   "ga": 1,
+   "result": "D"
   }
  ],
  "infractions": [
@@ -111,12 +111,12 @@
    7
   ],
   [
-   "Rudesse",
+   "Obstruction",
    4
   ],
   [
-   "Obstruction",
-   3
+   "Rudesse",
+   4
   ],
   [
    "Coup de bâton",
@@ -127,7 +127,7 @@
   {
    "name": "LORENZO M.",
    "number": 32,
-   "gp": 15,
+   "gp": 16,
    "g": 5,
    "a": 3,
    "pts": 8
@@ -135,7 +135,7 @@
   {
    "name": "PHILIPPE L.",
    "number": 71,
-   "gp": 14,
+   "gp": 15,
    "g": 5,
    "a": 3,
    "pts": 8
@@ -143,7 +143,7 @@
   {
    "name": "NICOLAS A.",
    "number": 49,
-   "gp": 15,
+   "gp": 16,
    "g": 3,
    "a": 5,
    "pts": 8
@@ -151,7 +151,7 @@
   {
    "name": "MATHIEU P.",
    "number": 88,
-   "gp": 15,
+   "gp": 16,
    "g": 4,
    "a": 3,
    "pts": 7
@@ -159,7 +159,7 @@
   {
    "name": "ALEXIS C.",
    "number": 65,
-   "gp": 14,
+   "gp": 15,
    "g": 4,
    "a": 2,
    "pts": 6
@@ -167,7 +167,7 @@
   {
    "name": "JOSHUA R.",
    "number": 57,
-   "gp": 15,
+   "gp": 16,
    "g": 4,
    "a": 1,
    "pts": 5
@@ -175,7 +175,7 @@
   {
    "name": "LOGAN B.",
    "number": 77,
-   "gp": 14,
+   "gp": 15,
    "g": 3,
    "a": 0,
    "pts": 3
@@ -183,7 +183,7 @@
   {
    "name": "NOAH-JAHIM P.",
    "number": 30,
-   "gp": 15,
+   "gp": 16,
    "g": 2,
    "a": 1,
    "pts": 3
@@ -191,7 +191,7 @@
   {
    "name": "EMILE G.",
    "number": 78,
-   "gp": 14,
+   "gp": 15,
    "g": 1,
    "a": 2,
    "pts": 3
@@ -199,7 +199,7 @@
   {
    "name": "MICHAEL C.",
    "number": 74,
-   "gp": 14,
+   "gp": 15,
    "g": 0,
    "a": 2,
    "pts": 2
@@ -209,12 +209,12 @@
   {
    "name": "FELIX B.",
    "number": 1,
-   "gp": 15,
+   "gp": 16,
    "w": 4,
-   "l": 7,
+   "l": 8,
    "t": 4,
-   "ga": 36,
-   "gaa": 2.4
+   "ga": 37,
+   "gaa": 2.31
   }
  ]
 };
