@@ -3,7 +3,7 @@
  "id": 182230,
  "name": "RAPIDES 1 CHAMBLY",
  "logo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/organizations/1eb5dad0-18ae-696a-908c-06ba8f7ba4e0/logos/1ebc017d-3917-63d0-a739-02d407c77c5a.png",
- "generatedAt": "2026-12-24T12:24-05:00",
+ "generatedAt": "2026-12-24T17:06-05:00",
  "gp": 14,
  "gf": 48,
  "ga": 29,

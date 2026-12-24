@@ -3,7 +3,7 @@
  "id": 211439,
  "name": "PRÉDATEURS 3 VALLÉE RICHELIEU",
  "logo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/teams/1f187a73-d972-60c0-ac6d-025d49043fc9/logos/small/1f187a74-a46d-6d74-8b5b-06d64e5611c5.png",
- "generatedAt": "2026-12-24T12:24-05:00",
+ "generatedAt": "2026-12-24T17:06-05:00",
  "gp": 16,
  "gf": 42,
  "ga": 33,
