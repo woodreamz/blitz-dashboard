@@ -3,7 +3,7 @@
  "id": 181325,
  "name": "LOUPS DES COLLINES",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb7ee1d-039e-6e00-9c25-06ba8f7ba4e0/logos/small/1f081ca3-558e-61d4-a58d-06d853421783.jpg",
- "generatedAt": "2026-12-23T17:06-05:00",
+ "generatedAt": "2026-12-24T12:23-05:00",
  "gp": 9,
  "gf": 24,
  "ga": 14,
