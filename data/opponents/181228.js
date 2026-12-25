@@ -3,7 +3,7 @@
  "id": 181228,
  "name": "VOLTIGEURS-2",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb7929c-7a01-6f84-90d6-06ba8f7ba4e0/logos/1ebc017d-9da2-6ee4-a075-0255dd204abc.png",
- "generatedAt": "2026-12-25T12:18-05:00",
+ "generatedAt": "2026-12-25T17:02-05:00",
  "gp": 11,
  "gf": 45,
  "ga": 16,

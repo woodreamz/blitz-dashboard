@@ -3,7 +3,7 @@
  "id": 213358,
  "name": "GRAND DUCS 2 RICHELIEU",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ee58899-36e3-6858-8fc4-0294283b7376/logos/1ee58899-36ff-658a-b96e-0294283b7376.jpg",
- "generatedAt": "2026-12-25T12:18-05:00",
+ "generatedAt": "2026-12-25T17:02-05:00",
  "gp": 18,
  "gf": 89,
  "ga": 51,
