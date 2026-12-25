@@ -3,7 +3,7 @@
  "id": 182217,
  "name": "BLITZ 2 VARENNES",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dad2-5036-65ca-af06-06ba8f7ba4e0/logos/1ebc017d-43ec-62f6-a442-06213da53fb2.jpg",
- "generatedAt": "2026-12-24T17:06-05:00",
+ "generatedAt": "2026-12-25T12:18-05:00",
  "gp": 14,
  "gf": 28,
  "ga": 33,
