@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-27T16:31-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-28T15:58-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-27T16:31-05:00",
+ "generatedAt": "2026-12-28T15:58-05:00",
  "source": "https://www.ahmv.net/fr/teams/182223",
  "team": {
   "id": 182223,
@@ -3513,7 +3513,7 @@ window.TEAM_DATA = {
      "rank": 13,
      "teamId": 182235,
      "team": "CASTORS ROUVILLE",
-     "logo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacf-d5d4-67fc-998f-06ba8f7ba4e0/logos/1ebc017d-3978-6b12-9db3-0255dd204abc.jpg",
+     "logo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/organizations/1eb5dacf-d5d4-67fc-998f-06ba8f7ba4e0/logos/1ebc017d-3978-6b12-9db3-0255dd204abc.jpg",
      "gp": 12,
      "w": 5,
      "l": 6,
