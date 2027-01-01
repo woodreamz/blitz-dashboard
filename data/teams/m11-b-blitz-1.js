@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-31T13:00-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2027-01-01T13:24-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-31T13:00-05:00",
+ "generatedAt": "2027-01-01T13:24-05:00",
  "source": "https://www.ahmv.net/fr/teams/182223",
  "team": {
   "id": 182223,
@@ -2924,7 +2924,7 @@ window.TEAM_DATA = {
    "home": false,
    "opponent": "JETS 2 ST-HUBERT",
    "opponentId": 212517,
-   "opponentLogo": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb5dacc-c6d4-6d4a-8546-06ba8f7ba4e0/logos/1ebc017d-2d02-6f40-be6b-02d407c77c5a.jpg",
+   "opponentLogo": "https://hcr-filestorage-public.s3.ca-central-1.amazonaws.com/organizations/1eb5dacc-c6d4-6d4a-8546-06ba8f7ba4e0/logos/1ebc017d-2d02-6f40-be6b-02d407c77c5a.jpg",
    "scheduleId": 196033,
    "scheduleName": "Moins de 11 ans B - Mixte",
    "scheduleType": "Tournoi",

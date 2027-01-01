@@ -1,6 +1,6 @@
-// Données statiques extraites de Spordle (Hockey Québec). Générées le 2026-12-31T13:00-05:00
+// Données statiques extraites de Spordle (Hockey Québec). Générées le 2027-01-01T13:24-05:00
 window.TEAM_DATA = {
- "generatedAt": "2026-12-31T13:00-05:00",
+ "generatedAt": "2027-01-01T13:24-05:00",
  "source": "https://www.ahmv.net/fr/teams/181419",
  "team": {
   "id": 181419,
