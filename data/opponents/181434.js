@@ -3,7 +3,7 @@
  "id": 181434,
  "name": "GLADIATEURS ROUSSILLON",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1f15dee9-baa5-6f2a-90c8-0602a60cf5a7/logos/small/1f19641d-933a-6014-8979-0208ea6a2381.png",
- "generatedAt": "2027-01-01T13:24-05:00",
+ "generatedAt": "2027-01-02T11:59-05:00",
  "gp": 16,
  "gf": 31,
  "ga": 73,

@@ -3,7 +3,7 @@
  "id": 181426,
  "name": "FORTS 1 CHAMBLY",
  "logo": "https://d1yykh3c16sa22.cloudfront.net/teams/1edf10c1-cd9b-67d8-af29-02526a10bd56/logos/1edf10c1-cd85-658c-abf3-02526a10bd56.jpg",
- "generatedAt": "2027-01-01T13:24-05:00",
+ "generatedAt": "2027-01-02T11:59-05:00",
  "gp": 19,
  "gf": 36,
  "ga": 144,
